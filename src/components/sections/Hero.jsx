@@ -41,13 +41,30 @@ export default function Hero() {
         <div className="absolute bottom-0 right-0 w-[800px] h-[800px] bg-indigo-900/10 rounded-full blur-[200px]" />
       </div>
 
-      <div className="site-container relative z-10 w-full grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center h-full">
-        {/* ─── Left Column (Text & Button) ─── */}
+      {/* ─── Background SVG Illustration (Toned Down) ─── */}
+      <div className="absolute inset-0 z-0 pointer-events-none flex items-center justify-center lg:justify-end overflow-hidden">
+        <motion.div
+          style={{ y: yImage }}
+          className="relative w-full lg:w-[68%] h-full flex items-center justify-center pt-16 lg:pt-0"
+        >
+          <motion.img
+            initial={{ opacity: 0, scale: 0.94 }}
+            animate={{ opacity: 1, scale: 1 }}
+            transition={{ duration: 1.2, ease: "easeOut", delay: 0.2 }}
+            src={personSvg}
+            alt="Bridge Intelligence Platform"
+            className="w-full h-full object-contain max-h-[600px] lg:max-h-[800px] opacity-45 brightness-75 saturate-75"
+          />
+        </motion.div>
+      </div>
+
+      <div className="site-container relative z-10 w-full flex flex-col items-center justify-center text-center h-full">
+        {/* ─── Centered Text & Button ─── */}
         <motion.div
           variants={container}
           initial="hidden"
           animate={inView ? "show" : "hidden"}
-          className="lg:col-span-5 flex flex-col items-start text-left pt-10 lg:pt-0"
+          className="max-w-4xl mx-auto flex flex-col items-center text-center pt-10 lg:pt-0"
         >
           {/* Massive, elegant typography with word-stagger animation */}
           <motion.h1
@@ -59,7 +76,7 @@ export default function Hero() {
                 transition: { staggerChildren: 0.15, delayChildren: 0.1 },
               },
             }}
-            className="text-[48px] sm:text-[64px] lg:text-[76px] font-medium text-white leading-[1.05] tracking-[-0.03em] mb-6 flex flex-wrap justify-start gap-x-3"
+            className="text-[48px] sm:text-[64px] lg:text-[76px] font-medium text-white leading-[1.05] tracking-[-0.03em] mb-6 flex flex-wrap justify-center gap-x-3"
           >
             <motion.span
               variants={{
@@ -82,7 +99,7 @@ export default function Hero() {
                   transition: { duration: 0.8, ease: [0.16, 1, 0.3, 1] },
                 },
               }}
-              className="text-blue-500"
+              className="text-blue-600"
             >
               Innovation
             </motion.span>
@@ -107,7 +124,7 @@ export default function Hero() {
                   transition: { duration: 0.8, ease: [0.16, 1, 0.3, 1] },
                 },
               }}
-              className="text-blue-500"
+              className="text-blue-600"
             >
               Intelligence.
             </motion.span>
@@ -116,7 +133,7 @@ export default function Hero() {
           {/* Clean, minimalist subtext */}
           <motion.p
             variants={fadeUp}
-            className="text-[18px] sm:text-[22px] text-white/70 leading-[1.6] max-w-[480px] mb-10 font-light tracking-wide"
+            className="text-[18px] sm:text-[22px] text-white/75 leading-[1.6] max-w-[480px] mx-auto mb-10 font-light tracking-wide"
           >
             Software, infrastructure, Solutions.
           </motion.p>
@@ -134,24 +151,6 @@ export default function Hero() {
             </Link>
           </motion.div>
         </motion.div>
-
-        {/* ─── Right Column (Parallax SVG Image) ─── */}
-        <div className="lg:col-span-7 h-[50vh] lg:h-full relative flex items-center justify-center">
-          <motion.div
-            style={{ y: yImage }}
-            className="relative w-full h-full flex items-center justify-center pt-10 lg:pt-0"
-          >
-            {/* The SVG Image */}
-            <motion.img
-              initial={{ opacity: 0, scale: 0.9 }}
-              animate={{ opacity: 1, scale: 1 }}
-              transition={{ duration: 1.2, ease: "easeOut", delay: 0.2 }}
-              src={personSvg}
-              alt="Bridge Intelligence Platform"
-              className="w-full h-full object-contain max-h-[600px] lg:max-h-[800px] drop-shadow-2xl"
-            />
-          </motion.div>
-        </div>
       </div>
     </section>
   );

@@ -91,7 +91,7 @@ export default function TrustStrip() {
     <section className="border-y border-[#E6ECF5] bg-white py-10 lg:py-14" aria-label="Trusted Companies">
       <div className="site-container" ref={ref}>
         <div className="mx-auto max-w-3xl text-center">
-          <p className="text-[13px] font-bold uppercase tracking-[0.2em] text-blue-600 mb-6">
+          <p className="text-[13px] font-bold uppercase tracking-[0.2em] text-[#0A2540] mb-6">
             Trusted by teams that want software to feel steady, simple, and easy to run
           </p>
         </div>
@@ -117,13 +117,13 @@ export default function TrustStrip() {
               {items.map((company, index) => (
                 <div
                   key={`${company.id}-${index}`}
-                  className="flex shrink-0 items-center justify-center pointer-events-none h-10 w-28 sm:w-36"
+                  className="flex shrink-0 items-center justify-center pointer-events-none h-14 w-32 sm:w-40"
                   aria-hidden={index >= companies.length}
                 >
                   <img 
                     src={`https://logo.uplead.com/${company.domain}`} 
                     alt={`${company.name} logo`} 
-                    className="max-h-7 sm:max-h-8 max-w-[110px] sm:max-w-[130px] w-auto h-auto object-contain"
+                    className="max-h-10 sm:max-h-12 max-w-[130px] sm:max-w-[155px] w-auto h-auto object-contain"
                     onError={(e) => { 
                       e.target.onerror = null; 
                       e.target.src = `https://icon.horse/icon/${company.domain}`;

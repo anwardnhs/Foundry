@@ -1,7 +1,7 @@
 import { useState, useEffect } from "react";
 import { Link, useLocation } from "react-router-dom";
 import { motion, AnimatePresence } from "framer-motion";
-import { RiMenuLine, RiCloseLine, RiArrowRightSLine } from "react-icons/ri";
+import { RiMenuLine, RiCloseLine, RiArrowRightSLine, RiLockLine } from "react-icons/ri";
 import { cn } from "@/lib/utils";
 import brandMark from "@/assets/images/logo2.svg";
 
@@ -50,14 +50,16 @@ export default function Navbar() {
     <>
       <header
         onMouseLeave={() => setActiveDropdown(null)}
-        className={cn(
-          "fixed top-0 left-0 right-0 z-50 transition-all duration-300 border-b",
-          isDarkTheme
-            ? "bg-white border-rule shadow-sm"
-            : "bg-transparent border-transparent",
-        )}
+        className="fixed top-4 inset-x-0 z-50 px-4 sm:px-6 pointer-events-none"
       >
-        <div className="site-container flex items-center justify-between h-20">
+        <div
+          className={cn(
+            "pointer-events-auto mx-auto max-w-[1280px] h-16 px-5 sm:px-8 rounded-2xl border transition-all duration-300 flex items-center justify-between",
+            isScrolled || activeDropdown !== null || mobileMenuOpen
+              ? "bg-white/95 backdrop-blur-md border-[#E6ECF5] shadow-[0_12px_36px_rgba(10,37,64,0.12)]"
+              : "bg-white/90 backdrop-blur-md border-white/60 shadow-[0_8px_28px_rgba(10,37,64,0.08)]",
+          )}
+        >
           {/* ── LOGO ── */}
           <Link
             to="/"
@@ -67,33 +69,21 @@ export default function Navbar() {
             <img
               src={brandMark}
               alt="Foundry"
-              className="h-8 w-auto object-contain"
+              className="h-7 w-auto object-contain"
             />
-            <span
-              className={cn(
-                "font-sans font-bold text-[22px] tracking-tight transition-colors",
-                isDarkTheme ? "text-[#0A2540]" : "text-white",
-              )}
-            >
+            <span className="font-sans font-bold text-[21px] tracking-tight text-[#0A2540]">
               Foundry
             </span>
           </Link>
 
           {/* ── DESKTOP LINKS ── */}
-          <nav className="hidden lg:flex items-center gap-10 h-full">
+          <nav className="hidden lg:flex items-center gap-9 h-full">
             {/* Products */}
             <div
               className="relative h-full flex items-center cursor-pointer"
               onMouseEnter={() => setActiveDropdown("products")}
             >
-              <span
-                className={cn(
-                  "text-[15px] font-medium transition-colors flex items-center gap-1",
-                  isDarkTheme
-                    ? "text-[#0A2540] hover:text-accent"
-                    : "text-white/90 hover:text-white",
-                )}
-              >
+              <span className="text-[15px] font-medium text-[#0A2540] hover:text-accent transition-colors flex items-center gap-1">
                 Products {activeDropdown === "products" ? "-" : "+"}
               </span>
 
@@ -104,7 +94,7 @@ export default function Navbar() {
                     animate={{ opacity: 1, y: 0 }}
                     exit={{ opacity: 0, y: -6 }}
                     transition={{ duration: 0.18, ease: "easeOut" }}
-                    className="absolute top-full left-1/2 -translate-x-1/2 pt-2 w-[240px] cursor-default z-50"
+                    className="absolute top-full left-1/2 -translate-x-1/2 pt-3 w-[240px] cursor-default z-50"
                   >
                     <div className="bg-white border border-rule shadow-2xl rounded-xl p-3 flex flex-col gap-1">
                       {menuData.products.map((link) => (
@@ -127,12 +117,7 @@ export default function Navbar() {
             <Link
               to="/pricing"
               onMouseEnter={() => setActiveDropdown(null)}
-              className={cn(
-                "text-[15px] font-medium transition-colors",
-                isDarkTheme
-                  ? "text-[#0A2540] hover:text-accent"
-                  : "text-white/90 hover:text-white",
-              )}
+              className="text-[15px] font-medium text-[#0A2540] hover:text-accent transition-colors"
             >
               Pricing
             </Link>
@@ -142,14 +127,7 @@ export default function Navbar() {
               className="relative h-full flex items-center cursor-pointer"
               onMouseEnter={() => setActiveDropdown("company")}
             >
-              <span
-                className={cn(
-                  "text-[15px] font-medium transition-colors flex items-center gap-1",
-                  isDarkTheme
-                    ? "text-[#0A2540] hover:text-accent"
-                    : "text-white/90 hover:text-white",
-                )}
-              >
+              <span className="text-[15px] font-medium text-[#0A2540] hover:text-accent transition-colors flex items-center gap-1">
                 Company {activeDropdown === "company" ? "-" : "+"}
               </span>
 
@@ -160,7 +138,7 @@ export default function Navbar() {
                     animate={{ opacity: 1, y: 0 }}
                     exit={{ opacity: 0, y: -6 }}
                     transition={{ duration: 0.18, ease: "easeOut" }}
-                    className="absolute top-full left-1/2 -translate-x-1/2 pt-2 w-[240px] cursor-default z-50"
+                    className="absolute top-full left-1/2 -translate-x-1/2 pt-3 w-[240px] cursor-default z-50"
                   >
                     <div className="bg-white border border-rule shadow-2xl rounded-xl p-3 flex flex-col gap-1">
                       {menuData.company.map((link) => (
@@ -187,23 +165,14 @@ export default function Navbar() {
           >
             <Link
               to="/login"
-              className={cn(
-                "text-[13px] font-bold uppercase tracking-widest transition-colors",
-                isDarkTheme
-                  ? "text-[#0A2540] hover:text-accent"
-                  : "text-white hover:text-white/70",
-              )}
+              className="inline-flex items-center gap-2 text-[15px] font-medium text-[#0A2540] hover:text-accent transition-colors"
             >
-              Log In
+              <RiLockLine className="w-4 h-4" />
+              Login
             </Link>
             <Link
               to="/contact"
-              className={cn(
-                "inline-flex items-center gap-2 px-6 py-3 rounded-sm text-[13px] font-bold uppercase tracking-widest transition-all",
-                isDarkTheme
-                  ? "bg-[#0A2540] text-white hover:bg-gray-800"
-                  : "bg-white text-[#0A2540] hover:bg-gray-200",
-              )}
+              className="inline-flex items-center gap-1.5 px-5 py-2.5 rounded-full bg-[#0A2540] text-white text-[13px] font-semibold hover:bg-[#163859] transition-all"
             >
               Request a Demo
               <RiArrowRightSLine className="w-4 h-4" />
@@ -212,24 +181,14 @@ export default function Navbar() {
 
           {/* ── MOBILE TOGGLE ── */}
           <button
-            className="lg:hidden relative z-50 p-2"
+            className="lg:hidden relative z-50 p-2 text-[#0A2540]"
             onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
             aria-label="Toggle menu"
           >
             {mobileMenuOpen ? (
-              <RiCloseLine
-                className={cn(
-                  "w-7 h-7",
-                  isDarkTheme ? "text-[#0A2540]" : "text-white",
-                )}
-              />
+              <RiCloseLine className="w-6 h-6 text-[#0A2540]" />
             ) : (
-              <RiMenuLine
-                className={cn(
-                  "w-7 h-7",
-                  isDarkTheme ? "text-[#0A2540]" : "text-white",
-                )}
-              />
+              <RiMenuLine className="w-6 h-6 text-[#0A2540]" />
             )}
           </button>
         </div>
@@ -239,10 +198,10 @@ export default function Navbar() {
       <AnimatePresence>
         {mobileMenuOpen && (
           <motion.div
-            initial={{ opacity: 0, y: -20 }}
+            initial={{ opacity: 0, y: -12 }}
             animate={{ opacity: 1, y: 0 }}
-            exit={{ opacity: 0, y: -20 }}
-            className="fixed left-0 right-0 top-20 bottom-0 z-50 bg-white px-6 py-8 overflow-y-auto lg:hidden"
+            exit={{ opacity: 0, y: -12 }}
+            className="fixed left-4 right-4 top-24 bottom-4 z-50 rounded-2xl border border-[#E6ECF5] bg-white px-6 py-8 shadow-2xl overflow-y-auto lg:hidden"
           >
             <div className="flex flex-col gap-8">
               <div className="flex flex-col gap-4">

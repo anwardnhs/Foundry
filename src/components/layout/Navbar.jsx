@@ -1,7 +1,13 @@
 import { useState, useEffect } from "react";
 import { Link, useLocation } from "react-router-dom";
 import { motion, AnimatePresence } from "framer-motion";
-import { RiMenuLine, RiCloseLine, RiArrowRightSLine, RiLockLine } from "react-icons/ri";
+import {
+  RiMenuLine,
+  RiCloseLine,
+  RiArrowRightLine,
+  RiArrowDownSLine,
+  RiLockLine,
+} from "react-icons/ri";
 import { cn } from "@/lib/utils";
 import brandMark from "@/assets/images/logo2.svg";
 
@@ -54,55 +60,68 @@ export default function Navbar() {
       >
         <div
           className={cn(
-            "pointer-events-auto mx-auto max-w-[1280px] h-16 px-5 sm:px-8 rounded-2xl border transition-all duration-300 flex items-center justify-between",
+            "pointer-events-auto mx-auto max-w-[1180px] h-16 pl-5 pr-3 sm:pl-6 sm:pr-3.5 rounded-full border transition-all duration-300 flex items-center justify-between",
             isScrolled || activeDropdown !== null || mobileMenuOpen
-              ? "bg-white/95 backdrop-blur-md border-[#E6ECF5] shadow-[0_12px_36px_rgba(10,37,64,0.12)]"
-              : "bg-white/90 backdrop-blur-md border-white/60 shadow-[0_8px_28px_rgba(10,37,64,0.08)]",
+              ? "bg-white/95 backdrop-blur-xl border-[#E2E8F0] shadow-[0_14px_40px_rgba(10,37,64,0.10)]"
+              : "bg-white/80 backdrop-blur-xl border-[#0A2540]/[0.08] shadow-[0_8px_28px_rgba(10,37,64,0.06)]",
           )}
         >
           {/* ── LOGO ── */}
           <Link
             to="/"
             onMouseEnter={() => setActiveDropdown(null)}
-            className="flex items-center gap-2 relative z-50"
+            className="flex items-center gap-2.5 relative z-50"
           >
             <img
               src={brandMark}
               alt="Foundry"
               className="h-7 w-auto object-contain"
             />
-            <span className="font-sans font-bold text-[21px] tracking-tight text-[#0A2540]">
+            <span className="font-sans font-bold text-[20px] tracking-tight text-[#0A2540]">
               Foundry
             </span>
           </Link>
 
           {/* ── DESKTOP LINKS ── */}
-          <nav className="hidden lg:flex items-center gap-9 h-full">
+          <nav className="hidden lg:flex items-center gap-1.5 h-full">
             {/* Products */}
             <div
               className="relative h-full flex items-center cursor-pointer"
               onMouseEnter={() => setActiveDropdown("products")}
             >
-              <span className="text-[15px] font-medium text-[#0A2540] hover:text-accent transition-colors flex items-center gap-1">
-                Products {activeDropdown === "products" ? "-" : "+"}
+              <span
+                className={cn(
+                  "px-4 py-2 rounded-full text-[14px] font-medium transition-colors inline-flex items-center gap-1",
+                  activeDropdown === "products"
+                    ? "bg-[#0A2540]/[0.06] text-[#0A2540]"
+                    : "text-[#425466] hover:text-[#0A2540] hover:bg-[#0A2540]/[0.04]",
+                )}
+              >
+                Products
+                <RiArrowDownSLine
+                  className={cn(
+                    "w-4 h-4 transition-transform duration-200",
+                    activeDropdown === "products" && "rotate-180",
+                  )}
+                />
               </span>
 
               <AnimatePresence>
                 {activeDropdown === "products" && (
                   <motion.div
-                    initial={{ opacity: 0, y: -6 }}
-                    animate={{ opacity: 1, y: 0 }}
-                    exit={{ opacity: 0, y: -6 }}
+                    initial={{ opacity: 0, y: -6, scale: 0.98 }}
+                    animate={{ opacity: 1, y: 0, scale: 1 }}
+                    exit={{ opacity: 0, y: -6, scale: 0.98 }}
                     transition={{ duration: 0.18, ease: "easeOut" }}
-                    className="absolute top-full left-1/2 -translate-x-1/2 pt-3 w-[240px] cursor-default z-50"
+                    className="absolute top-full left-1/2 -translate-x-1/2 pt-3 w-[230px] cursor-default z-50"
                   >
-                    <div className="bg-white border border-rule shadow-2xl rounded-xl p-3 flex flex-col gap-1">
+                    <div className="bg-white/95 backdrop-blur-xl border border-[#E2E8F0] shadow-[0_20px_50px_rgba(10,37,64,0.12)] rounded-2xl p-2 flex flex-col gap-0.5">
                       {menuData.products.map((link) => (
                         <Link
                           key={link.name}
                           to={link.href}
                           onClick={() => setActiveDropdown(null)}
-                          className="px-4 py-2.5 text-[15px] font-medium text-[#0A2540] hover:bg-[#F6F9FC] hover:text-accent rounded-lg transition-colors"
+                          className="px-3.5 py-2.5 text-[14px] font-medium text-[#0A2540] hover:bg-[#F6F9FC] rounded-xl transition-colors"
                         >
                           {link.name}
                         </Link>
@@ -117,7 +136,12 @@ export default function Navbar() {
             <Link
               to="/pricing"
               onMouseEnter={() => setActiveDropdown(null)}
-              className="text-[15px] font-medium text-[#0A2540] hover:text-accent transition-colors"
+              className={cn(
+                "px-4 py-2 rounded-full text-[14px] font-medium transition-colors",
+                location.pathname === "/pricing"
+                  ? "bg-[#0A2540]/[0.06] text-[#0A2540]"
+                  : "text-[#425466] hover:text-[#0A2540] hover:bg-[#0A2540]/[0.04]",
+              )}
             >
               Pricing
             </Link>
@@ -127,26 +151,39 @@ export default function Navbar() {
               className="relative h-full flex items-center cursor-pointer"
               onMouseEnter={() => setActiveDropdown("company")}
             >
-              <span className="text-[15px] font-medium text-[#0A2540] hover:text-accent transition-colors flex items-center gap-1">
-                Company {activeDropdown === "company" ? "-" : "+"}
+              <span
+                className={cn(
+                  "px-4 py-2 rounded-full text-[14px] font-medium transition-colors inline-flex items-center gap-1",
+                  activeDropdown === "company"
+                    ? "bg-[#0A2540]/[0.06] text-[#0A2540]"
+                    : "text-[#425466] hover:text-[#0A2540] hover:bg-[#0A2540]/[0.04]",
+                )}
+              >
+                Company
+                <RiArrowDownSLine
+                  className={cn(
+                    "w-4 h-4 transition-transform duration-200",
+                    activeDropdown === "company" && "rotate-180",
+                  )}
+                />
               </span>
 
               <AnimatePresence>
                 {activeDropdown === "company" && (
                   <motion.div
-                    initial={{ opacity: 0, y: -6 }}
-                    animate={{ opacity: 1, y: 0 }}
-                    exit={{ opacity: 0, y: -6 }}
+                    initial={{ opacity: 0, y: -6, scale: 0.98 }}
+                    animate={{ opacity: 1, y: 0, scale: 1 }}
+                    exit={{ opacity: 0, y: -6, scale: 0.98 }}
                     transition={{ duration: 0.18, ease: "easeOut" }}
-                    className="absolute top-full left-1/2 -translate-x-1/2 pt-3 w-[240px] cursor-default z-50"
+                    className="absolute top-full left-1/2 -translate-x-1/2 pt-3 w-[230px] cursor-default z-50"
                   >
-                    <div className="bg-white border border-rule shadow-2xl rounded-xl p-3 flex flex-col gap-1">
+                    <div className="bg-white/95 backdrop-blur-xl border border-[#E2E8F0] shadow-[0_20px_50px_rgba(10,37,64,0.12)] rounded-2xl p-2 flex flex-col gap-0.5">
                       {menuData.company.map((link) => (
                         <Link
                           key={link.name}
                           to={link.href}
                           onClick={() => setActiveDropdown(null)}
-                          className="px-4 py-2.5 text-[15px] font-medium text-[#0A2540] hover:bg-[#F6F9FC] hover:text-accent rounded-lg transition-colors"
+                          className="px-3.5 py-2.5 text-[14px] font-medium text-[#0A2540] hover:bg-[#F6F9FC] rounded-xl transition-colors"
                         >
                           {link.name}
                         </Link>
@@ -161,21 +198,23 @@ export default function Navbar() {
           {/* ── DESKTOP CTAs ── */}
           <div
             onMouseEnter={() => setActiveDropdown(null)}
-            className="hidden lg:flex items-center gap-6 relative z-50"
+            className="hidden lg:flex items-center gap-3 relative z-50"
           >
             <Link
               to="/login"
-              className="inline-flex items-center gap-2 text-[15px] font-medium text-[#0A2540] hover:text-accent transition-colors"
+              className="inline-flex items-center gap-2 px-3.5 py-2 rounded-full text-[14px] font-medium text-[#425466] hover:text-[#0A2540] hover:bg-[#0A2540]/[0.04] transition-colors"
             >
               <RiLockLine className="w-4 h-4" />
               Login
             </Link>
             <Link
               to="/contact"
-              className="inline-flex items-center gap-1.5 px-5 py-2.5 rounded-full bg-[#0A2540] text-white text-[13px] font-semibold hover:bg-[#163859] transition-all"
+              className="group inline-flex items-center gap-2.5 pl-5 pr-2 py-1.5 rounded-full bg-[#0A2540] text-white text-[13px] font-semibold hover:bg-[#13385E] transition-all shadow-sm"
             >
-              Request a Demo
-              <RiArrowRightSLine className="w-4 h-4" />
+              <span>Request a Demo</span>
+              <span className="w-7 h-7 rounded-full bg-white/15 flex items-center justify-center transition-transform duration-200 group-hover:translate-x-0.5 group-hover:bg-white/25">
+                <RiArrowRightLine className="w-3.5 h-3.5" />
+              </span>
             </Link>
           </div>
 
@@ -240,18 +279,19 @@ export default function Navbar() {
                   </Link>
                 ))}
               </div>
-              <div className="pt-6 border-t border-rule flex flex-col gap-4">
+              <div className="pt-6 border-t border-rule flex flex-col gap-3">
                 <Link
                   to="/login"
-                  className="text-[16px] font-bold uppercase tracking-widest text-[#0A2540] text-center mb-2"
+                  className="inline-flex items-center justify-center gap-2 text-[15px] font-medium text-[#0A2540] py-3 rounded-full border border-rule"
                 >
-                  Log In
+                  <RiLockLine className="w-4 h-4" />
+                  Login
                 </Link>
                 <Link
                   to="/contact"
-                  className="flex items-center justify-center gap-2 bg-[#0A2540] text-white w-full py-4 rounded-sm text-[14px] font-bold uppercase tracking-widest"
+                  className="flex items-center justify-center gap-2 bg-[#0A2540] text-white w-full py-3.5 rounded-full text-[14px] font-semibold"
                 >
-                  Request a Demo <RiArrowRightSLine className="w-5 h-5" />
+                  Request a Demo <RiArrowRightLine className="w-4 h-4" />
                 </Link>
               </div>
             </div>

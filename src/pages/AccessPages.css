@@ -1,4 +1,4 @@
-.commons-access{font-family:inherit;color:#302044;background:#faf8fc;line-height:1.55}
+.commons-access{font-family:inherit;color:#273442;background:#f6f8fa;line-height:1.55}
 .commons-access *{box-sizing:border-box}
 .commons-access h1,.commons-access h2,.commons-access p{margin:0}
 .commons-access h1,.commons-access h2{letter-spacing:-.045em;line-height:1.12}
@@ -9,34 +9,34 @@
 .access-wrap,.login-wrap{max-width:1160px;margin:auto;padding:0 32px}
 .demo-page{padding:130px 0 80px}
 .demo-intro{max-width:720px;margin-bottom:38px}
-.access-kicker{font-size:11px;letter-spacing:.16em;text-transform:uppercase;font-weight:700;color:#7041a4;margin-bottom:13px!important}
-.demo-intro>p:last-child,.login-lead{color:#665b73;font-size:17px;margin-top:15px;max-width:640px}
+.access-kicker{font-size:11px;letter-spacing:.16em;text-transform:uppercase;font-weight:700;color:#355F83;margin-bottom:13px!important}
+.demo-intro>p:last-child,.login-lead{color:#526270;font-size:17px;margin-top:15px;max-width:640px}
 .demo-layout{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(260px,.8fr);gap:28px;align-items:start}
-.access-panel{background:white;border:1px solid #e1d9e9;border-radius:18px;padding:clamp(24px,4vw,42px);box-shadow:0 8px 28px #30204408}
+.access-panel{background:white;border:1px solid #d5e0e9;border-radius:18px;padding:clamp(24px,4vw,42px);box-shadow:0 8px 28px #30204408}
 .access-form{display:flex;flex-direction:column;gap:20px}
-.form-heading p,.demo-aside p,.request-done p{color:#665b73;font-size:15px}
+.form-heading p,.demo-aside p,.request-done p{color:#526270;font-size:15px}
 .form-heading p{margin-top:6px}
 .access-fields{display:grid;grid-template-columns:1fr 1fr;gap:16px}
-.access-form label{display:flex;flex-direction:column;gap:7px;font-size:14px;font-weight:650;color:#302044}
-.access-form input,.access-form select,.access-form textarea{width:100%;border:1px solid #d7cfe0;background:#fff;border-radius:9px;padding:12px 14px;font:inherit;font-weight:400;color:#302044;outline:none;min-height:48px}
+.access-form label{display:flex;flex-direction:column;gap:7px;font-size:14px;font-weight:650;color:#273442}
+.access-form input,.access-form select,.access-form textarea{width:100%;border:1px solid #c6d5e2;background:#fff;border-radius:9px;padding:12px 14px;font:inherit;font-weight:400;color:#273442;outline:none;min-height:48px}
 .access-form textarea{resize:vertical}
-.access-form input:focus,.access-form select:focus,.access-form textarea:focus{border-color:#7041a4;box-shadow:0 0 0 3px #7041a421}
-.access-form input::placeholder,.access-form textarea::placeholder{color:#8a8094}
-.optional{font-weight:400;color:#786c84;font-size:12px;display:contents}
+.access-form input:focus,.access-form select:focus,.access-form textarea:focus{border-color:#355F83;box-shadow:0 0 0 3px #355f8321}
+.access-form input::placeholder,.access-form textarea::placeholder{color:#697784}
+.optional{font-weight:400;color:#586674;font-size:12px;display:contents}
 .access-primary,.access-secondary{display:inline-flex;align-items:center;justify-content:center;gap:12px;border-radius:9px;padding:13px 20px;font-weight:650!important;border:1px solid transparent;min-height:48px}
-.access-primary{background:#302044;color:white;align-self:flex-start}
-.access-primary:hover{background:#51316e}
-.access-secondary{background:white;color:#302044;border-color:#d7cfe0}
-.demo-aside{padding:30px;background:#f0eaf6;border:1px solid #e5dced;border-radius:18px}
+.access-primary{background:#273442;color:white;align-self:flex-start}
+.access-primary:hover{background:#294c6a}
+.access-secondary{background:white;color:#273442;border-color:#c6d5e2}
+.demo-aside{padding:30px;background:#e8eff5;border:1px solid #d5e0e9;border-radius:18px}
 .demo-aside ol{list-style:none;margin:24px 0;padding:0}
-.demo-aside li{display:flex;gap:14px;padding:16px 0;border-top:1px solid #dcd1e5}
-.demo-aside li span{font-size:12px;color:#7041a4;font-weight:700;padding-top:3px}
+.demo-aside li{display:flex;gap:14px;padding:16px 0;border-top:1px solid #c6d5e2}
+.demo-aside li span{font-size:12px;color:#355F83;font-weight:700;padding-top:3px}
 .demo-aside strong{font-size:15px}
 .demo-aside li p{margin-top:4px}
-.access-text-link,.login-help a{display:inline-flex;align-items:center;gap:7px;color:#60358c!important;font-size:14px;font-weight:650}
+.access-text-link,.login-help a{display:inline-flex;align-items:center;gap:7px;color:#315574!important;font-size:14px;font-weight:650}
 .access-text-link:hover,.login-help a:hover{text-decoration:underline}
 .request-done h2,.request-done p{margin:14px 0}
-.access-icon{display:inline-flex;padding:10px;background:#f0eaf6;border-radius:50%;color:#7041a4}
+.access-icon{display:inline-flex;padding:10px;background:#e8eff5;border-radius:50%;color:#355F83}
 .access-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
 .login-page{min-height:100vh;padding:24px 0 48px}
 .login-header{display:flex;justify-content:space-between;align-items:center;margin-bottom:clamp(32px,7vh,76px)}
@@ -48,17 +48,17 @@
 .login-panel .access-primary{width:100%}
 .password-field{position:relative;display:block}
 .password-field input{padding-right:48px}
-.password-field button{position:absolute;right:8px;top:50%;transform:translateY(-50%);background:none;border:0;color:#665b73;padding:8px;display:flex;font-size:20px}
-.login-help{border-top:1px solid #e1d9e9;margin-top:24px;padding-top:20px;color:#665b73;font-size:14px}
-.access-notice{font-size:14px;background:#f0eaf6;padding:12px;border-radius:8px;color:#51316e}
-.login-visual{position:relative;overflow:hidden;background:#eee8f5;border-radius:18px;min-height:420px;display:flex;align-items:flex-end;color:#302044;padding:36px}
+.password-field button{position:absolute;right:8px;top:50%;transform:translateY(-50%);background:none;border:0;color:#526270;padding:8px;display:flex;font-size:20px}
+.login-help{border-top:1px solid #d5e0e9;margin-top:24px;padding-top:20px;color:#526270;font-size:14px}
+.access-notice{font-size:14px;background:#e8eff5;padding:12px;border-radius:8px;color:#294c6a}
+.login-visual{position:relative;overflow:hidden;background:#e4edf5;border-radius:18px;min-height:420px;display:flex;align-items:flex-end;color:#273442;padding:36px}
 .login-pattern{position:absolute;inset:0;overflow:hidden;pointer-events:none}
 .login-pattern i{position:absolute;width:360px;height:360px;border:1px solid #b89bda38;transform:rotate(45deg);right:-160px;top:-140px}
 .login-pattern i:nth-child(2){right:-130px;top:-110px}.login-pattern i:nth-child(3){right:-100px;top:-80px}.login-pattern i:nth-child(4){right:-70px;top:-50px}.login-pattern i:nth-child(5){right:-40px;top:-20px}
 .login-visual-copy{position:relative;max-width:330px}
-.login-visual .access-kicker{color:#7041a4}
+.login-visual .access-kicker{color:#355F83}
 .login-visual h2{font-size:clamp(30px,3.5vw,44px)}
-.login-visual-copy>p:last-child{color:#665b73;margin-top:16px}
+.login-visual-copy>p:last-child{color:#526270;margin-top:16px}
 @media(max-width:760px){.access-wrap,.login-wrap{padding:0 20px}.demo-page{padding:100px 0 45px}.demo-layout,.login-layout{grid-template-columns:1fr}.access-fields{grid-template-columns:1fr}.login-visual{min-height:210px;padding:24px}.login-header{margin-bottom:28px}.login-brand img{height:30px}}
 @media(prefers-reduced-motion:reduce){.commons-access *{scroll-behavior:auto!important}}
 

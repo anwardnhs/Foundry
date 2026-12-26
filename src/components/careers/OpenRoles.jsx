@@ -200,7 +200,7 @@ export default function OpenRoles() {
           initial="hidden"
           animate={inView ? "show" : "hidden"}
           variants={fadeUp}
-          className="mt-16 p-8 rounded-[20px] bg-[#F6F2FA] border border-slate-200/60 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6"
+          className="mt-16 p-8 rounded-[20px] bg-[#EFF4F8] border border-slate-200/60 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6"
         >
           <div>
             <h4 className="text-[18px] font-semibold text-slate-900 mb-1">

@@ -74,7 +74,7 @@ export default function CommonsWorks() {
           <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-10 mb-16 lg:mb-24">
             <div className="max-w-3xl">
               <motion.div variants={fadeUp} className="mb-6">
-                <span className="inline-flex items-center gap-2 px-3 py-1 rounded-sm bg-[#F6F2FA] border border-rule text-[12px] font-bold uppercase tracking-widest text-subtle">
+                <span className="inline-flex items-center gap-2 px-3 py-1 rounded-sm bg-[#EFF4F8] border border-rule text-[12px] font-bold uppercase tracking-widest text-subtle">
                   <RiServerLine className="w-4 h-4" />
                   Commons Works
                 </span>
@@ -82,7 +82,7 @@ export default function CommonsWorks() {
 
               <motion.h2
                 variants={fadeUp}
-                className="text-[36px] sm:text-[48px] font-medium text-[#302044] leading-[1.1] tracking-tight mb-6"
+                className="text-[36px] sm:text-[48px] font-medium text-[#273442] leading-[1.1] tracking-tight mb-6"
               >
                 The "cloud" is a physical place.{" "}
                 <br className="hidden sm:block" />
@@ -91,7 +91,7 @@ export default function CommonsWorks() {
 
               <motion.p
                 variants={fadeUp}
-                className="text-[18px] text-[#544A61] leading-[1.6]"
+                className="text-[18px] text-[#485765] leading-[1.6]"
               >
                 Commons operates a proprietary network of data centers across
                 Africa, providing a secure and resilient foundation for
@@ -107,7 +107,7 @@ export default function CommonsWorks() {
               className="shrink-0 flex gap-8 lg:text-right border-l-2 lg:border-l-0 lg:border-r-2 border-accent pl-6 lg:pl-0 lg:pr-6"
             >
               <div>
-                <div className="text-[32px] font-medium text-[#302044] tracking-tight">
+                <div className="text-[32px] font-medium text-[#273442] tracking-tight">
                   63<span className="text-accent">MW</span>
                 </div>
                 <div className="text-[12px] font-bold text-subtle uppercase tracking-widest">
@@ -115,7 +115,7 @@ export default function CommonsWorks() {
                 </div>
               </div>
               <div>
-                <div className="text-[32px] font-medium text-[#302044] tracking-tight">
+                <div className="text-[32px] font-medium text-[#273442] tracking-tight">
                   Tier-III
                 </div>
                 <div className="text-[12px] font-bold text-subtle uppercase tracking-widest">
@@ -134,7 +134,7 @@ export default function CommonsWorks() {
                 className="group relative bg-white rounded-2xl border border-rule overflow-hidden hover:shadow-[0_20px_40px_rgba(10,37,64,0.06)] transition-all duration-300 flex flex-col"
               >
                 {/* Simulated Server Rack Header */}
-                <div className="h-12 bg-[#F6F2FA] border-b border-rule flex items-center px-5 gap-2">
+                <div className="h-12 bg-[#EFF4F8] border-b border-rule flex items-center px-5 gap-2">
                   <div className="flex gap-1.5">
                     <div className="w-1.5 h-1.5 rounded-full bg-slate-300" />
                     <div className="w-1.5 h-1.5 rounded-full bg-slate-300" />
@@ -149,10 +149,10 @@ export default function CommonsWorks() {
                 <div className="p-6 sm:p-8 flex flex-col flex-grow">
                   {/* Location Meta */}
                   <div className="mb-8">
-                    <span className="font-mono text-[12px] text-[#302044] tracking-widest uppercase block mb-2">
+                    <span className="font-mono text-[12px] text-[#273442] tracking-widest uppercase block mb-2">
                       {facility.region}
                     </span>
-                    <h3 className="text-[24px] font-medium text-[#302044] tracking-tight">
+                    <h3 className="text-[24px] font-medium text-[#273442] tracking-tight">
                       {facility.city}
                     </h3>
                   </div>
@@ -160,7 +160,7 @@ export default function CommonsWorks() {
                   {/* MegaWatt Capacity Display */}
                   <div className="mb-6 flex items-center gap-3 border-b border-rule pb-6">
                     <div>
-                      <div className="text-[24px] font-medium text-[#302044] leading-none">
+                      <div className="text-[24px] font-medium text-[#273442] leading-none">
                         {facility.capacity}
                       </div>
                     </div>
@@ -170,11 +170,11 @@ export default function CommonsWorks() {
                   <div className="mt-auto">
                     <div className="flex items-center gap-2 mb-3">
                       <RiShieldKeyholeLine className="w-4 h-4 text-subtle" />
-                      <span className="text-[13px] font-bold text-[#302044]">
+                      <span className="text-[13px] font-bold text-[#273442]">
                         {facility.focus}
                       </span>
                     </div>
-                    <p className="text-[14px] text-[#544A61] leading-[1.6]">
+                    <p className="text-[14px] text-[#485765] leading-[1.6]">
                       {facility.desc}
                     </p>
                   </div>

@@ -88,10 +88,10 @@ export default function TrustStrip() {
   })
 
   return (
-    <section className="border-y border-[#E7DDF0] bg-white py-10 lg:py-14" aria-label="Trusted Companies">
+    <section className="border-y border-[#DFE9F1] bg-white py-10 lg:py-14" aria-label="Trusted Companies">
       <div className="site-container" ref={ref}>
         <div className="mx-auto max-w-3xl text-center">
-          <p className="text-[13px] font-bold uppercase tracking-[0.2em] text-[#302044] mb-6">
+          <p className="text-[13px] font-bold uppercase tracking-[0.2em] text-[#273442] mb-6">
             Trusted by teams that want software to feel steady, simple, and easy to run
           </p>
         </div>

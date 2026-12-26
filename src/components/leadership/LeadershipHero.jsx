@@ -18,7 +18,7 @@ const fadeUp = {
 export default function LeadershipHero() {
   return (
     <section
-      className="relative pt-40 pb-24 lg:pt-48 lg:pb-32 bg-[#F6F2FA] border-b border-rule overflow-hidden font-sans"
+      className="relative pt-40 pb-24 lg:pt-48 lg:pb-32 bg-[#EFF4F8] border-b border-rule overflow-hidden font-sans"
       aria-label="Commons Leadership"
     >
       {/* ─── Minimalist CSS Background ─── */}
@@ -45,7 +45,7 @@ export default function LeadershipHero() {
           {/* Headline */}
           <motion.h1
             variants={fadeUp}
-            className="text-[56px] sm:text-[72px] lg:text-[88px] font-medium text-[#302044] leading-[1.05] tracking-tight mb-8"
+            className="text-[56px] sm:text-[72px] lg:text-[88px] font-medium text-[#273442] leading-[1.05] tracking-tight mb-8"
           >
             The people responsible.
           </motion.h1>
@@ -53,7 +53,7 @@ export default function LeadershipHero() {
           {/* Institutional Subtext */}
           <motion.p
             variants={fadeUp}
-            className="text-[18px] sm:text-[22px] text-[#544A61] leading-[1.6] max-w-2xl mx-auto font-medium"
+            className="text-[18px] sm:text-[22px] text-[#485765] leading-[1.6] max-w-2xl mx-auto font-medium"
           >
             At Commons, our leadership team is the cornerstone of our
             success. With a blend of visionary thinking and operational

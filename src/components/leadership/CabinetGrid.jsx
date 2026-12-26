@@ -22,7 +22,7 @@ const cabinet = [
     title: "Chief Executive Officer",
     bio: "Previously served as CEO of Commons Cloud, Tunde brings a wealth of experience in technology and business strategy, having led several successful digital transformation initiatives across various industries.  ",
     image: tundeImg,
-    colorTheme: "bg-[#302044]", // Navy
+    colorTheme: "bg-[#273442]", // Navy
   },
   {
     id: "ovie",
@@ -58,7 +58,7 @@ const cabinet = [
     title: "Chief Product Officer",
     bio: "Osagie is responsible for product strategy, roadmap, and innovation, ensuring that Commons's offerings meet the evolving needs of clients and the market.  ",
     image: emekaImg,
-    colorTheme: "bg-[#7041A4]", // Ocean Blue
+    colorTheme: "bg-[#355F83]", // Ocean Blue
   },
   {
     id: "sola",
@@ -137,10 +137,10 @@ export default function CabinetGrid() {
               </span>
             </div>
 
-            <h2 className="text-[40px] sm:text-[48px] font-medium text-[#302044] leading-[1.1] tracking-tight mb-6">
+            <h2 className="text-[40px] sm:text-[48px] font-medium text-[#273442] leading-[1.1] tracking-tight mb-6">
               Powering the Bridge: The Executive Team
             </h2>
-            <p className="text-[18px] text-[#544A61] leading-[1.6]">
+            <p className="text-[18px] text-[#485765] leading-[1.6]">
               The core executive team responsible for executing our continental
               mandate. Each leader brings a unique expertise, but together they
               form the strategic brain trust driving Commons's growth and

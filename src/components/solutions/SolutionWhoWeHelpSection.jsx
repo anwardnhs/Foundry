@@ -15,10 +15,10 @@ export default function SolutionWhoWeHelpSection({
   label = "Who we help",
 }) {
   return (
-    <section className="border-t border-[#E7DDF0] bg-white py-20 lg:py-28">
+    <section className="border-t border-[#DFE9F1] bg-white py-20 lg:py-28">
       <div className="site-container">
         <div className="mx-auto mb-14 max-w-2xl text-center">
-          <p className="text-[13px] font-semibold uppercase tracking-[0.14em] text-[#302044]">
+          <p className="text-[13px] font-semibold uppercase tracking-[0.14em] text-[#273442]">
             {label}
           </p>
           <h2 className="mt-4 text-[28px] font-semibold tracking-tight sm:text-[36px]">
@@ -35,9 +35,9 @@ export default function SolutionWhoWeHelpSection({
           {items.map((segment) => (
             <article
               key={segment.title}
-              className="group overflow-hidden rounded-lg border border-[#E7DDF0] bg-white transition-shadow hover:shadow-[0_12px_40px_rgba(10,37,64,0.08)]"
+              className="group overflow-hidden rounded-lg border border-[#DFE9F1] bg-white transition-shadow hover:shadow-[0_12px_40px_rgba(10,37,64,0.08)]"
             >
-              <div className="aspect-[16/10] overflow-hidden rounded-t-lg bg-[#F6F2FA] p-5">
+              <div className="aspect-[16/10] overflow-hidden rounded-t-lg bg-[#EFF4F8] p-5">
                 <img
                   src={segment.image}
                   alt={segment.title}
@@ -45,10 +45,10 @@ export default function SolutionWhoWeHelpSection({
                 />
               </div>
               <div className="p-6">
-                <h3 className="text-[18px] font-semibold text-[#302044]">
+                <h3 className="text-[18px] font-semibold text-[#273442]">
                   {segment.title}
                 </h3>
-                <p className="mt-2 text-[15px] leading-relaxed text-[#544A61]">
+                <p className="mt-2 text-[15px] leading-relaxed text-[#485765]">
                   {segment.description}
                 </p>
               </div>

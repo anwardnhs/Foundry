@@ -99,7 +99,7 @@ export default function BridgeIntelligence() {
 
             <motion.h1
               variants={fadeUp}
-              className="text-[44px] sm:text-[56px] lg:text-[68px] font-medium text-[#302044] leading-[1.05] tracking-tight mb-8"
+              className="text-[44px] sm:text-[56px] lg:text-[68px] font-medium text-[#273442] leading-[1.05] tracking-tight mb-8"
             >
               Enterprise AI that <br className="hidden sm:block" /> understands
               your rules.
@@ -107,7 +107,7 @@ export default function BridgeIntelligence() {
 
             <motion.p
               variants={fadeUp}
-              className="text-[18px] sm:text-[20px] text-[#544A61] leading-relaxed max-w-3xl mx-auto mb-10"
+              className="text-[18px] sm:text-[20px] text-[#485765] leading-relaxed max-w-3xl mx-auto mb-10"
             >
               BridgeIntelligence helps regulated teams use AI with confidence by
               making every answer policy-safe, traceable, and operationally
@@ -120,14 +120,14 @@ export default function BridgeIntelligence() {
             >
               <Link
                 to="/demo"
-                className="group inline-flex h-14 items-center justify-center rounded-none bg-[#302044] px-8 text-[15px] font-bold text-white transition-all hover:bg-accent hover:-translate-y-0.5 hover:shadow-lg"
+                className="group inline-flex h-14 items-center justify-center rounded-none bg-[#273442] px-8 text-[15px] font-bold text-white transition-all hover:bg-accent hover:-translate-y-0.5 hover:shadow-lg"
               >
                 Request demo
                 <RiArrowRightSLine className="ml-2 w-5 h-5 group-hover:translate-x-1 transition-transform" />
               </Link>
               <Link
                 to="/action"
-                className="inline-flex h-14 items-center justify-center rounded-none border border-rule bg-white px-8 text-[15px] font-bold text-[#302044] transition-colors hover:bg-[#F6F2FA]"
+                className="inline-flex h-14 items-center justify-center rounded-none border border-rule bg-white px-8 text-[15px] font-bold text-[#273442] transition-colors hover:bg-[#EFF4F8]"
               >
                 See it in action
               </Link>
@@ -136,7 +136,7 @@ export default function BridgeIntelligence() {
 
           {/* ── 2. MAIN PRODUCT PREVIEW ── */}
           <motion.div variants={fadeUp} className="w-full max-w-6xl mx-auto">
-            <div className="rounded-[2rem] bg-[#F6F2FA] border border-rule p-6 sm:p-10 shadow-[0_40px_80px_rgba(10,37,64,0.08)]">
+            <div className="rounded-[2rem] bg-[#EFF4F8] border border-rule p-6 sm:p-10 shadow-[0_40px_80px_rgba(10,37,64,0.08)]">
               <div className="w-full rounded-[1.75rem] bg-white p-6 flex items-center justify-center shadow-2xl shadow-black/20">
                 <img
                   src={brigdeintel}
@@ -153,10 +153,10 @@ export default function BridgeIntelligence() {
             className="grid lg:grid-cols-2 gap-16 items-start max-w-6xl mx-auto"
           >
             <div className="space-y-6">
-              <h2 className="text-[36px] sm:text-[44px] font-medium text-[#302044] leading-[1.1] tracking-tight">
+              <h2 className="text-[36px] sm:text-[44px] font-medium text-[#273442] leading-[1.1] tracking-tight">
                 Built around your internal systems.
               </h2>
-              <p className="text-[18px] text-[#544A61] leading-[1.6]">
+              <p className="text-[18px] text-[#485765] leading-[1.6]">
                 BridgeIntelligence brings your policy graph, workflows, and data
                 flows into one visible system so teams can move faster without
                 losing governance.
@@ -164,20 +164,20 @@ export default function BridgeIntelligence() {
             </div>
 
             <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-1">
-              <div className="p-8 rounded-3xl bg-[#F6F2FA] border border-rule">
-                <h3 className="text-[18px] font-bold text-[#302044] mb-3">
+              <div className="p-8 rounded-3xl bg-[#EFF4F8] border border-rule">
+                <h3 className="text-[18px] font-bold text-[#273442] mb-3">
                   Policy Engine
                 </h3>
-                <p className="text-[15px] text-[#544A61] leading-[1.6]">
+                <p className="text-[15px] text-[#485765] leading-[1.6]">
                   Your internal rules and workflows are codified into a policy
                   graph that guides every AI response.
                 </p>
               </div>
-              <div className="p-8 rounded-3xl bg-[#F6F2FA] border border-rule">
-                <h3 className="text-[18px] font-bold text-[#302044] mb-3">
+              <div className="p-8 rounded-3xl bg-[#EFF4F8] border border-rule">
+                <h3 className="text-[18px] font-bold text-[#273442] mb-3">
                   Audit Trail
                 </h3>
-                <p className="text-[15px] text-[#544A61] leading-[1.6]">
+                <p className="text-[15px] text-[#485765] leading-[1.6]">
                   Every AI answer is logged, timestamped, and traceable so your
                   operations teams can prove alignment and compliance.
                 </p>
@@ -195,10 +195,10 @@ export default function BridgeIntelligence() {
                 <div className="w-12 h-12 rounded-xl bg-blue-50 border border-blue-100 flex items-center justify-center">
                   <feature.icon className="w-6 h-6 text-accent" />
                 </div>
-                <h3 className="text-[20px] font-bold text-[#302044] tracking-tight">
+                <h3 className="text-[20px] font-bold text-[#273442] tracking-tight">
                   {feature.title}
                 </h3>
-                <p className="text-[15px] text-[#544A61] leading-[1.6]">
+                <p className="text-[15px] text-[#485765] leading-[1.6]">
                   {feature.desc}
                 </p>
               </div>
@@ -214,7 +214,7 @@ export default function BridgeIntelligence() {
               <span className="text-[12px] font-bold uppercase tracking-[0.2em] text-accent mb-6 block">
                 Statement
               </span>
-              <h2 className="text-[40px] sm:text-[52px] font-medium text-[#302044] leading-[1.05] tracking-tight">
+              <h2 className="text-[40px] sm:text-[52px] font-medium text-[#273442] leading-[1.05] tracking-tight">
                 AI that follows your policies before it follows instructions.
               </h2>
             </motion.div>
@@ -227,17 +227,17 @@ export default function BridgeIntelligence() {
                 <span className="text-[12px] font-bold uppercase tracking-[0.2em] text-accent">
                   Built around your internal systems
                 </span>
-                <h2 className="text-[32px] sm:text-[40px] font-medium text-[#302044] leading-[1.1] tracking-tight">
+                <h2 className="text-[32px] sm:text-[40px] font-medium text-[#273442] leading-[1.1] tracking-tight">
                   A product architecture designed for control, visibility, and
                   auditability.
                 </h2>
-                <p className="text-[18px] text-[#544A61] leading-[1.6]">
+                <p className="text-[18px] text-[#485765] leading-[1.6]">
                   BridgeIntelligence brings your policy graph, workflows, and
                   data flows into one visible system so teams can move faster
                   without losing governance.
                 </p>
               </div>
-              <div className="order-1 lg:order-2 rounded-[2rem] bg-[#F6F2FA] border border-rule p-8 flex items-center justify-center">
+              <div className="order-1 lg:order-2 rounded-[2rem] bg-[#EFF4F8] border border-rule p-8 flex items-center justify-center">
                 <img
                   src={BIbg}
                   alt="Bridge Intelligence Architecture"
@@ -268,7 +268,7 @@ export default function BridgeIntelligence() {
                     <span className="text-[12px] font-bold uppercase tracking-[0.2em] text-accent block mb-4">
                       {item.title}
                     </span>
-                    <h3 className="text-[32px] font-medium text-[#302044] leading-[1.1] tracking-tight">
+                    <h3 className="text-[32px] font-medium text-[#273442] leading-[1.1] tracking-tight">
                       {item.description}
                     </h3>
                   </div>
@@ -276,7 +276,7 @@ export default function BridgeIntelligence() {
                     {item.bullets.map((bullet, i) => (
                       <div key={i} className="flex items-start gap-3">
                         <RiCheckLine className="w-5 h-5 text-green-500 mt-0.5 shrink-0" />
-                        <p className="text-[16px] text-[#544A61] leading-[1.6]">
+                        <p className="text-[16px] text-[#485765] leading-[1.6]">
                           {bullet}
                         </p>
                       </div>
@@ -291,7 +291,7 @@ export default function BridgeIntelligence() {
                   )}
                 >
                   {/* Clean 3D Asset Wrapper */}
-                  <div className="relative w-full max-w-[420px] aspect-square rounded-[2.5rem] bg-gradient-to-b from-[#F6F2FA] to-white border border-rule shadow-sm flex items-center justify-center p-6">
+                  <div className="relative w-full max-w-[420px] aspect-square rounded-[2.5rem] bg-gradient-to-b from-[#EFF4F8] to-white border border-rule shadow-sm flex items-center justify-center p-6">
                     <img
                       src={item.image}
                       alt={item.title}
@@ -306,7 +306,7 @@ export default function BridgeIntelligence() {
           {/* ── 7. BOTTOM CTA ── */}
           <motion.div
             variants={fadeUp}
-            className="max-w-5xl mx-auto rounded-none bg-[#302044] p-12 sm:p-20 text-center relative overflow-hidden shadow-2xl"
+            className="max-w-5xl mx-auto rounded-none bg-[#273442] p-12 sm:p-20 text-center relative overflow-hidden shadow-2xl"
           >
             {/* Subtle glow inside the dark CTA box */}
             <div className="absolute top-0 right-0 w-[400px] h-[400px] bg-accent/20 rounded-full blur-[100px] pointer-events-none translate-x-1/2 -translate-y-1/2" />

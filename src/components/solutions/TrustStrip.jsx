@@ -20,13 +20,13 @@ export default function TrustStrip({ headline, proofPoints = [] }) {
   const items = [...proofPoints, ...proofPoints];
 
   return (
-    <section className="border-y border-[#E7DDF0] bg-white py-8 lg:py-10">
+    <section className="border-y border-[#DFE9F1] bg-white py-8 lg:py-10">
       <div className="site-container" ref={ref}>
         <div className="mx-auto max-w-3xl text-center">
-          <p className="text-[11px] font-extrabold uppercase tracking-[0.34em] text-[#302044]">
+          <p className="text-[11px] font-extrabold uppercase tracking-[0.34em] text-[#273442]">
             {headline}
           </p>
-          <p className="mx-auto mt-3 max-w-2xl text-sm  font-bold leading-6 text-[#544A61] sm:text-base">
+          <p className="mx-auto mt-3 max-w-2xl text-sm  font-bold leading-6 text-[#485765] sm:text-base">
             Proven by the world’s leading organizations, Commons is trusted
             to deliver secure, reliable, and scalable solutions that help teams
             work better together.
@@ -50,7 +50,7 @@ export default function TrustStrip({ headline, proofPoints = [] }) {
                 className="flex shrink-0 items-center px-6 sm:px-8 lg:px-10"
                 aria-hidden={index >= proofPoints.length}
               >
-                <span className="select-none whitespace-nowrap text-[18px] font-semibold tracking-tight text-[#302044] sm:text-[22px] lg:text-[24px]">
+                <span className="select-none whitespace-nowrap text-[18px] font-semibold tracking-tight text-[#273442] sm:text-[22px] lg:text-[24px]">
                   {point}
                 </span>
               </div>

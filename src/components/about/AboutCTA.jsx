@@ -20,7 +20,7 @@ export default function AboutCTA() {
 
   return (
     <section
-      className="bg-[#302044] py-20 lg:py-28 relative overflow-hidden font-sans"
+      className="bg-[#273442] py-20 lg:py-28 relative overflow-hidden font-sans"
       aria-label="Call to Action"
     >
       {/* Subtle Background Elements for depth */}
@@ -62,7 +62,7 @@ export default function AboutCTA() {
               to="/contact"
               className={cn(
                 "group relative w-full sm:w-auto inline-flex items-center justify-center gap-2",
-                "px-8 py-4 bg-white text-[#302044] rounded-sm",
+                "px-8 py-4 bg-white text-[#273442] rounded-sm",
                 "text-[14px] font-bold uppercase tracking-widest transition-all duration-200",
                 "hover:bg-gray-100 hover:scale-[1.02] active:scale-[0.98]",
               )}

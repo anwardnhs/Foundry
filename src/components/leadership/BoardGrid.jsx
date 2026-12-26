@@ -23,7 +23,7 @@ const boardMembers = [
     title: "Chairman of the Board",
     image: murigiImg,
     bio: "Kiprop is a seasoned executive with over 25 years of experience in corporate governance and strategic leadership. He has served on multiple boards across Africa and is known for his expertise in scaling businesses in emerging markets.",
-    colorTheme: "bg-[#302044]", // Deep Brand Navy
+    colorTheme: "bg-[#273442]", // Deep Brand Navy
   },
   {
     id: "tunde",
@@ -31,7 +31,7 @@ const boardMembers = [
     title: "Chief Executive Officer",
     image: tundeImg,
     bio: "Adesanya served as CEO of Commons Cloud before becoming the CEO of Commons. He has a strong background in technology and business strategy, having led several successful digital transformation initiatives across various industries.",
-    colorTheme: "bg-[#7041A4]", // Ocean Blue
+    colorTheme: "bg-[#355F83]", // Ocean Blue
   },
   {
     id: "ovie",
@@ -128,7 +128,7 @@ export default function BoardGrid() {
 
   return (
     <section
-      className="bg-[#F6F2FA] py-24 lg:py-32 font-sans border-b border-rule overflow-hidden"
+      className="bg-[#EFF4F8] py-24 lg:py-32 font-sans border-b border-rule overflow-hidden"
       aria-label="Board of Directors"
     >
       <div className="site-container">
@@ -140,10 +140,10 @@ export default function BoardGrid() {
               animate={inView ? "show" : "hidden"}
               variants={fadeUp}
             >
-              <h2 className="text-[40px] sm:text-[48px] font-medium text-[#302044] leading-[1.1] tracking-tight mb-6">
+              <h2 className="text-[40px] sm:text-[48px] font-medium text-[#273442] leading-[1.1] tracking-tight mb-6">
                 Board of <br /> Directors
               </h2>
-              <p className="text-[17px] text-[#544A61] leading-[1.6]">
+              <p className="text-[17px] text-[#485765] leading-[1.6]">
                 Our board combines decades of public sector governance with deep
                 technical expertise. They provide the oversight required to
                 scale Commons's infrastructure securely across highly

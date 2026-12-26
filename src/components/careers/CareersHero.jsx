@@ -55,7 +55,7 @@ export default function CareersHero() {
             >
               <Button
                 asChild
-                className="h-14 px-8 rounded-none bg-[#302044] hover:bg-indigo-700 text-white font-semibold text-[15px] w-full sm:w-auto shadow-sm transition-all"
+                className="h-14 px-8 rounded-none bg-[#273442] hover:bg-indigo-700 text-white font-semibold text-[15px] w-full sm:w-auto shadow-sm transition-all"
               >
                 <a
                   href="#open-roles"

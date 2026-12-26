@@ -51,7 +51,7 @@ export default function FoundersNote() {
                 />
               </div>
               <div>
-                <h3 className="text-xl font-semibold text-[#302044] tracking-tight">
+                <h3 className="text-xl font-semibold text-[#273442] tracking-tight">
                   Tunde Adesanya
                 </h3>
                 <div className="text-sm text-subtle mt-1">
@@ -71,10 +71,10 @@ export default function FoundersNote() {
 
               <div className="relative">
                 <RiDoubleQuotesL
-                  className="mb-4 text-3xl text-[#302044]/25"
+                  className="mb-4 text-3xl text-[#273442]/25"
                   aria-hidden="true"
                 />
-                <h2 className="text-[30px] sm:text-[42px] font-medium text-[#302044] leading-[1.12] tracking-[-0.02em] mb-7 max-w-[20ch]">
+                <h2 className="text-[30px] sm:text-[42px] font-medium text-[#273442] leading-[1.12] tracking-[-0.02em] mb-7 max-w-[20ch]">
                   Good software should make difficult work feel simpler.
                 </h2>
                 <p className="text-base sm:text-lg leading-8 text-[#334155] max-w-[58ch]">

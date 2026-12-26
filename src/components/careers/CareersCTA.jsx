@@ -25,7 +25,7 @@ export default function CareerCTA() {
   return (
     <section className="relative py-24 lg:py-32 font-sans overflow-hidden">
       {/* ─── Moody, Structural Abstract Background ─── */}
-      <div className="absolute inset-0 z-0 bg-[#302044]">
+      <div className="absolute inset-0 z-0 bg-[#273442]">
         <img
           // Using a dark, sleek, wavy texture instead of glowing liquid
           src="https://images.unsplash.com/photo-1604871000636-074fa5117945?q=80&w=2670&auto=format&fit=crop"
@@ -33,7 +33,7 @@ export default function CareerCTA() {
           className="w-full h-full object-cover scale-105 grayscale opacity-40"
         />
         {/* Heavy, flat dark navy overlay to completely kill any glow */}
-        <div className="absolute inset-0 bg-[#302044]/80" />
+        <div className="absolute inset-0 bg-[#273442]/80" />
         {/* Deep vignette to ground the edges */}
         <div className="absolute inset-0 bg-gradient-to-t from-[#21152E] via-transparent to-[#21152E]/50" />
       </div>
@@ -62,7 +62,7 @@ export default function CareerCTA() {
             {/* Primary Action */}
             <Button
               asChild
-              className="h-14 px-8 rounded-none bg-white hover:bg-slate-100 text-[#302044] font-bold text-[15px] shadow-lg hover:shadow-xl hover:-translate-y-0.5 transition-all duration-300"
+              className="h-14 px-8 rounded-none bg-white hover:bg-slate-100 text-[#273442] font-bold text-[15px] shadow-lg hover:shadow-xl hover:-translate-y-0.5 transition-all duration-300"
             >
               <a href="#open-roles" className="flex items-center gap-2">
                 See all open roles

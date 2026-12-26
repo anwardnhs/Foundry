@@ -23,7 +23,7 @@ export default function FeaturedStory() {
   const activeStory = carouselStories[currentIndex];
 
   return (
-    <section className="bg-[#F6F2FA] py-16 lg:py-24 font-sans border-b border-slate-200 overflow-hidden">
+    <section className="bg-[#EFF4F8] py-16 lg:py-24 font-sans border-b border-slate-200 overflow-hidden">
       <div className="site-container max-w-[1100px]">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
           {/* ─── Left: Editorial Text & Progress Bar ─── */}
@@ -42,20 +42,20 @@ export default function FeaturedStory() {
                   {/* Stripe-style Category Tag with vertical line */}
                   <div className="flex items-center gap-3 mb-6">
                     <div className="w-[3px] h-4 bg-indigo-600 rounded-full" />
-                    <span className="text-[14px] font-semibold text-[#302044] tracking-wide">
+                    <span className="text-[14px] font-semibold text-[#273442] tracking-wide">
                       {activeStory.tag || activeStory.category}
                     </span>
                   </div>
 
                   {/* Massive Headline (No description, just like Stripe) */}
-                  <h2 className="text-[32px] sm:text-[40px] lg:text-[44px] font-bold text-[#302044] leading-[1.1] tracking-tight mb-8">
+                  <h2 className="text-[32px] sm:text-[40px] lg:text-[44px] font-bold text-[#273442] leading-[1.1] tracking-tight mb-8">
                     {activeStory.title}
                   </h2>
 
                   {/* Stripe-style 'Read more' link */}
                   <Link
                     to={activeStory.href}
-                    className="group/link flex items-center text-[15px] font-semibold text-[#302044] hover:text-[#302044] transition-colors"
+                    className="group/link flex items-center text-[15px] font-semibold text-[#273442] hover:text-[#273442] transition-colors"
                   >
                     Read more
                     <RiArrowRightSLine className="w-5 h-5 ml-0.5 group-hover/link:translate-x-1 transition-transform duration-300" />

@@ -30,11 +30,11 @@ export default function LeadershipCTA() {
           variants={fadeUp}
           className="max-w-3xl mx-auto text-center"
         >
-          <h2 className="text-[32px] sm:text-[40px] font-medium text-[#302044] tracking-tight mb-8">
+          <h2 className="text-[32px] sm:text-[40px] font-medium text-[#273442] tracking-tight mb-8">
             Join the team building this.
           </h2>
 
-          <p className="text-[18px] text-[#544A61] leading-[1.6] mb-10">
+          <p className="text-[18px] text-[#485765] leading-[1.6] mb-10">
             We are always looking for operators, engineers, and visionaries who
             want to solve high-stakes problems at continental scale.
           </p>
@@ -43,7 +43,7 @@ export default function LeadershipCTA() {
             to="/careers"
             className={cn(
               "group inline-flex items-center justify-center gap-2",
-              "px-8 py-4 bg-[#302044] text-white rounded-sm",
+              "px-8 py-4 bg-[#273442] text-white rounded-sm",
               "text-[14px] font-bold uppercase tracking-widest transition-all duration-200",
               "hover:bg-accent hover:scale-[1.02] active:scale-[0.98]",
             )}

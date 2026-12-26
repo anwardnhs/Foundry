@@ -42,7 +42,7 @@ export default function NewsroomHero() {
           {/* ─── Massive Serif Headline ─── */}
           <motion.h1
             variants={fadeUp}
-            className="text-[48px] sm:text-[56px] lg:text-[64px] font-serif font-medium text-[#302044] tracking-tight mb-4"
+            className="text-[48px] sm:text-[56px] lg:text-[64px] font-serif font-medium text-[#273442] tracking-tight mb-4"
           >
             The latest news and stories <br className="hidden sm:block" />
           </motion.h1>
@@ -50,7 +50,7 @@ export default function NewsroomHero() {
           {/* ─── Subtext ─── */}
           <motion.p
             variants={fadeUp}
-            className="text-[16px] sm:text-[18px] text-[#302044] font-medium mb-10"
+            className="text-[16px] sm:text-[18px] text-[#273442] font-medium mb-10"
           >
             Stay up to date with the latest news, press releases, and media
             coverage about Commons Plc.
@@ -62,14 +62,14 @@ export default function NewsroomHero() {
             className="flex flex-col sm:flex-row items-center justify-center gap-4 w-full sm:w-auto"
           >
             {/* Solid White Button */}
-            <Button className="h-12 px-6 rounded-md bg-white hover:bg-slate-100 text-[#302044] font-semibold text-[14px] w-full sm:w-auto transition-colors">
+            <Button className="h-12 px-6 rounded-md bg-white hover:bg-slate-100 text-[#273442] font-semibold text-[14px] w-full sm:w-auto transition-colors">
               View Latest News
             </Button>
 
             {/* Outline Button */}
             <Button
               variant="outline"
-              className="h-12 px-6 rounded-md bg-transparent border-slate-500 text-[#302044] hover:bg-white/10 hover:text-[#302044] font-semibold text-[14px] w-full sm:w-auto transition-colors"
+              className="h-12 px-6 rounded-md bg-transparent border-slate-500 text-[#273442] hover:bg-white/10 hover:text-[#273442] font-semibold text-[14px] w-full sm:w-auto transition-colors"
             >
               Contact Press
             </Button>

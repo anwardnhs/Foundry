@@ -45,7 +45,7 @@ function SectionLabel({ children, className }) {
   return (
     <p
       className={cn(
-        "text-[11px] font-semibold uppercase tracking-[0.32em] text-[#302044]",
+        "text-[11px] font-semibold uppercase tracking-[0.32em] text-[#273442]",
         className,
       )}
     >
@@ -59,7 +59,7 @@ function PrimaryButton({ children, href = "/contact", className }) {
     <Link
       to={href}
       className={cn(
-        "inline-flex items-center justify-center gap-2 rounded-full bg-[#302044] px-6 py-3 text-sm font-medium text-white shadow-[0_10px_24px_rgba(10,37,64,0.14)] transition-all duration-200 hover:-translate-y-[1px] hover:bg-[#281936]",
+        "inline-flex items-center justify-center gap-2 rounded-full bg-[#273442] px-6 py-3 text-sm font-medium text-white shadow-[0_10px_24px_rgba(10,37,64,0.14)] transition-all duration-200 hover:-translate-y-[1px] hover:bg-[#281936]",
         className,
       )}
     >
@@ -73,7 +73,7 @@ function SecondaryButton({ children, href = "/products", className }) {
     <Link
       to={href}
       className={cn(
-        "inline-flex items-center justify-center gap-2 rounded-full bg-white px-6 py-3 text-sm font-medium text-[#302044] ring-1 ring-[#E7DDF0] transition-all duration-200 hover:-translate-y-[1px] hover:bg-[#F6F2FA]",
+        "inline-flex items-center justify-center gap-2 rounded-full bg-white px-6 py-3 text-sm font-medium text-[#273442] ring-1 ring-[#DFE9F1] transition-all duration-200 hover:-translate-y-[1px] hover:bg-[#EFF4F8]",
         className,
       )}
     >
@@ -87,9 +87,9 @@ function UseCaseCard({ title, description, image, eyebrow }) {
   return (
     <motion.article
       variants={fadeUp}
-      className="group overflow-hidden rounded-[1.5rem] border border-[#E7DDF0] bg-white shadow-[0_14px_40px_rgba(10,37,64,0.05)] transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_20px_55px_rgba(10,37,64,0.08)]"
+      className="group overflow-hidden rounded-[1.5rem] border border-[#DFE9F1] bg-white shadow-[0_14px_40px_rgba(10,37,64,0.05)] transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_20px_55px_rgba(10,37,64,0.08)]"
     >
-      <div className="relative bg-[#F6F2FA] p-5">
+      <div className="relative bg-[#EFF4F8] p-5">
         <div className="absolute inset-0 bg-gradient-to-br from-white via-transparent to-[#F1EAF9]" />
         <img
           src={image}
@@ -98,13 +98,13 @@ function UseCaseCard({ title, description, image, eyebrow }) {
         />
       </div>
       <div className="p-6">
-        <p className="text-[11px] font-semibold uppercase tracking-[0.22em] text-[#302044]">
+        <p className="text-[11px] font-semibold uppercase tracking-[0.22em] text-[#273442]">
           {eyebrow}
         </p>
-        <h3 className="mt-3 text-[20px] font-semibold tracking-tight text-[#302044]">
+        <h3 className="mt-3 text-[20px] font-semibold tracking-tight text-[#273442]">
           {title}
         </h3>
-        <p className="mt-3 text-[15px] leading-[1.75] text-[#302044]">
+        <p className="mt-3 text-[15px] leading-[1.75] text-[#273442]">
           {description}
         </p>
       </div>
@@ -114,8 +114,8 @@ function UseCaseCard({ title, description, image, eyebrow }) {
 
 function InfoPill({ icon: Icon, children }) {
   return (
-    <div className="inline-flex items-center gap-2 rounded-full border border-[#E7DDF0] bg-white px-4 py-2 text-[13px] font-medium text-[#302044] shadow-sm">
-      <Icon className="h-4 w-4 text-[#302044]" />
+    <div className="inline-flex items-center gap-2 rounded-full border border-[#DFE9F1] bg-white px-4 py-2 text-[13px] font-medium text-[#273442] shadow-sm">
+      <Icon className="h-4 w-4 text-[#273442]" />
       {children}
     </div>
   );
@@ -125,19 +125,19 @@ function SimpleFeature({ icon: Icon, title, body, asset }) {
   return (
     <motion.article
       variants={fadeUp}
-      className="rounded-[1.5rem] border border-[#E7DDF0] bg-white p-6 shadow-[0_14px_40px_rgba(10,37,64,0.05)]"
+      className="rounded-[1.5rem] border border-[#DFE9F1] bg-white p-6 shadow-[0_14px_40px_rgba(10,37,64,0.05)]"
     >
       <div className="flex items-center gap-4">
-        <div className="flex h-11 w-11 items-center justify-center rounded-2xl bg-[#F6F2FA] text-[#302044]">
+        <div className="flex h-11 w-11 items-center justify-center rounded-2xl bg-[#EFF4F8] text-[#273442]">
           <Icon className="h-5 w-5" />
         </div>
         <div>
-          <h3 className="text-[18px] font-semibold text-[#302044]">{title}</h3>
+          <h3 className="text-[18px] font-semibold text-[#273442]">{title}</h3>
         </div>
       </div>
       <div className="mt-5 grid gap-5 lg:grid-cols-[0.9fr_1.1fr] lg:items-center">
-        <p className="text-[15px] leading-[1.75] text-[#302044]">{body}</p>
-        <div className="overflow-hidden rounded-[1.25rem] border border-[#EEE8F5] bg-[#FBF8FE] p-4">
+        <p className="text-[15px] leading-[1.75] text-[#273442]">{body}</p>
+        <div className="overflow-hidden rounded-[1.25rem] border border-[#e4edf5] bg-[#FBF8FE] p-4">
           <img src={asset} alt="" className="h-36 w-full object-contain" />
         </div>
       </div>
@@ -180,7 +180,7 @@ export default function FinancialSolution() {
   ];
 
   return (
-    <main className="bg-white font-sans text-[#302044] selection:bg-[#8958C8]/15">
+    <main className="bg-white font-sans text-[#273442] selection:bg-[#527FA3]/15">
       <section className="relative overflow-hidden bg-white pt-24 lg:pt-32">
         <div className="pointer-events-none absolute inset-0">
           <img
@@ -189,7 +189,7 @@ export default function FinancialSolution() {
             className="h-full w-full object-cover opacity-[0.16]"
           />
           <div className="absolute inset-0 bg-gradient-to-b from-white/70 via-white/90 to-white" />
-          <div className="absolute right-[-10%] top-[12%] h-[28rem] w-[28rem] rounded-full bg-[#8958C8]/8 blur-[120px]" />
+          <div className="absolute right-[-10%] top-[12%] h-[28rem] w-[28rem] rounded-full bg-[#527FA3]/8 blur-[120px]" />
         </div>
 
         <div className="site-container relative z-10 pb-16 lg:pb-20">
@@ -206,14 +206,14 @@ export default function FinancialSolution() {
 
               <motion.h1
                 variants={fadeUp}
-                className="text-[44px] font-semibold leading-[1.02] tracking-tight text-[#302044] sm:text-[58px] lg:text-[68px]"
+                className="text-[44px] font-semibold leading-[1.02] tracking-tight text-[#273442] sm:text-[58px] lg:text-[68px]"
               >
                 Finance that feels easier to run.
               </motion.h1>
 
               <motion.p
                 variants={fadeUp}
-                className="mt-6 max-w-xl text-[18px] leading-[1.8] text-[#302044] sm:text-[20px]"
+                className="mt-6 max-w-xl text-[18px] leading-[1.8] text-[#273442] sm:text-[20px]"
               >
                 Commons helps financial teams keep payments, customer work,
                 and daily operations moving without extra friction.
@@ -247,17 +247,17 @@ export default function FinancialSolution() {
               transition={{ duration: 0.65, ease: [0.16, 1, 0.3, 1] }}
               className="relative mx-auto w-full max-w-[620px]"
             >
-              <div className="rounded-[2rem] border border-[#E7DDF0] bg-white shadow-[0_28px_80px_rgba(10,37,64,0.12)]">
-                <div className="flex items-center gap-2 border-b border-[#EEE8F5] px-5 py-4">
-                  <span className="h-2.5 w-2.5 rounded-full bg-[#D5C9E3]" />
-                  <span className="h-2.5 w-2.5 rounded-full bg-[#D5C9E3]" />
-                  <span className="h-2.5 w-2.5 rounded-full bg-[#D5C9E3]" />
-                  <div className="ml-auto rounded-full bg-[#F6F2FA] px-3 py-1 text-[11px] font-semibold uppercase tracking-[0.2em] text-[#302044]">
+              <div className="rounded-[2rem] border border-[#DFE9F1] bg-white shadow-[0_28px_80px_rgba(10,37,64,0.12)]">
+                <div className="flex items-center gap-2 border-b border-[#e4edf5] px-5 py-4">
+                  <span className="h-2.5 w-2.5 rounded-full bg-[#C6D5E2]" />
+                  <span className="h-2.5 w-2.5 rounded-full bg-[#C6D5E2]" />
+                  <span className="h-2.5 w-2.5 rounded-full bg-[#C6D5E2]" />
+                  <div className="ml-auto rounded-full bg-[#EFF4F8] px-3 py-1 text-[11px] font-semibold uppercase tracking-[0.2em] text-[#273442]">
                     Financial teams
                   </div>
                 </div>
                 <div className="grid gap-4 p-4 lg:grid-cols-2">
-                  <div className="overflow-hidden rounded-[1.5rem] bg-[#F6F2FA] p-4">
+                  <div className="overflow-hidden rounded-[1.5rem] bg-[#EFF4F8] p-4">
                     <img
                       src={bankImage}
                       alt="Bank building"
@@ -265,8 +265,8 @@ export default function FinancialSolution() {
                     />
                   </div>
                   <div className="grid gap-4">
-                    <div className="rounded-[1.5rem] border border-[#EEE8F5] bg-white p-5">
-                      <p className="text-[11px] font-semibold uppercase tracking-[0.24em] text-[#302044]">
+                    <div className="rounded-[1.5rem] border border-[#e4edf5] bg-white p-5">
+                      <p className="text-[11px] font-semibold uppercase tracking-[0.24em] text-[#273442]">
                         Clear view
                       </p>
                       <div className="mt-4 flex items-center gap-4">
@@ -276,17 +276,17 @@ export default function FinancialSolution() {
                           className="h-20 w-20 object-contain"
                         />
                         <div>
-                          <p className="text-[15px] font-semibold text-[#302044]">
+                          <p className="text-[15px] font-semibold text-[#273442]">
                             One place to see activity
                           </p>
-                          <p className="mt-1 text-[13px] leading-[1.6] text-[#302044]">
+                          <p className="mt-1 text-[13px] leading-[1.6] text-[#273442]">
                             Keep track of payments, customer work, and daily
                             operations without juggling multiple systems.
                           </p>
                         </div>
                       </div>
                     </div>
-                    <div className="rounded-[1.5rem] border border-[#EEE8F5] bg-[#302044] p-5 text-white">
+                    <div className="rounded-[1.5rem] border border-[#e4edf5] bg-[#273442] p-5 text-white">
                       <p className="text-[11px] font-semibold uppercase tracking-[0.24em] text-white/60">
                         Simple operations
                       </p>
@@ -299,7 +299,7 @@ export default function FinancialSolution() {
                             less back and forth for your team
                           </p>
                         </div>
-                        <RiArrowRightLine className="h-8 w-8 text-[#C9B5EB]" />
+                        <RiArrowRightLine className="h-8 w-8 text-[#AEC5D9]" />
                       </div>
                     </div>
                   </div>
@@ -310,7 +310,7 @@ export default function FinancialSolution() {
                 initial={{ opacity: 0, y: 18, rotate: -4 }}
                 animate={{ opacity: 1, y: 0, rotate: -4 }}
                 transition={{ duration: 0.6, delay: 0.08 }}
-                className="absolute -bottom-6 left-4 hidden w-44 rounded-[1.35rem] border border-[#E7DDF0] bg-white p-4 shadow-[0_20px_60px_rgba(10,37,64,0.12)] lg:block"
+                className="absolute -bottom-6 left-4 hidden w-44 rounded-[1.35rem] border border-[#DFE9F1] bg-white p-4 shadow-[0_20px_60px_rgba(10,37,64,0.12)] lg:block"
               >
                 <img
                   src={featureOne}
@@ -323,7 +323,7 @@ export default function FinancialSolution() {
                 initial={{ opacity: 0, y: 18, rotate: 5 }}
                 animate={{ opacity: 1, y: 0, rotate: 5 }}
                 transition={{ duration: 0.6, delay: 0.16 }}
-                className="absolute -right-6 bottom-8 hidden w-44 rounded-[1.35rem] border border-[#E7DDF0] bg-white p-4 shadow-[0_20px_60px_rgba(10,37,64,0.12)] xl:block"
+                className="absolute -right-6 bottom-8 hidden w-44 rounded-[1.35rem] border border-[#DFE9F1] bg-white p-4 shadow-[0_20px_60px_rgba(10,37,64,0.12)] xl:block"
               >
                 <img
                   src={featureTwo}
@@ -355,13 +355,13 @@ export default function FinancialSolution() {
             </motion.div>
             <motion.h2
               variants={fadeUp}
-              className="mt-4 text-[34px] font-semibold tracking-tight text-[#302044] sm:text-[44px]"
+              className="mt-4 text-[34px] font-semibold tracking-tight text-[#273442] sm:text-[44px]"
             >
               Built for the whole institution
             </motion.h2>
             <motion.p
               variants={fadeUp}
-              className="mt-5 text-[17px] leading-[1.8] text-[#302044]"
+              className="mt-5 text-[17px] leading-[1.8] text-[#273442]"
             >
               Banks, fintechs, insurers, and payment companies all get a layout
               that feels tailored to how they work.
@@ -382,7 +382,7 @@ export default function FinancialSolution() {
         </div>
       </section>
 
-      <section className="border-y border-[#E7DDF0] bg-[#F6F2FA] py-24 lg:py-32">
+      <section className="border-y border-[#DFE9F1] bg-[#EFF4F8] py-24 lg:py-32">
         <div className="site-container">
           <motion.div
             initial="hidden"
@@ -396,13 +396,13 @@ export default function FinancialSolution() {
             </motion.div>
             <motion.h2
               variants={fadeUp}
-              className="mt-4 text-[34px] font-semibold tracking-tight text-[#302044] sm:text-[44px]"
+              className="mt-4 text-[34px] font-semibold tracking-tight text-[#273442] sm:text-[44px]"
             >
               A calmer way to run day-to-day work
             </motion.h2>
             <motion.p
               variants={fadeUp}
-              className="mt-5 text-[17px] leading-[1.8] text-[#544A61]"
+              className="mt-5 text-[17px] leading-[1.8] text-[#485765]"
             >
               Less juggling, fewer handoffs, and a clearer view of what is
               happening across the business.

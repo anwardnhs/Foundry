@@ -82,11 +82,11 @@ export default function OriginStory() {
                 </span>
               </div>
 
-              <h2 className="text-[36px] sm:text-[48px] font-medium text-[#302044] leading-[1.1] tracking-tight mb-8">
+              <h2 className="text-[36px] sm:text-[48px] font-medium text-[#273442] leading-[1.1] tracking-tight mb-8">
                 From Humble Beginnings to Global Impact
               </h2>
 
-              <div className="space-y-6 text-[17px] text-[#544A61] leading-[1.6]">
+              <div className="space-y-6 text-[17px] text-[#485765] leading-[1.6]">
                 <p>
                   Commons was founded in 1998 with a vision to provide
                   robust, scalable software solutions for enterprises across
@@ -116,7 +116,7 @@ export default function OriginStory() {
           {/* ── RIGHT: Animated Scrolling Timeline ── */}
           <div className="lg:col-span-7 relative" ref={containerRef}>
             {/* The Background Line (Faded) */}
-            <div className="absolute left-4 top-2 bottom-2 w-[2px] bg-[#F6F2FA] md:left-6" />
+            <div className="absolute left-4 top-2 bottom-2 w-[2px] bg-[#EFF4F8] md:left-6" />
 
             {/* The Animated Line (Accent Color) */}
             <motion.div
@@ -144,8 +144,8 @@ export default function OriginStory() {
                     }}
                     whileInView={{
                       scale: 1,
-                      backgroundColor: "#7041A4",
-                      borderColor: "#7041A4",
+                      backgroundColor: "#355F83",
+                      borderColor: "#355F83",
                     }}
                     viewport={{ once: true, margin: "-100px" }}
                     transition={{ duration: 0.4, delay: 0.2 }}
@@ -160,10 +160,10 @@ export default function OriginStory() {
                   </div>
 
                   {/* Content */}
-                  <h3 className="text-[22px] sm:text-[26px] font-bold text-[#302044] tracking-tight mb-3">
+                  <h3 className="text-[22px] sm:text-[26px] font-bold text-[#273442] tracking-tight mb-3">
                     {item.title}
                   </h3>
-                  <p className="text-[16px] text-[#544A61] leading-[1.6]">
+                  <p className="text-[16px] text-[#485765] leading-[1.6]">
                     {item.desc}
                   </p>
                 </motion.div>

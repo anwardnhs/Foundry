@@ -36,7 +36,7 @@ export default function IRContact() {
 
   return (
     <section
-      className="bg-[#F6F2FA] py-24 lg:py-32 font-sans"
+      className="bg-[#EFF4F8] py-24 lg:py-32 font-sans"
       aria-label="Contact IR Team"
     >
       <div className="site-container max-w-4xl mx-auto">
@@ -47,17 +47,17 @@ export default function IRContact() {
           variants={fadeUp}
           className="bg-white rounded-2xl p-8 sm:p-12 border border-rule shadow-sm"
         >
-          <h2 className="text-[28px] sm:text-[32px] font-medium text-[#302044] tracking-tight mb-8 text-center sm:text-left">
+          <h2 className="text-[28px] sm:text-[32px] font-medium text-[#273442] tracking-tight mb-8 text-center sm:text-left">
             Investor Relations Desk
           </h2>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-10 mb-10">
             {irTeam.map((exec, index) => (
               <div key={index} className="flex flex-col">
-                <h3 className="text-[18px] font-bold text-[#302044] tracking-tight">
+                <h3 className="text-[18px] font-bold text-[#273442] tracking-tight">
                   {exec.name}
                 </h3>
-                <div className="text-[14px] font-medium text-[#544A61] mt-1 mb-4">
+                <div className="text-[14px] font-medium text-[#485765] mt-1 mb-4">
                   {exec.title}
                 </div>
 
@@ -83,13 +83,13 @@ export default function IRContact() {
           </div>
 
           <div className="pt-8 border-t border-rule flex flex-col sm:flex-row items-center justify-between gap-6 text-center sm:text-left">
-            <p className="text-[14px] text-[#544A61] max-w-md">
+            <p className="text-[14px] text-[#485765] max-w-md">
               For general shareholder enquiries, institutional meeting requests,
               or transfer agent support.
             </p>
             <Button
               asChild
-              className="w-full sm:w-auto bg-[#302044] hover:bg-accent text-white font-bold uppercase tracking-widest text-[12px] h-12 px-8 rounded-sm transition-all duration-300"
+              className="w-full sm:w-auto bg-[#273442] hover:bg-accent text-white font-bold uppercase tracking-widest text-[12px] h-12 px-8 rounded-sm transition-all duration-300"
             >
               <Link to="/contact">Contact IR Team</Link>
             </Button>

@@ -54,7 +54,7 @@ export default function PerDivisionPricing({ isAnnual }) {
             initial="hidden"
             animate={inView ? "show" : "hidden"}
             variants={fadeUp}
-            className="text-[28px] sm:text-[32px] font-medium text-[#302044] tracking-tight mb-4"
+            className="text-[28px] sm:text-[32px] font-medium text-[#273442] tracking-tight mb-4"
           >
             A la Carte Division Pricing
           </motion.h2>
@@ -62,7 +62,7 @@ export default function PerDivisionPricing({ isAnnual }) {
             initial="hidden"
             animate={inView ? "show" : "hidden"}
             variants={fadeUp}
-            className="text-[16px] text-[#544A61] max-w-2xl mx-auto"
+            className="text-[16px] text-[#485765] max-w-2xl mx-auto"
           >
             Choose the divisions that best fit your business needs. Each
             division is priced individually, allowing you to customize your plan
@@ -80,12 +80,12 @@ export default function PerDivisionPricing({ isAnnual }) {
           <Tabs defaultValue="cloud" className="w-full">
             {/* Tab Navigation */}
             <div className="flex justify-center mb-12 overflow-x-auto pb-4 sm:pb-0">
-              <TabsList className="bg-[#F6F2FA] border border-rule h-auto p-1.5 rounded-full inline-flex">
+              <TabsList className="bg-[#EFF4F8] border border-rule h-auto p-1.5 rounded-full inline-flex">
                 {divisions.map(([key, division]) => (
                   <TabsTrigger
                     key={key}
                     value={key}
-                    className="rounded-full px-6 py-2.5 text-[13px] font-bold uppercase tracking-widest text-[#544A61] data-[state=active]:bg-white data-[state=active]:text-[#302044] data-[state=active]:shadow-sm transition-all"
+                    className="rounded-full px-6 py-2.5 text-[13px] font-bold uppercase tracking-widest text-[#485765] data-[state=active]:bg-white data-[state=active]:text-[#273442] data-[state=active]:shadow-sm transition-all"
                   >
                     {key}
                   </TabsTrigger>
@@ -102,7 +102,7 @@ export default function PerDivisionPricing({ isAnnual }) {
               >
                 {/* Division Title & Desc */}
                 <div className="text-center mb-12">
-                  <h3 className="text-[20px] font-bold text-[#302044] tracking-tight mb-2">
+                  <h3 className="text-[20px] font-bold text-[#273442] tracking-tight mb-2">
                     {division.label}
                   </h3>
                   <p className="text-[14px] text-subtle font-medium">
@@ -122,7 +122,7 @@ export default function PerDivisionPricing({ isAnnual }) {
                         {/* Highlight Badge */}
                         {tier.tag && (
                           <div className="absolute -top-3 left-0 right-0 flex justify-center z-10">
-                            <Badge className="bg-[#302044] hover:bg-[#603B86] text-white font-bold uppercase tracking-widest text-[10px] px-3 py-1 border-none shadow-sm">
+                            <Badge className="bg-[#273442] hover:bg-[#315574] text-white font-bold uppercase tracking-widest text-[10px] px-3 py-1 border-none shadow-sm">
                               {tier.tag}
                             </Badge>
                           </div>
@@ -132,12 +132,12 @@ export default function PerDivisionPricing({ isAnnual }) {
                           className={cn(
                             "flex flex-col h-full transition-all duration-300",
                             isHighlighted
-                              ? "border-[#302044] shadow-md bg-white ring-1 ring-[#302044]"
+                              ? "border-[#273442] shadow-md bg-white ring-1 ring-[#273442]"
                               : "border-rule shadow-none bg-white hover:border-accent/40",
                           )}
                         >
                           <div className="p-8 flex flex-col flex-grow">
-                            <h4 className="text-[18px] font-bold text-[#302044] tracking-tight mb-6">
+                            <h4 className="text-[18px] font-bold text-[#273442] tracking-tight mb-6">
                               {tier.name}
                             </h4>
 
@@ -146,10 +146,10 @@ export default function PerDivisionPricing({ isAnnual }) {
                               {ngnPrice ? (
                                 <>
                                   <div className="flex items-baseline gap-1">
-                                    <span className="text-[18px] font-medium text-[#302044]">
+                                    <span className="text-[18px] font-medium text-[#273442]">
                                       {currency.symbol}
                                     </span>
-                                    <span className="font-mono text-[32px] sm:text-[40px] font-bold text-[#302044] leading-none tracking-tight">
+                                    <span className="font-mono text-[32px] sm:text-[40px] font-bold text-[#273442] leading-none tracking-tight">
                                       {ngnPrice}
                                     </span>
                                   </div>
@@ -159,7 +159,7 @@ export default function PerDivisionPricing({ isAnnual }) {
                                   </div>
                                 </>
                               ) : (
-                                <div className="font-mono text-[28px] sm:text-[32px] font-bold text-[#302044] leading-none tracking-tight">
+                                <div className="font-mono text-[28px] sm:text-[32px] font-bold text-[#273442] leading-none tracking-tight">
                                   Custom
                                 </div>
                               )}
@@ -172,8 +172,8 @@ export default function PerDivisionPricing({ isAnnual }) {
                               className={cn(
                                 "w-full h-11 font-bold uppercase tracking-widest text-[11px] rounded-sm mb-8",
                                 isHighlighted
-                                  ? "bg-[#302044] hover:bg-[#603B86] text-white border-none shadow-md"
-                                  : "border-rule text-[#302044] hover:bg-[#F6F2FA]",
+                                  ? "bg-[#273442] hover:bg-[#315574] text-white border-none shadow-md"
+                                  : "border-rule text-[#273442] hover:bg-[#EFF4F8]",
                               )}
                             >
                               <Link to="/contact">{tier.cta}</Link>
@@ -184,7 +184,7 @@ export default function PerDivisionPricing({ isAnnual }) {
                               {tier.features.map((feature, i) => (
                                 <li key={i} className="flex items-start gap-3">
                                   <RiCheckLine className="w-4 h-4 text-emerald-500 shrink-0 mt-0.5" />
-                                  <span className="text-[13px] text-[#544A61] font-medium leading-[1.4]">
+                                  <span className="text-[13px] text-[#485765] font-medium leading-[1.4]">
                                     {feature}
                                   </span>
                                 </li>
@@ -208,7 +208,7 @@ export default function PerDivisionPricing({ isAnnual }) {
             </p>
             <button
               onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
-              className="group inline-flex items-center gap-2 text-[13px] font-bold text-[#302044] uppercase tracking-widest hover:text-accent transition-colors"
+              className="group inline-flex items-center gap-2 text-[13px] font-bold text-[#273442] uppercase tracking-widest hover:text-accent transition-colors"
             >
               Get everything in the Unified Plan
               <RiArrowRightUpLine className="w-4 h-4 transition-transform duration-300 group-hover:translate-x-1 group-hover:-translate-y-1" />

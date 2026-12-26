@@ -51,7 +51,7 @@ export default function Footer() {
     >
       <div className="site-container">
         {/* ── PRE-FOOTER CTA (The "Stripe" Final Push) ── */}
-        <div className="bg-[#302044] rounded-none p-10 md:p-16 mb-20 flex flex-col md:flex-row items-center justify-between gap-8 relative overflow-hidden border border-white/10">
+        <div className="bg-[#273442] rounded-none p-10 md:p-16 mb-20 flex flex-col md:flex-row items-center justify-between gap-8 relative overflow-hidden border border-white/10">
           <div className="relative z-10 max-w-xl text-center md:text-left">
             <h2 className="text-[28px] md:text-[36px] font-black text-white leading-[1.1] tracking-tight mb-4">
               Ready to build the future of your institution?
@@ -83,16 +83,16 @@ export default function Footer() {
                 alt="Commons"
                 className="h-8 w-auto object-contain"
               />
-              <span className="font-sans font-black text-[20px] text-[#302044] tracking-tight">
+              <span className="font-sans font-black text-[20px] text-[#273442] tracking-tight">
                 Commons
               </span>
             </Link>
 
-            <button className="flex items-center gap-2 text-[14px] font-bold text-[#544A61] hover:text-[#302044] transition-colors mb-4 px-3 py-1.5 rounded-lg hover:bg-[#F6F2FA]">
+            <button className="flex items-center gap-2 text-[14px] font-bold text-[#485765] hover:text-[#273442] transition-colors mb-4 px-3 py-1.5 rounded-lg hover:bg-[#EFF4F8]">
               <RiGlobalLine className="w-5 h-5 text-subtle" />
               English (NG)
             </button>
-            <p className="text-[13px] text-[#544A61] leading-[1.6] max-w-[200px] mt-2 pl-3">
+            <p className="text-[13px] text-[#485765] leading-[1.6] max-w-[200px] mt-2 pl-3">
               <span className="font-bold">Commons</span> is a registered
               trademark of Commons Plc.
             </p>
@@ -102,7 +102,7 @@ export default function Footer() {
           <div className="md:col-span-12 lg:col-span-9 grid grid-cols-2 md:grid-cols-4 gap-8">
             {footerLinks.map((section, idx) => (
               <div key={idx}>
-                <h4 className="text-[15px] font-black text-[#302044] mb-5 tracking-tight">
+                <h4 className="text-[15px] font-black text-[#273442] mb-5 tracking-tight">
                   {section.title}
                 </h4>
                 <ul className="space-y-3.5">
@@ -110,7 +110,7 @@ export default function Footer() {
                     <li key={linkIdx}>
                       <Link
                         to={link.href}
-                        className="group text-[14px] font-medium text-[#544A61] hover:text-accent transition-colors flex items-center gap-2"
+                        className="group text-[14px] font-medium text-[#485765] hover:text-accent transition-colors flex items-center gap-2"
                       >
                         {link.label}
                         {link.badge && (
@@ -130,17 +130,17 @@ export default function Footer() {
         {/* ── BOTTOM STRIP: Legal & Live Tickers ── */}
         <div className="flex flex-col md:flex-row items-center justify-between pt-8 border-t border-rule gap-6">
           {/* Legal / Copyright */}
-          <div className="flex flex-wrap items-center justify-center md:justify-start gap-x-6 gap-y-2 text-[13px] font-medium text-[#544A61]">
+          <div className="flex flex-wrap items-center justify-center md:justify-start gap-x-6 gap-y-2 text-[13px] font-medium text-[#485765]">
             <span>&copy; {new Date().getFullYear()} Commons Plc.</span>
             <Link
               to="/privacy"
-              className="hover:text-[#302044] transition-colors"
+              className="hover:text-[#273442] transition-colors"
             >
               Privacy Policy
             </Link>
             <Link
               to="/terms"
-              className="hover:text-[#302044] transition-colors"
+              className="hover:text-[#273442] transition-colors"
             >
               Terms of Service
             </Link>
@@ -148,10 +148,10 @@ export default function Footer() {
 
           {/* Market Tickers (Pill Design) */}
           <div className="flex items-center gap-3">
-            <div className="flex items-center bg-[#F6F2FA] border border-rule px-3.5 py-1.5 rounded-full text-[12px] font-mono font-bold text-[#544A61] shadow-sm">
+            <div className="flex items-center bg-[#EFF4F8] border border-rule px-3.5 py-1.5 rounded-full text-[12px] font-mono font-bold text-[#485765] shadow-sm">
               NGX: CMMN
             </div>
-            <div className="flex items-center bg-[#F6F2FA] border border-rule px-3.5 py-1.5 rounded-full text-[12px] font-mono font-bold text-[#544A61] shadow-sm">
+            <div className="flex items-center bg-[#EFF4F8] border border-rule px-3.5 py-1.5 rounded-full text-[12px] font-mono font-bold text-[#485765] shadow-sm">
               LSE: CMMN
             </div>
           </div>

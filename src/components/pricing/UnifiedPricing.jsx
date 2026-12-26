@@ -40,7 +40,7 @@ export default function UnifiedPricing({ isAnnual }) {
 
   return (
     <section
-      className="bg-[#F6F2FA] py-24 lg:py-32 font-sans border-b border-rule"
+      className="bg-[#EFF4F8] py-24 lg:py-32 font-sans border-b border-rule"
       aria-label="Unified Platform Pricing"
     >
       <div className="site-container max-w-6xl">
@@ -50,7 +50,7 @@ export default function UnifiedPricing({ isAnnual }) {
             initial="hidden"
             animate={inView ? "show" : "hidden"}
             variants={fadeUp}
-            className="text-[28px] sm:text-[32px] font-medium text-[#302044] tracking-tight mb-4"
+            className="text-[28px] sm:text-[32px] font-medium text-[#273442] tracking-tight mb-4"
           >
             Unified Platform Pricing
           </motion.h2>
@@ -58,7 +58,7 @@ export default function UnifiedPricing({ isAnnual }) {
             initial="hidden"
             animate={inView ? "show" : "hidden"}
             variants={fadeUp}
-            className="text-[16px] text-[#544A61] max-w-2xl mx-auto"
+            className="text-[16px] text-[#485765] max-w-2xl mx-auto"
           >
             Our unified platform offers a comprehensive suite of tools for
             businesses looking to streamline their operations. Choose the plan
@@ -88,7 +88,7 @@ export default function UnifiedPricing({ isAnnual }) {
                 {/* Highlight Badge */}
                 {tier.tag && (
                   <div className="absolute -top-3 left-0 right-0 flex justify-center z-10">
-                    <Badge className="bg-[#302044] hover:bg-accent text-white font-bold uppercase tracking-widest text-[10px] px-3 py-1 border-none">
+                    <Badge className="bg-[#273442] hover:bg-accent text-white font-bold uppercase tracking-widest text-[10px] px-3 py-1 border-none">
                       {tier.tag}
                     </Badge>
                   </div>
@@ -98,17 +98,17 @@ export default function UnifiedPricing({ isAnnual }) {
                   className={cn(
                     "flex flex-col h-full transition-all duration-300 relative",
                     isHighlighted
-                      ? "border-[#302044] shadow-[0_20px_40px_rgba(3,105,161,0.08)] bg-white ring-1 ring-[#302044]"
+                      ? "border-[#273442] shadow-[0_20px_40px_rgba(3,105,161,0.08)] bg-white ring-1 ring-[#273442]"
                       : "border-rule shadow-sm bg-white hover:border-accent/40",
                   )}
                 >
                   <div className="p-8 flex flex-col flex-grow">
                     {/* Header */}
                     <div className="mb-6">
-                      <h3 className="text-[20px] font-bold text-[#302044] tracking-tight mb-2">
+                      <h3 className="text-[20px] font-bold text-[#273442] tracking-tight mb-2">
                         {tier.name}
                       </h3>
-                      <p className="text-[14px] text-[#544A61] leading-[1.5] min-h-[42px]">
+                      <p className="text-[14px] text-[#485765] leading-[1.5] min-h-[42px]">
                         {tier.description}
                       </p>
                     </div>
@@ -118,10 +118,10 @@ export default function UnifiedPricing({ isAnnual }) {
                       {!tier.enterprise ? (
                         <>
                           <div className="flex items-baseline gap-1">
-                            <span className="text-[24px] font-medium text-[#302044]">
+                            <span className="text-[24px] font-medium text-[#273442]">
                               {currency.symbol}
                             </span>
-                            <span className="font-mono text-[40px] sm:text-[48px] font-bold text-[#302044] leading-none tracking-tight">
+                            <span className="font-mono text-[40px] sm:text-[48px] font-bold text-[#273442] leading-none tracking-tight">
                               {ngnPrice}
                             </span>
                             <span className="text-[14px] font-medium text-subtle ml-1">
@@ -141,7 +141,7 @@ export default function UnifiedPricing({ isAnnual }) {
                           </div>
                         </>
                       ) : (
-                        <div className="font-mono text-[32px] sm:text-[36px] font-bold text-[#302044] leading-none tracking-tight">
+                        <div className="font-mono text-[32px] sm:text-[36px] font-bold text-[#273442] leading-none tracking-tight">
                           Custom
                         </div>
                       )}
@@ -154,8 +154,8 @@ export default function UnifiedPricing({ isAnnual }) {
                       className={cn(
                         "w-full h-12 font-bold uppercase tracking-widest text-[12px] rounded-sm mb-8",
                         isHighlighted
-                          ? "bg-[#302044] hover:bg-[#603B86] text-white border-none shadow-md"
-                          : "border-rule text-[#302044] hover:bg-[#F6F2FA]",
+                          ? "bg-[#273442] hover:bg-[#315574] text-white border-none shadow-md"
+                          : "border-rule text-[#273442] hover:bg-[#EFF4F8]",
                       )}
                     >
                       <Link to={tier.ctaHref}>{tier.cta}</Link>
@@ -171,7 +171,7 @@ export default function UnifiedPricing({ isAnnual }) {
                         {tier.features.map((feature, i) => (
                           <li key={i} className="flex items-start gap-3">
                             <RiCheckLine className="w-5 h-5 text-emerald-500 shrink-0 mt-0.5" />
-                            <span className="text-[14px] text-[#544A61] font-medium leading-[1.4]">
+                            <span className="text-[14px] text-[#485765] font-medium leading-[1.4]">
                               {feature}
                             </span>
                           </li>

@@ -25,7 +25,7 @@ export default function CareerCTA() {
   return (
     <section className="relative py-24 lg:py-32 font-sans overflow-hidden">
       {/* ─── Moody, Structural Abstract Background ─── */}
-      <div className="absolute inset-0 z-0 bg-[#0A2540]">
+      <div className="absolute inset-0 z-0 bg-[#302044]">
         <img
           // Using a dark, sleek, wavy texture instead of glowing liquid
           src="https://images.unsplash.com/photo-1604871000636-074fa5117945?q=80&w=2670&auto=format&fit=crop"
@@ -33,9 +33,9 @@ export default function CareerCTA() {
           className="w-full h-full object-cover scale-105 grayscale opacity-40"
         />
         {/* Heavy, flat dark navy overlay to completely kill any glow */}
-        <div className="absolute inset-0 bg-[#0A2540]/80" />
+        <div className="absolute inset-0 bg-[#302044]/80" />
         {/* Deep vignette to ground the edges */}
-        <div className="absolute inset-0 bg-gradient-to-t from-[#06182c] via-transparent to-[#06182c]/50" />
+        <div className="absolute inset-0 bg-gradient-to-t from-[#21152E] via-transparent to-[#21152E]/50" />
       </div>
 
       <div className="site-container relative z-10 max-w-4xl text-center">
@@ -62,7 +62,7 @@ export default function CareerCTA() {
             {/* Primary Action */}
             <Button
               asChild
-              className="h-14 px-8 rounded-none bg-white hover:bg-slate-100 text-[#0A2540] font-bold text-[15px] shadow-lg hover:shadow-xl hover:-translate-y-0.5 transition-all duration-300"
+              className="h-14 px-8 rounded-none bg-white hover:bg-slate-100 text-[#302044] font-bold text-[15px] shadow-lg hover:shadow-xl hover:-translate-y-0.5 transition-all duration-300"
             >
               <a href="#open-roles" className="flex items-center gap-2">
                 See all open roles
@@ -72,11 +72,11 @@ export default function CareerCTA() {
 
             {/* Secondary Action */}
             <a
-              href="mailto:careers@foundry.com"
+              href="mailto:careers@commons.example"
               className="group flex items-center gap-2 text-[15px] font-semibold text-white hover:text-white transition-colors px-4 py-2"
             >
               <RiMailLine className="w-5 h-5 text-white group-hover:text-white transition-colors" />
-              careers@foundry.com
+              careers@commons.example
             </a>
           </motion.div>
         </motion.div>

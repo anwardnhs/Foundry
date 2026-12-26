@@ -22,7 +22,7 @@ const arcCards = [
     id: "team-1",
     src: "https://images.unsplash.com/photo-1531123897727-8f129e1688ce?auto=format&fit=crop&w=800&q=85",
     fallback: nalediImg,
-    alt: "African woman leader at Foundry",
+    alt: "African woman leader at Commons",
     height: "h-[260px] sm:h-[330px] lg:h-[380px]",
     rotateY: 10,
     delay: 0.18,
@@ -31,7 +31,7 @@ const arcCards = [
     id: "team-2",
     src: "https://images.unsplash.com/photo-1506277886164-e25aa3f4ef7f?auto=format&fit=crop&w=800&q=85",
     fallback: tundeImg,
-    alt: "African technology executive at Foundry",
+    alt: "African technology executive at Commons",
     height: "h-[235px] sm:h-[295px] lg:h-[340px]",
     rotateY: 4,
     delay: 0.08,
@@ -40,7 +40,7 @@ const arcCards = [
     id: "team-3",
     src: "https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?auto=format&fit=crop&w=800&q=85",
     fallback: damilolaImg,
-    alt: "Operations leader at Foundry",
+    alt: "Operations leader at Commons",
     height: "h-[235px] sm:h-[295px] lg:h-[340px]",
     rotateY: -4,
     delay: 0.08,
@@ -49,7 +49,7 @@ const arcCards = [
     id: "team-4",
     src: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=800&q=85",
     fallback: amiraImg,
-    alt: "Engineering specialist at Foundry",
+    alt: "Engineering specialist at Commons",
     height: "h-[260px] sm:h-[330px] lg:h-[380px]",
     rotateY: -10,
     delay: 0.18,
@@ -132,7 +132,7 @@ export default function Hero() {
     <section
       ref={ref}
       onMouseMove={handleMouseMove}
-      className="relative w-full pt-32 pb-16 lg:pt-40 lg:pb-24 bg-[#F6F9FC] overflow-hidden"
+      className="relative w-full pt-32 pb-16 lg:pt-40 lg:pb-24 bg-[#F6F2FA] overflow-hidden"
     >
       {/* ─── Unsplash Soft White Architectural Texture ─── */}
       <div className="pointer-events-none absolute inset-0 z-0">
@@ -142,7 +142,7 @@ export default function Hero() {
           aria-hidden="true"
           className="w-full h-full object-cover opacity-[0.22] grayscale contrast-110"
         />
-        <div className="absolute inset-0 bg-gradient-to-b from-[#F6F9FC]/65 via-white/75 to-white" />
+        <div className="absolute inset-0 bg-gradient-to-b from-[#F6F2FA]/65 via-white/75 to-white" />
       </div>
 
       {/* ─── Animated SVG Backdrop & Connecting Arcs ─── */}
@@ -163,7 +163,7 @@ export default function Hero() {
               height="32"
               patternUnits="userSpaceOnUse"
             >
-              <circle cx="1.5" cy="1.5" r="1.2" fill="#CBD5E1" fillOpacity="0.6" />
+              <circle cx="1.5" cy="1.5" r="1.2" fill="#D8CAE6" fillOpacity="0.6" />
             </pattern>
             <radialGradient id="hero-grid-mask" cx="50%" cy="40%" r="55%">
               <stop offset="0%" stopColor="white" stopOpacity="1" />
@@ -183,7 +183,7 @@ export default function Hero() {
 
           <motion.path
             d="M 80 420 Q 720 560 1360 420"
-            stroke="#0A2540"
+            stroke="#302044"
             strokeOpacity="0.09"
             strokeWidth="1.5"
             strokeDasharray="6 6"
@@ -193,7 +193,7 @@ export default function Hero() {
           />
           <motion.path
             d="M 160 220 Q 720 120 1280 220"
-            stroke="#0A2540"
+            stroke="#302044"
             strokeOpacity="0.07"
             strokeWidth="1.5"
             initial={{ pathLength: 0 }}
@@ -205,7 +205,7 @@ export default function Hero() {
             cx="210"
             cy="210"
             r="5"
-            fill="#0A2540"
+            fill="#302044"
             fillOpacity="0.18"
             animate={{ y: [0, -8, 0] }}
             transition={{ duration: 4.5, repeat: Infinity, ease: "easeInOut" }}
@@ -214,7 +214,7 @@ export default function Hero() {
             cx="1230"
             cy="210"
             r="6"
-            fill="#0A2540"
+            fill="#302044"
             fillOpacity="0.18"
             animate={{ y: [0, 8, 0] }}
             transition={{ duration: 5, repeat: Infinity, ease: "easeInOut" }}
@@ -225,19 +225,19 @@ export default function Hero() {
       <div className="site-container relative z-10">
         {/* ─── Centered Editorial Headline & Pill CTA ─── */}
         <div className="max-w-4xl mx-auto flex flex-col items-center text-center">
-          <h1 className="text-[40px] sm:text-[56px] lg:text-[68px] leading-[1.08] tracking-[-0.03em] text-[#0A2540] mb-5">
+          <h1 className="text-[40px] sm:text-[56px] lg:text-[68px] leading-[1.08] tracking-[-0.03em] text-[#302044] mb-5">
             <span className="block overflow-hidden pb-1">
               <motion.span
                 initial={{ y: "100%", opacity: 0 }}
                 animate={inView ? { y: "0%", opacity: 1 } : {}}
                 transition={{ duration: 0.75, ease: [0.16, 1, 0.3, 1] }}
-                className="block font-normal text-[#425466]"
+                className="block font-normal text-[#544A61]"
               >
                 Bridging Innovation,
               </motion.span>
             </span>
 
-            <span className="block font-bold text-[#0A2540] mt-1">
+            <span className="block font-bold text-[#302044] mt-1">
               Built for{" "}
               <span className="relative inline-block align-bottom">
                 <AnimatePresence mode="wait">
@@ -247,7 +247,7 @@ export default function Hero() {
                     animate={{ y: 0, opacity: 1 }}
                     exit={{ y: -24, opacity: 0 }}
                     transition={{ duration: 0.45, ease: [0.16, 1, 0.3, 1] }}
-                    className="inline-block text-[#0A2540]"
+                    className="inline-block text-[#302044]"
                   >
                     {rotatingWords[wordIndex]}
                   </motion.span>
@@ -262,7 +262,7 @@ export default function Hero() {
                   <motion.path
                     key={wordIndex}
                     d="M 4 9 Q 140 2 276 8"
-                    stroke="#0A2540"
+                    stroke="#302044"
                     strokeWidth="3"
                     strokeLinecap="round"
                     initial={{ pathLength: 0, opacity: 0.2 }}
@@ -278,7 +278,7 @@ export default function Hero() {
             initial={{ opacity: 0, y: 18 }}
             animate={inView ? { opacity: 1, y: 0 } : {}}
             transition={{ duration: 0.7, delay: 0.2, ease: [0.16, 1, 0.3, 1] }}
-            className="text-[16px] sm:text-[18px] text-[#425466] leading-[1.65] max-w-xl mx-auto mb-8 font-normal"
+            className="text-[16px] sm:text-[18px] text-[#544A61] leading-[1.65] max-w-xl mx-auto mb-8 font-normal"
           >
             One simple platform to run your teams, manage daily work, and keep
             everything moving smoothly.
@@ -293,7 +293,7 @@ export default function Hero() {
           >
             <Link
               to="/products"
-              className="group inline-flex items-center gap-3 rounded-full bg-[#0A2540] text-white pl-7 pr-3 py-2.5 text-[14px] font-semibold transition-all duration-300 hover:bg-[#13385E] shadow-[0_14px_34px_rgba(10,37,64,0.2)]"
+              className="group inline-flex items-center gap-3 rounded-full bg-[#302044] text-white pl-7 pr-3 py-2.5 text-[14px] font-semibold transition-all duration-300 hover:bg-[#13385E] shadow-[0_14px_34px_rgba(10,37,64,0.2)]"
             >
               <span>Explore our platform</span>
               <span className="w-8 h-8 rounded-full bg-white/15 flex items-center justify-center transition-transform duration-300 group-hover:translate-x-1 group-hover:bg-white/25">
@@ -331,7 +331,7 @@ export default function Hero() {
                   rotateY: { type: "spring", stiffness: 220, damping: 24 },
                 }}
                 style={{ transformStyle: "preserve-3d" }}
-                className={`${card.height} relative rounded-3xl overflow-hidden bg-[#0A2540]/10 ring-1 ring-black/[0.06] shadow-[0_20px_48px_rgba(10,37,64,0.14)] cursor-pointer`}
+                className={`${card.height} relative rounded-3xl overflow-hidden bg-[#302044]/10 ring-1 ring-black/[0.06] shadow-[0_20px_48px_rgba(10,37,64,0.14)] cursor-pointer`}
               >
                 <img
                   src={card.src}
@@ -343,7 +343,7 @@ export default function Hero() {
                   }}
                   className="w-full h-full object-cover object-top transition-transform duration-500"
                 />
-                <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#0A2540]/25 via-transparent to-transparent" />
+                <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#302044]/25 via-transparent to-transparent" />
               </motion.div>
             );
           })}
@@ -371,17 +371,17 @@ export default function Hero() {
                 <div
                   className={`mb-3 w-10 h-10 rounded-xl flex items-center justify-center transition-colors duration-300 ${
                     isActive
-                      ? "bg-[#0A2540] text-white shadow-md"
-                      : "bg-[#0A2540]/[0.06] text-[#0A2540]"
+                      ? "bg-[#302044] text-white shadow-md"
+                      : "bg-[#302044]/[0.06] text-[#302044]"
                   }`}
                 >
                   {pillar.icon}
                 </div>
 
-                <h2 className="text-[18px] font-semibold text-[#0A2540] mb-2 tracking-tight">
+                <h2 className="text-[18px] font-semibold text-[#302044] mb-2 tracking-tight">
                   {pillar.title}
                 </h2>
-                <p className="text-[14px] text-[#425466] leading-[1.6]">
+                <p className="text-[14px] text-[#544A61] leading-[1.6]">
                   {pillar.description}
                 </p>
 
@@ -389,7 +389,7 @@ export default function Hero() {
                   <motion.div
                     layoutId="hero-pillar-indicator"
                     transition={{ type: "spring", stiffness: 350, damping: 30 }}
-                    className="mt-4 h-0.5 w-12 rounded-full bg-[#0A2540]"
+                    className="mt-4 h-0.5 w-12 rounded-full bg-[#302044]"
                   />
                 )}
               </motion.button>

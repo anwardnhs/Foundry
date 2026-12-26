@@ -51,7 +51,7 @@ export default function FoundersNote() {
                 />
               </div>
               <div>
-                <h3 className="text-xl font-semibold text-[#0A2540] tracking-tight">
+                <h3 className="text-xl font-semibold text-[#302044] tracking-tight">
                   Tunde Adesanya
                 </h3>
                 <div className="text-sm text-subtle mt-1">
@@ -71,14 +71,14 @@ export default function FoundersNote() {
 
               <div className="relative">
                 <RiDoubleQuotesL
-                  className="mb-4 text-3xl text-[#0A2540]/25"
+                  className="mb-4 text-3xl text-[#302044]/25"
                   aria-hidden="true"
                 />
-                <h2 className="text-[30px] sm:text-[42px] font-medium text-[#0A2540] leading-[1.12] tracking-[-0.02em] mb-7 max-w-[20ch]">
+                <h2 className="text-[30px] sm:text-[42px] font-medium text-[#302044] leading-[1.12] tracking-[-0.02em] mb-7 max-w-[20ch]">
                   Good software should make difficult work feel simpler.
                 </h2>
                 <p className="text-base sm:text-lg leading-8 text-[#334155] max-w-[58ch]">
-                  Foundry was founded on the belief that enterprise software
+                  Commons was founded on the belief that enterprise software
                   should empower organizations to achieve more with less
                   friction. Our mission is to deliver innovative solutions that
                   streamline complex processes, enhance collaboration, and drive

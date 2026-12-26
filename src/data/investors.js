@@ -35,7 +35,7 @@ export const listings = [
   {
     id: "ngx",
     exchange: "Nigerian Exchange Group",
-    ticker: "FDRY",
+    ticker: "CMMN",
     prefix: "NGX",
     sharesInIssue: "15,000,000,000",
     closingPrice: "NGN 3,078",
@@ -48,7 +48,7 @@ export const listings = [
   {
     id: "lse",
     exchange: "London Stock Exchange",
-    ticker: "FDRY",
+    ticker: "CMMN",
     prefix: "LSE",
     sharesInIssue: "15,000,000,000",
     closingPrice: "—",
@@ -75,6 +75,12 @@ export const shareholders = [
     type: "founder",
     percent: "8.20%",
 
+  },
+  {
+    name: "Danhassan & Co.",
+    classification: "Strategic shareholder",
+    type: "institutional",
+    percent: "22.00%",
   },
   {
     name: "Stanbic IBTC Asset Management",
@@ -141,7 +147,7 @@ export const shareholders = [
     name: "All Other Shareholders",
     classification: "Retail & Public Float",
     type: "public",
-    percent: "51.69%",
+    percent: "29.69%",
     note: null,
     hidden: true,
   },

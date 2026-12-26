@@ -27,7 +27,7 @@ export default function MetricsStrip() {
 
   return (
     <section
-      className="bg-[#F6F9FC] border-b border-rule font-sans"
+      className="bg-[#F6F2FA] border-b border-rule font-sans"
       aria-label="Key Financial Metrics"
     >
       <div className="site-container">
@@ -58,7 +58,7 @@ export default function MetricsStrip() {
               </div>
 
               {/* Massive Static Number */}
-              <div className="text-[40px] lg:text-[48px] font-medium text-[#0A2540] tracking-tight leading-none mb-3">
+              <div className="text-[40px] lg:text-[48px] font-medium text-[#302044] tracking-tight leading-none mb-3">
                 {metric.value}
               </div>
 
@@ -74,7 +74,7 @@ export default function MetricsStrip() {
                     </span>
                   </>
                 ) : (
-                  <span className="text-[13px] font-medium text-[#425466]">
+                  <span className="text-[13px] font-medium text-[#544A61]">
                     {metric.change}
                   </span>
                 )}

@@ -1,5 +1,5 @@
 {
-  "name": "foundry-web",
+  "name": "commons-web",
   "private": true,
   "version": "0.0.0",
   "packageManager": "npm@11.5.0",

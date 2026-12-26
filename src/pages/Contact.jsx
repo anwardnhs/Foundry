@@ -1,228 +1,73 @@
 import { useState } from "react";
-import { motion, AnimatePresence } from "framer-motion";
-import {
-  RiArrowRightLine,
-  RiCheckLine,
-  RiMapPinLine,
-  RiMailLine,
-  RiPhoneLine,
-} from "react-icons/ri";
-import { Button } from "@/components/ui/button";
-import { Input } from "@/components/ui/input";
-import { cn } from "@/lib/utils";
-
-// Make sure your map.svg is in this exact folder
-import mapSvg from "@/assets/images/map.svg";
-
-// --- Animation Variants ---
-const fadeUp = {
-  hidden: { opacity: 0, y: 20 },
-  show: {
-    opacity: 1,
-    y: 0,
-    transition: { duration: 0.6, ease: [0.16, 1, 0.3, 1] },
-  },
-};
-
-// --- Updated Token Inputs ---
-const inputClass = cn(
-  "h-11 rounded-xl border-rule bg-white px-4 text-[14px] text-ink font-sans",
-  "placeholder:text-subtle/50 shadow-sm transition-all duration-200",
-  "hover:border-subtle/30",
-  "focus-visible:border-accent focus-visible:ring-4 focus-visible:ring-accent/10 focus-visible:outline-none",
-);
+import { Link } from "react-router-dom";
+import { RiArrowRightLine, RiArrowRightUpLine, RiCheckLine } from "react-icons/ri";
+import "./AccessPages.css";
 
 export default function Contact() {
-  const [submitted, setSubmitted] = useState(false);
-
-  const handleSubmit = (e) => {
-    e.preventDefault();
-    setSubmitted(true);
-  };
-
+  const [request, setRequest] = useState(null);
+  function prepareRequest(event) {
+    event.preventDefault();
+    setRequest(Object.fromEntries(new FormData(event.currentTarget)));
+  }
+  function downloadRequest() {
+    const body = Object.entries(request).map(([key, value]) => key + ": " + value).join("\n");
+    const url = URL.createObjectURL(new Blob([body], { type: "text/plain" }));
+    const a = document.createElement("a");
+    a.href = url;
+    a.download = "commons-demo-request.txt";
+    a.click();
+    URL.revokeObjectURL(url);
+  }
   return (
-    <div className="min-h-screen bg-[#F6F9FC] font-sans selection:bg-accent/20 pt-32 pb-20 px-6 flex flex-col items-center">
-      {/* --- Educative Hero Section --- */}
-      <motion.div
-        initial="hidden"
-        animate="show"
-        variants={fadeUp}
-        className="max-w-3xl text-center mb-12"
-      >
-        <p className="text-[13px] font-bold tracking-widest text-accent uppercase mb-4">
-          Connect with us
-        </p>
-        <h1 className="text-[40px] md:text-[48px] font-bold text-ink leading-tight tracking-tight mb-6">
-          Let's build the future together.
-        </h1>
-        <p className="text-[16px] text-subtle leading-relaxed max-w-2xl mx-auto">
-          Whether you’re looking to deploy BridgeIntelligence AI across your
-          enterprise, explore compliance solutions, or just talk technical
-          specs, our team is ready to guide you.
-        </p>
-      </motion.div>
-
-      {/* --- Main Card Layout --- */}
-      <motion.div
-        initial={{ opacity: 0, y: 40 }}
-        animate={{ opacity: 1, y: 0 }}
-        transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1], delay: 0.1 }}
-        className="w-full max-w-[1100px] bg-white rounded-[24px] shadow-[0_20px_40px_rgb(10,37,64,0.06)] border border-rule overflow-hidden flex flex-col lg:flex-row"
-      >
-        {/* === LEFT SIDE: Interactive Form === */}
-        <div className="flex-1 p-10 lg:p-14 z-10 bg-white">
-          <AnimatePresence mode="wait">
-            {submitted ? (
-              <motion.div
-                key="success"
-                initial={{ opacity: 0, scale: 0.95 }}
-                animate={{ opacity: 1, scale: 1 }}
-                className="h-full flex flex-col items-center justify-center text-center py-10"
-              >
-                <div className="w-16 h-16 rounded-full bg-green-50 border border-green-100 flex items-center justify-center mb-6">
-                  <RiCheckLine className="w-8 h-8 text-green-500" />
+    <main className="commons-access demo-page">
+      <div className="access-wrap">
+        <div className="demo-intro">
+          <p className="access-kicker">Commons · Contact</p>
+          <h1>Request a demo</h1>
+          <p>See how Commons can support your organisation. Tell us a little about your team and what you’d like to explore.</p>
+        </div>
+        <div className="demo-layout">
+          <section className="access-panel" aria-label="Demo request">
+            {request ? (
+              <div className="request-done" role="status">
+                <span className="access-icon"><RiCheckLine size={24} /></span>
+                <h2>Your request is ready</h2>
+                <p>Download a copy of your details to share with the Commons team. This form does not send requests yet.</p>
+                <div className="access-actions">
+                  <button className="access-primary" onClick={downloadRequest}>Download request <RiArrowRightLine /></button>
+                  <button className="access-secondary" onClick={() => setRequest(null)}>Start again</button>
                 </div>
-                <h3 className="text-[24px] font-bold text-ink tracking-tight mb-3">
-                  Request received.
-                </h3>
-                <p className="text-[15px] text-subtle leading-relaxed max-w-[320px] mb-8">
-                  A product specialist will review your requirements and reach
-                  out via email within one business day.
-                </p>
-                <Button
-                  onClick={() => setSubmitted(false)}
-                  variant="outline"
-                  className="rounded-full text-[13px] font-semibold text-ink border-rule hover:bg-gray-50"
-                >
-                  Send another message
-                </Button>
-              </motion.div>
+              </div>
             ) : (
-              <motion.form
-                key="form"
-                initial="hidden"
-                animate="show"
-                variants={fadeUp}
-                onSubmit={handleSubmit}
-                className="flex flex-col gap-6"
-              >
-                <div className="mb-2">
-                  <h2 className="text-[20px] font-bold text-ink tracking-tight">
-                    Get in touch
-                  </h2>
-                  <p className="text-[14px] text-subtle mt-1">
-                    Fill out the form below and we'll route you to the right
-                    expert.
-                  </p>
+              <form onSubmit={prepareRequest} className="access-form">
+                <div className="form-heading"><h2>Your details</h2><p>All fields are required unless marked optional.</p></div>
+                <div className="access-fields">
+                  <label>Full name<input name="Name" autoComplete="name" placeholder="Your full name" required /></label>
+                  <label>Organisation<input name="Organisation" autoComplete="organization" placeholder="Company name" required /></label>
                 </div>
-
-                <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
-                  <div className="flex flex-col gap-2">
-                    <label className="text-[12px] font-semibold text-ink">
-                      Full Name
-                    </label>
-                    <Input
-                      type="text"
-                      placeholder="Jane Doe"
-                      className={inputClass}
-                      required
-                    />
-                  </div>
-                  <div className="flex flex-col gap-2">
-                    <label className="text-[12px] font-semibold text-ink">
-                      Company
-                    </label>
-                    <Input
-                      type="text"
-                      placeholder="Acme Corp"
-                      className={inputClass}
-                      required
-                    />
-                  </div>
-                </div>
-
-                <div className="flex flex-col gap-2">
-                  <label className="text-[12px] font-semibold text-ink">
-                    Work Email
-                  </label>
-                  <Input
-                    type="email"
-                    placeholder="jane@company.com"
-                    className={inputClass}
-                    required
-                  />
-                  <p className="text-[11px] text-subtle/80 pl-1">
-                    Please use your corporate email to ensure faster
-                    verification.
-                  </p>
-                </div>
-
-                <div className="flex flex-col gap-2">
-                  <label className="text-[12px] font-semibold text-ink">
-                    How can we help?
-                  </label>
-                  <select
-                    required
-                    className={cn(inputClass, "w-full appearance-none")}
-                    defaultValue=""
-                  >
-                    <option value="" disabled>
-                      Select an enquiry type
-                    </option>
-                    <option value="sales">Sales & Pricing</option>
-                    <option value="demo">Enterprise Demo</option>
-                    <option value="technical">Technical Integration</option>
-                    <option value="partnership">Partnerships</option>
-                  </select>
-                </div>
-
-                <div className="flex flex-col gap-2">
-                  <label className="text-[12px] font-semibold text-ink">
-                    Project Details
-                  </label>
-                  <textarea
-                    placeholder="Tell us about your infrastructure, compliance needs, or specific pain points..."
-                    rows={4}
-                    className={cn(
-                      inputClass,
-                      "h-auto resize-none py-3 leading-relaxed",
-                    )}
-                    required
-                  />
-                </div>
-
-                <Button
-                  type="submit"
-                  className={cn(
-                    "h-12 w-full mt-4 rounded-none",
-                    "bg-[#0a2540] text-white font-semibold text-[14px]",
-                    "shadow-[0_8px_20px_rgba(10,37,64,0.15)]",
-                    "hover:bg-[#12365c] hover:-translate-y-0.5 transition-all duration-200",
-                    "flex items-center justify-center gap-2 group",
-                  )}
-                >
-                  Submit Request
-                  <RiArrowRightLine className="w-4 h-4 transition-transform duration-200 group-hover:translate-x-1" />
-                </Button>
-              </motion.form>
+                <label>Work email<input name="Email" type="email" autoComplete="email" placeholder="you@company.com" required /></label>
+                <label>Area of interest<select name="Interest" defaultValue="" required>
+                  <option value="" disabled>Select an area</option>
+                  <option>Enterprise demo</option><option>Cloud infrastructure</option><option>Data and analytics</option><option>Partnerships</option><option>Other enquiry</option>
+                </select></label>
+                <label>What would you like to discuss? <span className="optional">Optional</span><textarea name="Details" rows={4} placeholder="Share a little about your goals" /></label>
+                <button className="access-primary" type="submit">Prepare request <RiArrowRightLine size={19} /></button>
+              </form>
             )}
-          </AnimatePresence>
+          </section>
+          <aside className="demo-aside">
+            <p className="access-kicker">The conversation</p>
+            <h2>What to expect</h2>
+            <ol>
+              <li><span>01</span><div><strong>Your priorities</strong><p>Share the challenges and opportunities your team is exploring.</p></div></li>
+              <li><span>02</span><div><strong>A tailored walkthrough</strong><p>Identify the Commons capabilities most relevant to your organisation.</p></div></li>
+              <li><span>03</span><div><strong>Next steps</strong><p>Discuss the right path for evaluation and implementation.</p></div></li>
+            </ol>
+            <Link className="access-text-link" to="/login">Already have an account? Sign in <RiArrowRightUpLine /></Link>
+          </aside>
         </div>
-
-        {/* === RIGHT SIDE: Map & Floating Info Card === */}
-        <div className="relative w-full lg:w-[45%] bg-[#F6F9FC] border-t lg:border-t-0 lg:border-l border-rule overflow-hidden p-8 lg:p-12 flex flex-col justify-end min-h-[400px]">
-          {/* Map Background Integration (True Color) */}
-          <div className="absolute inset-0 z-0">
-            <img
-              src={mapSvg}
-              alt="Map Background"
-              className="w-full h-full object-cover"
-            />
-          </div>
-
-          {/* Floating Info Card (Glassmorphism to ensure readability) */}
-        </div>
-      </motion.div>
-    </div>
+      </div>
+    </main>
   );
 }
+

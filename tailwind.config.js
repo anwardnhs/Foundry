@@ -10,12 +10,14 @@ export default {
   theme: {
   	extend: {
   		colors: {
-  			ink: '#0A0A0A',
-  			slate: '#1C1C1E',
-  			mist: '#F5F5F7',
-  			accent: '#004ADD',
-  			subtle: '#6E6E73',
-  			rule: '#E5E5EA'
+  			ink: '#261D30',
+          indigo: { 50:'#F6F2FA', 100:'#E7DDF0', 200:'#D5C9E3', 300:'#C9B5EB', 400:'#A48AD1', 500:'#8958C8', 600:'#7041A4', 700:'#603B86', 800:'#49315E', 900:'#302044' },
+          blue: { 50:'#F6F2FA', 100:'#E7DDF0', 200:'#D5C9E3', 300:'#C9B5EB', 400:'#A48AD1', 500:'#8958C8', 600:'#7041A4', 700:'#603B86', 800:'#49315E', 900:'#302044' },
+  			slate: '#302044',
+  			mist: '#F6F2FA',
+  			accent: '#7041A4',
+  			subtle: '#6B6275',
+  			rule: '#E0D7E9'
   		},
   		fontFamily: {
   			sans: [

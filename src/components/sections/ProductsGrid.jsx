@@ -6,7 +6,7 @@ import { RiArrowRightLine, RiArrowLeftLine } from "react-icons/ri";
 const products = [
   {
     id: "cloud",
-    title: "Foundry Cloud",
+    title: "Commons Cloud",
     desc: "Powerful cloud hosting on our own data centres. Your data stays local, safe, and entirely under our control with massive scalability.",
     link: "/products/cloud",
     btnLabel: "Explore Cloud",
@@ -15,7 +15,7 @@ const products = [
   },
   {
     id: "data",
-    title: "Foundry Data",
+    title: "Commons Data",
     desc: "Transform raw data into actionable insights with our advanced analytics and reporting tools, designed to help you make informed decisions. ",
     link: "/products/data",
     btnLabel: "Explore Data",
@@ -33,7 +33,7 @@ const products = [
   },
   {
     id: "enterprise",
-    title: "Foundry Enterprise",
+    title: "Commons Enterprise",
     tags: ["ERP", "OPERATIONS", "SCALE"],
     desc: "A comprehensive suite of enterprise solutions designed to streamline complex operations, enhance collaboration, and drive growth for large organizations.",
     link: "/products/enterprise",
@@ -43,7 +43,7 @@ const products = [
   },
   {
     id: "security",
-    title: "Foundry Protector",
+    title: "Commons Protector",
     desc: "Protect your digital assets with our advanced security solutions, offering robust protection against cyber threats and ensuring the integrity of your data and systems.  ",
     link: "/products/security",
     btnLabel: "Explore Security",
@@ -105,7 +105,7 @@ export default function ProductsGrid() {
                       <div className="mt-auto">
                         <Link
                           to={product.link}
-                          className="inline-flex items-center justify-center gap-2 bg-[#004ADD] text-white px-8 py-4 font-bold text-[14px] hover:bg-[#003399] transition-colors rounded-sm w-fit group-hover:-translate-y-1 group-hover:shadow-lg duration-300"
+                          className="inline-flex items-center justify-center gap-2 bg-[#7041A4] text-white px-8 py-4 font-bold text-[14px] hover:bg-[#003399] transition-colors rounded-sm w-fit group-hover:-translate-y-1 group-hover:shadow-lg duration-300"
                         >
                           {product.btnLabel}
                           <RiArrowRightLine className="w-5 h-5 transition-transform duration-300 group-hover:translate-x-1" />
@@ -138,7 +138,7 @@ export default function ProductsGrid() {
           >
             <button
               onClick={prevSlide}
-              className="w-14 h-14 rounded-full border border-slate-200 flex items-center justify-center text-slate-600 hover:bg-slate-100 hover:text-[#004ADD] hover:border-transparent hover:shadow-md transition-all duration-300"
+              className="w-14 h-14 rounded-full border border-slate-200 flex items-center justify-center text-slate-600 hover:bg-slate-100 hover:text-[#7041A4] hover:border-transparent hover:shadow-md transition-all duration-300"
               aria-label="Previous product"
             >
               <RiArrowLeftLine className="w-6 h-6" />
@@ -152,7 +152,7 @@ export default function ProductsGrid() {
                   onClick={() => setCurrentIndex(idx)}
                   className={`h-2 rounded-full transition-all duration-500 ${
                     currentIndex === idx
-                      ? "w-8 bg-[#004ADD]"
+                      ? "w-8 bg-[#7041A4]"
                       : "w-2 bg-slate-300 hover:bg-slate-400"
                   }`}
                   aria-label={`Go to slide ${idx + 1}`}
@@ -162,7 +162,7 @@ export default function ProductsGrid() {
 
             <button
               onClick={nextSlide}
-              className="w-14 h-14 rounded-full border border-slate-200 flex items-center justify-center text-slate-600 hover:bg-slate-100 hover:text-[#004ADD] hover:border-transparent hover:shadow-md transition-all duration-300"
+              className="w-14 h-14 rounded-full border border-slate-200 flex items-center justify-center text-slate-600 hover:bg-slate-100 hover:text-[#7041A4] hover:border-transparent hover:shadow-md transition-all duration-300"
               aria-label="Next product"
             >
               <RiArrowRightLine className="w-6 h-6" />

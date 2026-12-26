@@ -8,7 +8,7 @@ export default function CookieBanner() {
 
   useEffect(() => {
     // Check if user has already accepted or declined
-    const cookieConsent = localStorage.getItem("foundry_cookie_consent")
+    const cookieConsent = localStorage.getItem("commons_cookie_consent")
     if (!cookieConsent) {
       // Delay showing the banner slightly for better UX
       const timer = setTimeout(() => {
@@ -19,12 +19,12 @@ export default function CookieBanner() {
   }, [])
 
   const handleAccept = () => {
-    localStorage.setItem("foundry_cookie_consent", "accepted")
+    localStorage.setItem("commons_cookie_consent", "accepted")
     setIsVisible(false)
   }
 
   const handleDecline = () => {
-    localStorage.setItem("foundry_cookie_consent", "declined")
+    localStorage.setItem("commons_cookie_consent", "declined")
     setIsVisible(false)
   }
 
@@ -38,7 +38,7 @@ export default function CookieBanner() {
           transition={{ type: "spring", stiffness: 300, damping: 30 }}
           className="fixed bottom-4 left-4 right-4 z-[100] md:bottom-8 md:left-auto md:right-8 md:max-w-sm"
         >
-          <div className="relative overflow-hidden rounded-xl border border-[#E6ECF5] bg-white p-6 shadow-2xl">
+          <div className="relative overflow-hidden rounded-xl border border-[#E7DDF0] bg-white p-6 shadow-2xl">
             {/* Close Button */}
             <button
               onClick={handleDecline}
@@ -48,7 +48,7 @@ export default function CookieBanner() {
               <X size={18} />
             </button>
 
-            <h3 className="text-lg font-bold text-[#0F172A] mb-2">
+            <h3 className="text-lg font-bold text-[#302044] mb-2">
               We value your privacy
             </h3>
             
@@ -63,13 +63,13 @@ export default function CookieBanner() {
             <div className="flex flex-col gap-3 sm:flex-row">
               <button
                 onClick={handleAccept}
-                className="w-full rounded-md bg-[#0F172A] px-4 py-2.5 text-sm font-semibold text-white shadow-sm hover:bg-[#1E293B] transition-colors"
+                className="w-full rounded-md bg-[#302044] px-4 py-2.5 text-sm font-semibold text-white shadow-sm hover:bg-[#1E293B] transition-colors"
               >
                 Accept All
               </button>
               <button
                 onClick={handleDecline}
-                className="w-full rounded-md border border-[#E6ECF5] bg-white px-4 py-2.5 text-sm font-semibold text-[#0F172A] shadow-sm hover:bg-slate-50 transition-colors"
+                className="w-full rounded-md border border-[#E7DDF0] bg-white px-4 py-2.5 text-sm font-semibold text-[#302044] shadow-sm hover:bg-slate-50 transition-colors"
               >
                 Reject All
               </button>

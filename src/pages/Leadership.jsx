@@ -19,7 +19,7 @@ export default function Leadership() {
       <LeadershipHero />
 
       {/* ── Leadership Section Tabs ── */}
-      <div className="bg-[#F6F9FC] border-b border-rule py-6">
+      <div className="bg-[#F6F2FA] border-b border-rule py-6">
         <div className="site-container flex justify-center">
           <div
             role="tablist"
@@ -37,8 +37,8 @@ export default function Leadership() {
                   className={cn(
                     "px-5 sm:px-7 py-2.5 rounded-full text-[13px] sm:text-[14px] font-semibold transition-all",
                     isActive
-                      ? "bg-[#0A2540] text-white shadow-sm"
-                      : "text-[#425466] hover:text-[#0A2540]",
+                      ? "bg-[#302044] text-white shadow-sm"
+                      : "text-[#544A61] hover:text-[#302044]",
                   )}
                 >
                   {tab.label}

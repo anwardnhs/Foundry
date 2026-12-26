@@ -49,7 +49,7 @@ export default function ShareholdingTable() {
       aria-label="Shareholding Structure"
     >
       {/* Subtle Background Structural Accent */}
-      <div className="absolute top-0 right-0 w-1/2 h-full bg-[#F6F9FC]/50 -skew-x-12 translate-x-1/4 pointer-events-none z-0" />
+      <div className="absolute top-0 right-0 w-1/2 h-full bg-[#F6F2FA]/50 -skew-x-12 translate-x-1/4 pointer-events-none z-0" />
 
       <div className="site-container relative z-10">
         <motion.div
@@ -64,22 +64,22 @@ export default function ShareholdingTable() {
             <motion.div variants={fadeUp}>
               {/* System Eyebrow */}
               <div className="mb-6 flex items-center gap-3">
-                <div className="w-8 h-px bg-[#0A2540]" />
-                <span className="font-mono text-[11px] font-bold uppercase tracking-[0.2em] text-[#0A2540] flex items-center gap-2">
+                <div className="w-8 h-px bg-[#302044]" />
+                <span className="font-mono text-[11px] font-bold uppercase tracking-[0.2em] text-[#302044] flex items-center gap-2">
                   Shareholding
                 </span>
               </div>
 
-              <h2 className="text-[36px] sm:text-[44px] font-medium text-[#0A2540] leading-[1.1] tracking-tight mb-6">
+              <h2 className="text-[36px] sm:text-[44px] font-medium text-[#302044] leading-[1.1] tracking-tight mb-6">
                 Shareholding <br /> Structure.
               </h2>
 
-              <p className="text-[16px] text-[#425466] leading-[1.6]">
-                Foundry Plc maintains a highly structured, diverse
+              <p className="text-[16px] text-[#544A61] leading-[1.6]">
+                Commons Plc maintains a highly structured, diverse
                 shareholder base comprising our founding entities, tier-1
                 domestic institutions, and global asset managers.
               </p>
-              <p className="text-[14px] font-medium text-subtle leading-[1.6] mt-6 px-4 py-3 bg-[#F6F9FC] border border-rule rounded-lg">
+              <p className="text-[14px] font-medium text-subtle leading-[1.6] mt-6 px-4 py-3 bg-[#F6F2FA] border border-rule rounded-lg">
                 All shareholdings of 5% or greater are fully disclosed in strict
                 accordance with NGX and LSE listing requirements.
               </p>
@@ -91,8 +91,8 @@ export default function ShareholdingTable() {
             <div className="bg-white border border-rule rounded-2xl shadow-[0_20px_40px_rgba(10,37,64,0.04)] overflow-hidden">
               {/* Main Table (Top 6) */}
               <Table>
-                <TableHeader className="bg-[#0A2540]">
-                  <TableRow className="hover:bg-[#0A2540] border-none">
+                <TableHeader className="bg-[#302044]">
+                  <TableRow className="hover:bg-[#302044] border-none">
                     <TableHead className="w-[50%] h-14 font-mono text-[11px] font-bold text-white uppercase tracking-widest px-6">
                       Entity / Shareholder
                     </TableHead>
@@ -108,10 +108,10 @@ export default function ShareholdingTable() {
                   {visibleHolders.map((holder, index) => (
                     <TableRow
                       key={index}
-                      className="border-rule hover:bg-[#F6F9FC] transition-colors group cursor-default"
+                      className="border-rule hover:bg-[#F6F2FA] transition-colors group cursor-default"
                     >
                       <TableCell className="px-6 py-5">
-                        <div className="font-bold text-[#0A2540] text-[15px] group-hover:text-accent transition-colors">
+                        <div className="font-bold text-[#302044] text-[15px] group-hover:text-accent transition-colors">
                           {holder.name}
                         </div>
                         {holder.note ? (
@@ -124,10 +124,10 @@ export default function ShareholdingTable() {
                           </div>
                         )}
                       </TableCell>
-                      <TableCell className="px-6 py-5 text-[14px] text-[#425466] font-medium hidden sm:table-cell">
+                      <TableCell className="px-6 py-5 text-[14px] text-[#544A61] font-medium hidden sm:table-cell">
                         {holder.classification}
                       </TableCell>
-                      <TableCell className="px-6 py-5 text-right font-mono text-[15px] font-bold text-[#0A2540]">
+                      <TableCell className="px-6 py-5 text-right font-mono text-[15px] font-bold text-[#302044]">
                         {holder.percent}
                       </TableCell>
                     </TableRow>
@@ -143,8 +143,8 @@ export default function ShareholdingTable() {
                     <AccordionTrigger
                       className={cn(
                         "w-full px-6 py-5 flex items-center justify-between",
-                        "text-[12px] font-bold text-[#0A2540] uppercase tracking-widest",
-                        "hover:no-underline hover:bg-[#F6F9FC] transition-colors border-t border-rule",
+                        "text-[12px] font-bold text-[#302044] uppercase tracking-widest",
+                        "hover:no-underline hover:bg-[#F6F2FA] transition-colors border-t border-rule",
                       )}
                     >
                       <span>View Full Cap Table</span>
@@ -158,7 +158,7 @@ export default function ShareholdingTable() {
                             <TableRow
                               key={index}
                               className={cn(
-                                "border-rule hover:bg-[#F6F9FC] transition-colors group cursor-default bg-white",
+                                "border-rule hover:bg-[#F6F2FA] transition-colors group cursor-default bg-white",
                                 index === 0 ? "border-t" : "",
                                 index === hiddenHolders.length - 1
                                   ? "border-b-0"
@@ -166,7 +166,7 @@ export default function ShareholdingTable() {
                               )}
                             >
                               <TableCell className="w-[50%] px-6 py-5">
-                                <div className="font-bold text-[#0A2540] text-[15px] group-hover:text-accent transition-colors">
+                                <div className="font-bold text-[#302044] text-[15px] group-hover:text-accent transition-colors">
                                   {holder.name}
                                 </div>
                                 {holder.note ? (
@@ -179,10 +179,10 @@ export default function ShareholdingTable() {
                                   </div>
                                 )}
                               </TableCell>
-                              <TableCell className="w-[35%] px-6 py-5 text-[14px] text-[#425466] font-medium hidden sm:table-cell">
+                              <TableCell className="w-[35%] px-6 py-5 text-[14px] text-[#544A61] font-medium hidden sm:table-cell">
                                 {holder.classification}
                               </TableCell>
-                              <TableCell className="w-[15%] px-6 py-5 text-right font-mono text-[15px] font-bold text-[#0A2540]">
+                              <TableCell className="w-[15%] px-6 py-5 text-right font-mono text-[15px] font-bold text-[#302044]">
                                 {holder.percent}
                               </TableCell>
                             </TableRow>

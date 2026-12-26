@@ -13,7 +13,7 @@ export const unifiedTiers = [
     id: "starter",
     name: "Starter",
     tag: null,
-    description: "For small teams and startups looking to get started with Foundry's core infrastructure and data services.",
+    description: "For small teams and startups looking to get started with Commons's core infrastructure and data services.",
     monthlyNGN: 485000,
     monthlyUSD: 299,
     enterprise: false,
@@ -21,10 +21,10 @@ export const unifiedTiers = [
     ctaHref: "/contact",
     features: [
       "Up to 50 users",
-      "Foundry Cloud — 500GB storage",
-      "Foundry Data — Basic warehousing",
-      "Foundry Enterprise — Core modules",
-      "Foundry Integration — Standard connectors",
+      "Commons Cloud — 500GB storage",
+      "Commons Data — Basic warehousing",
+      "Commons Enterprise — Core modules",
+      "Commons Integration — Standard connectors",
       "Priority support (24/5)",
       "NGN billing",
     ],
@@ -47,11 +47,11 @@ export const unifiedTiers = [
     ctaHref: "/contact",
     features: [
       "Up to 500 users",
-      "Foundry Cloud — 5TB storage",
-      "Foundry Data — Full warehousing + analytics",
-      "Foundry Enterprise — ERP & HRMS modules",
+      "Commons Cloud — 5TB storage",
+      "Commons Data — Full warehousing + analytics",
+      "Commons Enterprise — ERP & HRMS modules",
       "BridgeIntelligence AI — Standard tier",
-      "Foundry Integration — Advanced connectors",
+      "Commons Integration — Advanced connectors",
       "Dedicated account manager",
       "Priority support (24/5)",
       "NGN & USD billing",
@@ -76,7 +76,7 @@ export const unifiedTiers = [
     features: [
       "Unlimited users",
       "Custom storage allocation",
-      "Full Foundry platform access",
+      "Full Commons platform access",
       "BridgeIntelligence AI — Custom LLM layers",
       "On-premise or sovereign cloud deployment",
       "Custom SLA (up to 99.99% uptime)",
@@ -93,7 +93,7 @@ export const unifiedTiers = [
 // ─── Per-Division Tiers ───────────────────────────────────────────────────────
 export const divisionPricing = {
   cloud: {
-    label: "Foundry Cloud",
+    label: "Commons Cloud",
     description: "IaaS, PaaS, SaaS and sovereign cloud infrastructure.",
     tiers: [
       {
@@ -144,7 +144,7 @@ export const divisionPricing = {
     ],
   },
   data: {
-    label: "Foundry Data",
+    label: "Commons Data",
     description: "Database-as-a-service, data warehousing and AI analytics.",
     tiers: [
       {
@@ -193,7 +193,7 @@ export const divisionPricing = {
     ],
   },
   enterprise: {
-    label: "Foundry Enterprise",
+    label: "Commons Enterprise",
     description: "ERP, CRM, HRMS and financial management suites.",
     tiers: [
       {
@@ -243,7 +243,7 @@ export const divisionPricing = {
     ],
   },
   consulting: {
-    label: "Foundry Consulting",
+    label: "Commons Consulting",
     description: "Strategy, digital transformation and managed services.",
     tiers: [
       {
@@ -295,9 +295,9 @@ export const featureCategories = [
   {
     category: "Platform Access",
     features: [
-      { name: "Foundry Cloud", starter: "Basic", growth: "Full", enterprise: "Custom" },
-      { name: "Foundry Data", starter: "Basic", growth: "Full", enterprise: "Custom" },
-      { name: "Foundry Enterprise", starter: false, growth: "Core modules", enterprise: "Full suite" },
+      { name: "Commons Cloud", starter: "Basic", growth: "Full", enterprise: "Custom" },
+      { name: "Commons Data", starter: "Basic", growth: "Full", enterprise: "Custom" },
+      { name: "Commons Enterprise", starter: false, growth: "Core modules", enterprise: "Full suite" },
       { name: "BridgeIntelligence AI", starter: false, growth: "Standard", enterprise: "Custom LLM" },
     ],
   },
@@ -358,7 +358,7 @@ export const faqs = [
   },
   {
     q: "How is data residency handled?",
-    a: "Starter and Growth plans are hosted on Foundry's regional cloud infrastructure. Enterprise plans can be deployed on-premise or via our sovereign cloud option, meaning your data never leaves your institution's control.",
+    a: "Starter and Growth plans are hosted on Commons's regional cloud infrastructure. Enterprise plans can be deployed on-premise or via our sovereign cloud option, meaning your data never leaves your institution's control.",
   },
   {
     q: "Do you offer procurement support for government institutions?",

@@ -200,7 +200,7 @@ export default function OpenRoles() {
           initial="hidden"
           animate={inView ? "show" : "hidden"}
           variants={fadeUp}
-          className="mt-16 p-8 rounded-[20px] bg-[#F6F9FC] border border-slate-200/60 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6"
+          className="mt-16 p-8 rounded-[20px] bg-[#F6F2FA] border border-slate-200/60 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6"
         >
           <div>
             <h4 className="text-[18px] font-semibold text-slate-900 mb-1">
@@ -212,7 +212,7 @@ export default function OpenRoles() {
             </p>
           </div>
           <a
-            href="mailto:careers@foundry.com"
+            href="mailto:careers@commons.example"
             className="shrink-0 flex items-center gap-2 h-11 px-6 rounded-full bg-white border border-slate-200 hover:border-slate-300 text-slate-900 font-semibold text-[14px] shadow-sm hover:shadow transition-all"
           >
             <RiMailSendLine className="w-4 h-4 text-slate-500" />

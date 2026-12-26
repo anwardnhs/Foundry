@@ -105,10 +105,10 @@ export default function MissionStatement() {
           >
             <div className="w-px h-8 bg-slate-300 mb-3" />
             <span className="text-[15px] font-semibold text-slate-900 tracking-tight">
-              Anwar Alhassan & David Saro
+              David Saro
             </span>
             <span className="text-[13px] font-medium text-slate-500">
-              Co-Founders, Foundry Plc
+              Co-Founder, Commons Plc
             </span>
           </motion.div>
         </motion.div>

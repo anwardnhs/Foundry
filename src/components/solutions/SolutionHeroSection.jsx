@@ -9,8 +9,8 @@ function HeroButton({ children, to, variant = "primary" }) {
   // Stripe-style buttons: subtle hover lift, precise shadows, no harsh linear gradients.
   const styles =
     variant === "primary"
-      ? "bg-[#0A2540] text-white shadow-[0_8px_24px_rgba(10,37,64,0.16)] hover:bg-[#08223a] hover:shadow-[0_10px_30px_rgba(10,37,64,0.18)] hover:-translate-y-[1px]"
-      : "bg-white text-[#0A2540] ring-1 ring-slate-200 shadow-sm hover:bg-slate-50 hover:text-[#0A2540]";
+      ? "bg-[#302044] text-white shadow-[0_8px_24px_rgba(10,37,64,0.16)] hover:bg-[#281936] hover:shadow-[0_10px_30px_rgba(10,37,64,0.18)] hover:-translate-y-[1px]"
+      : "bg-white text-[#302044] ring-1 ring-slate-200 shadow-sm hover:bg-slate-50 hover:text-[#302044]";
 
   return (
     <Link to={to} className={cn(base, styles)}>
@@ -32,7 +32,7 @@ export default function SolutionHeroSection({
   secondaryCta,
 }) {
   return (
-    <section className="relative overflow-hidden bg-[#F6F9FC] pt-24 pb-16 lg:pt-32 lg:pb-24">
+    <section className="relative overflow-hidden bg-[#F6F2FA] pt-24 pb-16 lg:pt-32 lg:pb-24">
       {/* Clean, subtle background glow instead of chaotic colored blur blobs */}
 
       <div className="site-container relative z-10 mx-auto max-w-7xl px-6 lg:px-8">
@@ -40,17 +40,17 @@ export default function SolutionHeroSection({
           {/* Left Column: Copy & CTA */}
           <div className="max-w-2xl">
             {eyebrow && (
-              <p className="mb-4 text-sm font-bold tracking-wide text-[#0A2540] uppercase">
+              <p className="mb-4 text-sm font-bold tracking-wide text-[#302044] uppercase">
                 {eyebrow}
               </p>
             )}
 
             {/* Tighter tracking and better line-height for a professional feel */}
-            <h1 className="text-4xl font-bold leading-[1.1] tracking-tight text-[#0A2540] sm:text-6xl lg:text-[4rem]">
+            <h1 className="text-4xl font-bold leading-[1.1] tracking-tight text-[#302044] sm:text-6xl lg:text-[4rem]">
               {(headline ?? "").replace(/\.$/, "")}
             </h1>
 
-            <p className="mt-6 text-lg leading-relaxed text-[#0A2540] sm:text-xl">
+            <p className="mt-6 text-lg leading-relaxed text-[#302044] sm:text-xl">
               {subtext}
             </p>
 
@@ -75,9 +75,9 @@ export default function SolutionHeroSection({
               ].map((item) => (
                 <div
                   key={item}
-                  className="flex items-center gap-2 text-sm font-medium text-[#0A2540]"
+                  className="flex items-center gap-2 text-sm font-medium text-[#302044]"
                 >
-                  <div className="flex h-5 w-5 items-center justify-center rounded-full bg-white text-[#0A2540] shadow-[0_1px_3px_rgba(10,37,64,0.1)] ring-1 ring-emerald-200">
+                  <div className="flex h-5 w-5 items-center justify-center rounded-full bg-white text-[#302044] shadow-[0_1px_3px_rgba(10,37,64,0.1)] ring-1 ring-emerald-200">
                     <RiCheckLine className="h-3 w-3" />
                   </div>
                   {item}
@@ -111,7 +111,7 @@ export default function SolutionHeroSection({
             {/* Floating Element - Replaced glassmorphism with sharp, opaque card */}
             <div className="absolute -bottom-6 -left-6 z-20 rounded-xl bg-white p-4 shadow-[0_10px_30px_-10px_rgba(0,0,0,0.15)] ring-1 ring-slate-900/5 sm:-bottom-8 sm:-left-8">
               <div className="flex items-center gap-4">
-                <div className="flex h-10 w-10 items-center justify-center rounded-full bg-[#F6F9FC] text-[#0A2540] shadow-[0_2px_6px_rgba(10,37,64,0.1)]">
+                <div className="flex h-10 w-10 items-center justify-center rounded-full bg-[#F6F2FA] text-[#302044] shadow-[0_2px_6px_rgba(10,37,64,0.1)]">
                   <RiCheckLine className="h-5 w-5" />
                 </div>
                 <div>

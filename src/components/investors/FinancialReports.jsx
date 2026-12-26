@@ -33,7 +33,7 @@ export default function FinancialReports() {
 
   return (
     <section
-      className="bg-[#F6F9FC] py-24 lg:py-32 font-sans border-b border-rule"
+      className="bg-[#F6F2FA] py-24 lg:py-32 font-sans border-b border-rule"
       aria-label="Financial Reports"
     >
       <div className="site-container max-w-6xl">
@@ -45,17 +45,17 @@ export default function FinancialReports() {
             variants={fadeUp}
             className="max-w-2xl"
           >
-            <h2 className="text-[28px] sm:text-[32px] font-medium text-[#0A2540] tracking-tight mb-4">
+            <h2 className="text-[28px] sm:text-[32px] font-medium text-[#302044] tracking-tight mb-4">
               Financial Reports
             </h2>
-            <p className="text-[16px] text-[#425466] mb-6">
+            <p className="text-[16px] text-[#544A61] mb-6">
               Download our latest annual reports, quarterly results, and
               original listing prospectuses. All documents are provided in
               standard PDF format.
             </p>
 
             {/* Currency Disclaimer Pill */}
-            <div className="inline-flex items-center gap-2 px-3 py-2 bg-white border border-rule rounded-md text-[13px] text-[#425466]">
+            <div className="inline-flex items-center gap-2 px-3 py-2 bg-white border border-rule rounded-md text-[13px] text-[#544A61]">
               <RiInformationLine className="w-4 h-4 text-accent shrink-0" />
               <span>
                 <strong>Reporting Currency:</strong> All financial disclosures
@@ -83,16 +83,16 @@ export default function FinancialReports() {
                     <div className="w-12 h-12 rounded-xl bg-red-50 border border-red-100 flex items-center justify-center text-red-600">
                       <RiFilePdf2Line className="w-6 h-6" />
                     </div>
-                    <span className="text-[12px] font-bold text-subtle uppercase tracking-widest bg-[#F6F9FC] px-2 py-1 rounded-sm border border-rule">
+                    <span className="text-[12px] font-bold text-subtle uppercase tracking-widest bg-[#F6F2FA] px-2 py-1 rounded-sm border border-rule">
                       {report.date}
                     </span>
                   </div>
 
                   {/* Document Info */}
-                  <h3 className="text-[20px] font-bold text-[#0A2540] tracking-tight mb-2">
+                  <h3 className="text-[20px] font-bold text-[#302044] tracking-tight mb-2">
                     {report.title}
                   </h3>
-                  <p className="text-[14px] text-[#425466] leading-[1.6] mb-8">
+                  <p className="text-[14px] text-[#544A61] leading-[1.6] mb-8">
                     {report.subtitle}
                   </p>
 
@@ -104,7 +104,7 @@ export default function FinancialReports() {
                     <Button
                       variant="outline"
                       size="sm"
-                      className="gap-2 font-bold uppercase tracking-widest text-[11px] text-[#0A2540] border-rule hover:bg-[#F6F9FC]"
+                      className="gap-2 font-bold uppercase tracking-widest text-[11px] text-[#302044] border-rule hover:bg-[#F6F2FA]"
                     >
                       <RiDownloadCloud2Line className="w-4 h-4" />
                       Download

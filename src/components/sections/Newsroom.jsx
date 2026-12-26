@@ -6,7 +6,7 @@ import { RiArrowRightSLine } from "react-icons/ri";
 const featuredStory = {
   tag: "Corporate",
   date: "Jun 10, 2026",
-  title: "Foundry Cloud Launches New Cloud Platform for SMEs in Nigeria",
+  title: "Commons Cloud Launches New Cloud Platform for SMEs in Nigeria",
   desc: "The platform aims to provide affordable, scalable, and secure cloud services to help SMEs accelerate their digital transformation.",
   image:
     "https://images.unsplash.com/photo-1618828665011-0abd973f7bb8?q=80&w=1632&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
@@ -54,15 +54,15 @@ export default function Newsroom() {
               </motion.span>
               <motion.h2
                 variants={fadeUp}
-                className="text-[36px] sm:text-[48px] font-medium text-[#0A2540] leading-[1.1] tracking-tight"
+                className="text-[36px] sm:text-[48px] font-medium text-[#302044] leading-[1.1] tracking-tight"
               >
-                Latest from Foundry
+                Latest from Commons
               </motion.h2>
             </div>
             <motion.div variants={fadeUp}>
               <Link
                 to="/newsroom"
-                className="group inline-flex items-center gap-2 text-[15px] font-bold text-[#0A2540] hover:text-accent transition-colors"
+                className="group inline-flex items-center gap-2 text-[15px] font-bold text-[#302044] hover:text-accent transition-colors"
               >
                 View all announcements
                 <RiArrowRightSLine className="w-5 h-5 transition-transform duration-200 group-hover:translate-x-1" />
@@ -80,8 +80,8 @@ export default function Newsroom() {
                 alt={featuredStory.title}
                 className="absolute inset-0 w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105"
               />
-              <div className="absolute inset-0 bg-gradient-to-r from-[#0A2540]/95 via-[#0A2540]/60 to-transparent" />
-              <div className="absolute inset-0 bg-gradient-to-t from-[#0A2540]/80 via-transparent to-transparent lg:hidden" />
+              <div className="absolute inset-0 bg-gradient-to-r from-[#302044]/95 via-[#302044]/60 to-transparent" />
+              <div className="absolute inset-0 bg-gradient-to-t from-[#302044]/80 via-transparent to-transparent lg:hidden" />
 
               <div className="absolute inset-0 p-8 sm:p-12 lg:p-16 flex flex-col justify-end lg:justify-center w-full lg:w-2/3">
                 <div className="flex items-center gap-3 mb-6">

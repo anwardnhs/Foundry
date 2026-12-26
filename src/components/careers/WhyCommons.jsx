@@ -6,7 +6,7 @@ const reasons = [
   {
     id: "01",
     title: "Impact at scale.",
-    desc: "Foundry powers some of the largest enterprises in Africa and beyond. Your work will be used by millions of users every day, across multiple continents.",
+    desc: "Commons powers some of the largest enterprises in Africa and beyond. Your work will be used by millions of users every day, across multiple continents.",
   },
   {
     id: "02",
@@ -35,14 +35,14 @@ const container = {
   show: { transition: { staggerChildren: 0.15 } },
 };
 
-export default function WhyFoundry() {
+export default function WhyCommons() {
   const ref = useRef(null);
   const inView = useInView(ref, { once: true, margin: "-100px" });
 
   return (
     <section
       className="bg-white py-20 lg:py-32 font-sans"
-      aria-label="Why Foundry"
+      aria-label="Why Commons"
     >
       <div className="site-container max-w-7xl">
         {/* ─── Section Header ─── */}

@@ -1,7 +1,7 @@
 export const divisions = [
   {
     id: "cloud",
-    name: "Foundry Cloud",
+    name: "Commons Cloud",
     slug: "cloud",
     est: "2009",
     tagline: "Sovereign cloud. African data centres. Your infrastructure.",
@@ -11,7 +11,7 @@ export const divisions = [
   },
   {
     id: "data",
-    name: "Foundry Data",
+    name: "Commons Data",
     slug: "data",
     est: "1998",
     tagline: "Your data pipeline, without the mess.",
@@ -21,7 +21,7 @@ export const divisions = [
   },
   {
     id: "enterprise",
-    name: "Foundry Enterprise",
+    name: "Commons Enterprise",
     slug: "enterprise",
     est: "2004",
     tagline: "ERP, CRM, and HRMS — built for how institutions actually work.",
@@ -31,7 +31,7 @@ export const divisions = [
   },
   {
     id: "consulting",
-    name: "Foundry Consulting",
+    name: "Commons Consulting",
     slug: "consulting",
     est: "2003",
     tagline: "Strategy that ships, not just slides.",
@@ -41,7 +41,7 @@ export const divisions = [
   },
   {
     id: "ventures",
-    name: "Foundry Ventures",
+    name: "Commons Ventures",
     slug: "ventures",
     est: "2016",
     tagline: "Early capital for Africa's next technology leaders.",

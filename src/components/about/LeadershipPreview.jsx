@@ -48,7 +48,7 @@ export default function LeadershipPreview() {
 
   return (
     <section
-      className="bg-[#F6F9FC] py-24 lg:py-32 border-b w-fit border-rule font-sans"
+      className="bg-[#F6F2FA] py-24 lg:py-32 border-b w-fit border-rule font-sans"
       aria-label="Leadership Preview"
     >
       <div className="site-container">
@@ -62,14 +62,14 @@ export default function LeadershipPreview() {
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-8 mb-16 lg:mb-20">
             <div className="max-w-2xl">
               <motion.div variants={fadeUp} className="mb-6">
-                <span className="text-[12px] font-bold uppercase tracking-[0.2em] text-[#0A2540]">
+                <span className="text-[12px] font-bold uppercase tracking-[0.2em] text-[#302044]">
                   Our Leadership
                 </span>
               </motion.div>
 
               <motion.h2
                 variants={fadeUp}
-                className="text-[36px] sm:text-[44px] font-medium text-[#0A2540] leading-[1.1] tracking-tight"
+                className="text-[36px] sm:text-[44px] font-medium text-[#302044] leading-[1.1] tracking-tight"
               >
                 Guided by decades of <br className="hidden sm:block" />
                 institutional experience.
@@ -79,7 +79,7 @@ export default function LeadershipPreview() {
             <motion.div variants={fadeUp} className="shrink-0 pb-2">
               <Link
                 to="/leadership"
-                className="group inline-flex items-center gap-2 text-[15px] font-bold text-[#0A2540] hover:text-accent transition-colors"
+                className="group inline-flex items-center gap-2 text-[15px] font-bold text-[#302044] hover:text-accent transition-colors"
               >
                 View full Board & Leadership
                 <RiArrowRightLine className="w-5 h-5 transition-transform duration-200 group-hover:translate-x-1" />
@@ -108,13 +108,13 @@ export default function LeadershipPreview() {
 
                 {/* Text Content */}
                 <div>
-                  <h3 className="text-[22px] font-bold text-[#0A2540] tracking-tight mb-1 group-hover:text-accent transition-colors duration-300">
+                  <h3 className="text-[22px] font-bold text-[#302044] tracking-tight mb-1 group-hover:text-accent transition-colors duration-300">
                     {exec.name}
                   </h3>
                   <div className="text-[14px] font-bold text-subtle uppercase tracking-widest mb-4">
                     {exec.title}
                   </div>
-                  <p className="text-[15px] text-[#425466] leading-[1.6]">
+                  <p className="text-[15px] text-[#544A61] leading-[1.6]">
                     {exec.desc}
                   </p>
                 </div>

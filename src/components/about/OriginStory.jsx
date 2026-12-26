@@ -7,32 +7,37 @@ const timeline = [
   {
     year: "1998",
     title: "The Foundation",
-    desc: "Foundry is founded with a vision to provide robust, scalable software solutions for enterprises across Africa. The company quickly establishes itself as a trusted partner for mission-critical applications.",
+    desc: "Commons is founded with a vision to provide robust, scalable software solutions for enterprises across Africa. The company quickly establishes itself as a trusted partner for mission-critical applications.",
   },
   {
     year: "2001",
     title: "Earning the Public Trust",
-    desc: "Foundry secures its first major government contract, delivering a nationwide payroll system that serves millions of citizens. This milestone cements the company's reputation for reliability and excellence.",
+    desc: "Commons secures its first major government contract, delivering a nationwide payroll system that serves millions of citizens. This milestone cements the company's reputation for reliability and excellence.",
   },
   {
     year: "2006",
     title: "Public Market Debut",
-    desc: "Foundry goes public on the Nigerian Stock Exchange (NSE: FDRY), raising $120 million to fuel expansion into new markets and invest in cutting-edge technology.",
+    desc: "Commons goes public on the Nigerian Stock Exchange (NGX: CMMN), raising $120 million to fuel expansion into new markets and invest in cutting-edge technology.",
   },
   {
     year: "2009",
     title: "The Cloud Era",
-    desc: "Foundry launches its first cloud-based enterprise platform, enabling clients to access critical applications and data from anywhere. This innovation positions the company as a leader in cloud computing across Africa.",
+    desc: "Commons launches its first cloud-based enterprise platform, enabling clients to access critical applications and data from anywhere. This innovation positions the company as a leader in cloud computing across Africa.",
   },
   {
     year: "2015",
     title: "Global Dual-Listing",
-    desc: "Foundry achieves a dual-listing on the London Stock Exchange (LSE: FDRY), expanding its investor base and increasing international visibility. The company continues to grow its footprint across multiple continents.",
+    desc: "Commons achieves a dual-listing on the London Stock Exchange (LSE: CMMN), expanding its investor base and increasing international visibility. The company continues to grow its footprint across multiple continents.",
+  },
+  {
+    year: "2018",
+    title: "Long-term institutional investment",
+    desc: "Danhassan & Co. joined the shareholder register through an institutional investment round, supporting the next phase of Commons’ independent growth.",
   },
   {
     year: "2025",
     title: "BridgeIntelligence",
-    desc: "Foundry unveils BridgeIntelligence, an AI-driven analytics platform that empowers organizations to make data-driven decisions. This marks a new era of innovation and positions Foundry at the forefront of intelligent enterprise solutions.",
+    desc: "Commons unveils BridgeIntelligence, an AI-driven analytics platform that empowers organizations to make data-driven decisions. This marks a new era of innovation and positions Commons at the forefront of intelligent enterprise solutions.",
   },
 ];
 
@@ -77,13 +82,13 @@ export default function OriginStory() {
                 </span>
               </div>
 
-              <h2 className="text-[36px] sm:text-[48px] font-medium text-[#0A2540] leading-[1.1] tracking-tight mb-8">
+              <h2 className="text-[36px] sm:text-[48px] font-medium text-[#302044] leading-[1.1] tracking-tight mb-8">
                 From Humble Beginnings to Global Impact
               </h2>
 
-              <div className="space-y-6 text-[17px] text-[#425466] leading-[1.6]">
+              <div className="space-y-6 text-[17px] text-[#544A61] leading-[1.6]">
                 <p>
-                  Foundry was founded in 1998 with a vision to provide
+                  Commons was founded in 1998 with a vision to provide
                   robust, scalable software solutions for enterprises across
                   Africa. Over the years, we have grown into a trusted partner
                   for mission-critical applications, serving banks, insurers,
@@ -98,7 +103,7 @@ export default function OriginStory() {
                   organizations worldwide.
                 </p>
                 <p>
-                  Today, Foundry stands as a testament to what can be
+                  Today, Commons stands as a testament to what can be
                   achieved with vision, dedication, and a relentless pursuit of
                   quality. We continue to build software solutions that not only
                   meet the needs of our clients but also drive meaningful impact
@@ -111,7 +116,7 @@ export default function OriginStory() {
           {/* ── RIGHT: Animated Scrolling Timeline ── */}
           <div className="lg:col-span-7 relative" ref={containerRef}>
             {/* The Background Line (Faded) */}
-            <div className="absolute left-4 top-2 bottom-2 w-[2px] bg-[#F6F9FC] md:left-6" />
+            <div className="absolute left-4 top-2 bottom-2 w-[2px] bg-[#F6F2FA] md:left-6" />
 
             {/* The Animated Line (Accent Color) */}
             <motion.div
@@ -135,12 +140,12 @@ export default function OriginStory() {
                     initial={{
                       scale: 0,
                       backgroundColor: "#ffffff",
-                      borderColor: "#E2E8F0",
+                      borderColor: "#E2D8EB",
                     }}
                     whileInView={{
                       scale: 1,
-                      backgroundColor: "#004ADD",
-                      borderColor: "#004ADD",
+                      backgroundColor: "#7041A4",
+                      borderColor: "#7041A4",
                     }}
                     viewport={{ once: true, margin: "-100px" }}
                     transition={{ duration: 0.4, delay: 0.2 }}
@@ -155,10 +160,10 @@ export default function OriginStory() {
                   </div>
 
                   {/* Content */}
-                  <h3 className="text-[22px] sm:text-[26px] font-bold text-[#0A2540] tracking-tight mb-3">
+                  <h3 className="text-[22px] sm:text-[26px] font-bold text-[#302044] tracking-tight mb-3">
                     {item.title}
                   </h3>
-                  <p className="text-[16px] text-[#425466] leading-[1.6]">
+                  <p className="text-[16px] text-[#544A61] leading-[1.6]">
                     {item.desc}
                   </p>
                 </motion.div>

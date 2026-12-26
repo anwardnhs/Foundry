@@ -18,7 +18,7 @@ export const roles = [
     type: "Full-time",
     remote: true,
     href: "/careers/cloud-engineer",
-    division: "Foundry Cloud",
+    division: "Commons Cloud",
   },
   {
     id: "ml-engineer",
@@ -38,7 +38,7 @@ export const roles = [
     type: "Full-time",
     remote: true,
     href: "/careers/backend-engineer",
-    division: "Foundry Data",
+    division: "Commons Data",
   },
   {
     id: "devops",
@@ -48,7 +48,7 @@ export const roles = [
     type: "Full-time",
     remote: false,
     href: "/careers/devops-lead",
-    division: "Foundry Cloud",
+    division: "Commons Cloud",
   },
   {
     id: "product-designer",
@@ -58,7 +58,7 @@ export const roles = [
     type: "Full-time",
     remote: true,
     href: "/careers/product-designer",
-    division: "Foundry Enterprise",
+    division: "Commons Enterprise",
   },
   {
     id: "brand-designer",
@@ -78,7 +78,7 @@ export const roles = [
     type: "Full-time",
     remote: false,
     href: "/careers/pm-cloud",
-    division: "Foundry Cloud",
+    division: "Commons Cloud",
   },
   {
     id: "product-analyst",
@@ -88,7 +88,7 @@ export const roles = [
     type: "Full-time",
     remote: true,
     href: "/careers/product-analyst",
-    division: "Foundry Data",
+    division: "Commons Data",
   },
   {
     id: "implementation",
@@ -98,7 +98,7 @@ export const roles = [
     type: "Full-time",
     remote: false,
     href: "/careers/implementation-expert",
-    division: "Foundry Consulting",
+    division: "Commons Consulting",
   },
   {
     id: "project-manager",
@@ -108,7 +108,7 @@ export const roles = [
     type: "Full-time",
     remote: false,
     href: "/careers/tech-pm",
-    division: "Foundry Consulting",
+    division: "Commons Consulting",
   },
   {
     id: "enterprise-sales",
@@ -128,11 +128,11 @@ export const roles = [
     type: "Full-time",
     remote: true,
     href: "/careers/solutions-engineer",
-    division: "Foundry Cloud",
+    division: "Commons Cloud",
   },
 ]
 
-// ─── Why Foundry ───────────────────────────────────────────────────────────
+// ─── Why Commons ───────────────────────────────────────────────────────────
 export const reasons = [
   {
     number: "01",

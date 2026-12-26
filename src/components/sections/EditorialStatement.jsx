@@ -123,14 +123,14 @@ export default function EditorialStatement() {
             {/* Left: Eyebrow & Quote (Reduced col-span to 7 for more spacing) */}
             <div className="lg:col-span-7 relative z-10">
               <motion.div variants={fadeUp} className="mb-6">
-                <span className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#0A2540] text-white text-[12px] font-bold uppercase tracking-widest shadow-sm">
+                <span className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#302044] text-white text-[12px] font-bold uppercase tracking-widest shadow-sm">
                   Built for impact
                 </span>
               </motion.div>
 
               <motion.h2
                 variants={fadeUp}
-                className="text-[32px] sm:text-[40px] lg:text-[48px] font-medium text-[#0A2540] leading-[1.15] tracking-tight"
+                className="text-[32px] sm:text-[40px] lg:text-[48px] font-medium text-[#302044] leading-[1.15] tracking-tight"
               >
                 Technology designed for the organizations that keep Africa
                 moving.
@@ -149,7 +149,7 @@ export default function EditorialStatement() {
                 className="group relative w-full h-[400px] lg:h-[480px] rounded-[2rem] overflow-hidden shadow-[0_10px_30px_rgba(10,37,64,0.05)] border border-rule transition-shadow duration-500 hover:shadow-[0_20px_40px_rgba(10,37,64,0.1)]"
               >
                 {/* Unsplash Background Image */}
-                <div className="absolute inset-0 z-0 bg-[#F6F9FC]">
+                <div className="absolute inset-0 z-0 bg-[#F6F2FA]">
                   <img
                     src={col.bgImage}
                     alt="Abstract background"
@@ -160,10 +160,10 @@ export default function EditorialStatement() {
 
                 {/* Card Text Content */}
                 <div className="relative z-10 p-8 lg:p-10">
-                  <h3 className="text-[20px] lg:text-[24px] font-bold text-[#0A2540] mb-3 tracking-tight">
+                  <h3 className="text-[20px] lg:text-[24px] font-bold text-[#302044] mb-3 tracking-tight">
                     {col.title}
                   </h3>
-                  <p className="text-[15px] text-[#425466] leading-[1.5] max-w-[250px]">
+                  <p className="text-[15px] text-[#544A61] leading-[1.5] max-w-[250px]">
                     {col.desc}
                   </p>
                 </div>

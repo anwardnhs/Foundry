@@ -29,7 +29,7 @@ export default function InvestorsHero() {
           className="absolute inset-0 opacity-[0.4]"
           style={{
             backgroundImage:
-              "linear-gradient(to right, #F0F4F8 1px, transparent 1px), linear-gradient(to bottom, #F0F4F8 1px, transparent 1px)",
+              "linear-gradient(to right, #F3EEF8 1px, transparent 1px), linear-gradient(to bottom, #F3EEF8 1px, transparent 1px)",
             backgroundSize: "64px 64px",
             maskImage: "linear-gradient(to bottom, black 20%, transparent 80%)",
             WebkitMaskImage:
@@ -52,8 +52,8 @@ export default function InvestorsHero() {
               variants={fadeUp}
               className="mb-6 flex items-center gap-3"
             >
-              <div className="w-8 h-px bg-[#0A2540]" />
-              <span className="font-mono text-[11px] font-bold uppercase tracking-[0.2em] text-[#0A2540] flex items-center gap-2">
+              <div className="w-8 h-px bg-[#302044]" />
+              <span className="font-mono text-[11px] font-bold uppercase tracking-[0.2em] text-[#302044] flex items-center gap-2">
                 Investor Relations
               </span>
             </motion.div>
@@ -61,7 +61,7 @@ export default function InvestorsHero() {
             {/* Institutional Headline */}
             <motion.h1
               variants={fadeUp}
-              className="text-[48px] sm:text-[64px] lg:text-[72px] font-medium text-[#0A2540] leading-[1.05] tracking-tight mb-6"
+              className="text-[48px] sm:text-[64px] lg:text-[72px] font-medium text-[#302044] leading-[1.05] tracking-tight mb-6"
             >
               Institutional Access to Africa's Enterprise Data Economy
             </motion.h1>
@@ -69,7 +69,7 @@ export default function InvestorsHero() {
             {/* Crisp Subtext */}
             <motion.p
               variants={fadeUp}
-              className="text-[18px] sm:text-[20px] text-[#425466] leading-[1.6] max-w-lg font-medium"
+              className="text-[18px] sm:text-[20px] text-[#544A61] leading-[1.6] max-w-lg font-medium"
             >
               We are building a global network of institutional investors and
               partners to accelerate the growth of Africa's enterprise data
@@ -85,7 +85,7 @@ export default function InvestorsHero() {
             className="lg:col-span-6 relative h-[320px] sm:h-[380px] lg:h-[400px] w-full"
           >
             {/* Background Geometric Accent (Ties into Leadership page style) */}
-            <div className="absolute top-4 right-0 w-[80%] h-full bg-[#F6F9FC] rounded-[2rem] border border-rule transform rotate-2 z-0" />
+            <div className="absolute top-4 right-0 w-[80%] h-full bg-[#F6F2FA] rounded-[2rem] border border-rule transform rotate-2 z-0" />
 
             {/* Primary Listing Node (NGX) - Foreground */}
             <motion.div
@@ -112,8 +112,8 @@ export default function InvestorsHero() {
                 </span>
               </div>
 
-              <div className="font-mono text-[32px] sm:text-[36px] font-bold text-[#0A2540] leading-none tracking-tight mb-2">
-                NGX: FDRY
+              <div className="font-mono text-[32px] sm:text-[36px] font-bold text-[#302044] leading-none tracking-tight mb-2">
+                NGX: CMMN
               </div>
               <div className="text-[13px] text-emerald-800 font-bold flex items-center gap-1.5">
                 <RiArrowRightUpLine className="w-4 h-4" />
@@ -141,8 +141,8 @@ export default function InvestorsHero() {
                 </div>
               </div>
 
-              <div className="font-mono text-[24px] sm:text-[28px] font-bold text-[#425466] leading-none tracking-tight mb-2">
-                LSE: FDRY
+              <div className="font-mono text-[24px] sm:text-[28px] font-bold text-[#544A61] leading-none tracking-tight mb-2">
+                LSE: CMMN
               </div>
               <div className="text-[13px] text-subtle font-medium flex items-center gap-1.5">
                 <RiGlobeLine className="w-4 h-4" />

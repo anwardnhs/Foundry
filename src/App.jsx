@@ -96,7 +96,7 @@ export default function App() {
           />
           <Route
             path="/products/enterprise"
-            element={<PlaceholderPage title="Foundry Enterprise" />}
+            element={<PlaceholderPage title="Commons Enterprise" />}
           />
           <Route
             path="/products/security"

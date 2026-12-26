@@ -50,10 +50,10 @@ export default function ImpactScroll() {
           transition={{ duration: 0.8, ease: "easeOut" }}
           className="text-center mb-16 lg:mb-20"
         >
-          <span className="inline-block rounded-full bg-white px-4 py-1.5 text-[12px] font-mono uppercase tracking-widest text-[#004ADD] border border-slate-200 mb-6 shadow-sm">
+          <span className="inline-block rounded-full bg-white px-4 py-1.5 text-[12px] font-mono uppercase tracking-widest text-[#7041A4] border border-slate-200 mb-6 shadow-sm">
             Real Stories, Real Impact
           </span>
-          <h2 className="text-[40px] sm:text-[52px] lg:text-[64px] font-medium text-[#0A0A0A] leading-[1.05] tracking-tight">
+          <h2 className="text-[40px] sm:text-[52px] lg:text-[64px] font-medium text-[#261D30] leading-[1.05] tracking-tight">
             The technology global
             <br className="hidden md:block" /> institutions rely on.
           </h2>
@@ -82,14 +82,14 @@ export default function ImpactScroll() {
                       {story.title}
                     </h3>
 
-                    <p className="text-[17px] md:text-[19px] text-[#425466] leading-[1.6] mb-10 max-w-[90%]">
+                    <p className="text-[17px] md:text-[19px] text-[#544A61] leading-[1.6] mb-10 max-w-[90%]">
                       {story.text}
                     </p>
 
                     <div className="mt-auto">
                       <Link
                         to={story.link}
-                        className="inline-flex items-center justify-center gap-2 bg-[#004ADD] text-white px-8 py-4 font-bold text-[14px] hover:bg-[#003399] transition-colors rounded-sm w-fit group-hover:-translate-y-1 group-hover:shadow-lg duration-300"
+                        className="inline-flex items-center justify-center gap-2 bg-[#7041A4] text-white px-8 py-4 font-bold text-[14px] hover:bg-[#003399] transition-colors rounded-sm w-fit group-hover:-translate-y-1 group-hover:shadow-lg duration-300"
                       >
                         {story.linkText}
                         <RiArrowRightLine className="w-5 h-5 transition-transform duration-300 group-hover:translate-x-1" />
@@ -110,7 +110,7 @@ export default function ImpactScroll() {
           >
             <button
               onClick={prevSlide}
-              className="w-14 h-14 rounded-full border border-slate-200 flex items-center justify-center text-slate-600 hover:bg-slate-100 hover:text-[#004ADD] hover:border-transparent hover:shadow-md transition-all duration-300"
+              className="w-14 h-14 rounded-full border border-slate-200 flex items-center justify-center text-slate-600 hover:bg-slate-100 hover:text-[#7041A4] hover:border-transparent hover:shadow-md transition-all duration-300"
               aria-label="Previous story"
             >
               <RiArrowLeftLine className="w-6 h-6" />
@@ -124,7 +124,7 @@ export default function ImpactScroll() {
                   onClick={() => setCurrentIndex(idx)}
                   className={`h-2 rounded-full transition-all duration-500 ${
                     currentIndex === idx
-                      ? "w-8 bg-[#004ADD]"
+                      ? "w-8 bg-[#7041A4]"
                       : "w-2 bg-slate-300 hover:bg-slate-400"
                   }`}
                   aria-label={`Go to slide ${idx + 1}`}
@@ -134,7 +134,7 @@ export default function ImpactScroll() {
 
             <button
               onClick={nextSlide}
-              className="w-14 h-14 rounded-full border border-slate-200 flex items-center justify-center text-slate-600 hover:bg-slate-100 hover:text-[#004ADD] hover:border-transparent hover:shadow-md transition-all duration-300"
+              className="w-14 h-14 rounded-full border border-slate-200 flex items-center justify-center text-slate-600 hover:bg-slate-100 hover:text-[#7041A4] hover:border-transparent hover:shadow-md transition-all duration-300"
               aria-label="Next story"
             >
               <RiArrowRightLine className="w-6 h-6" />

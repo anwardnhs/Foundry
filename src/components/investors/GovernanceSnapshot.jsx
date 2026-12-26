@@ -27,7 +27,7 @@ export default function GovernanceSnapshot() {
 
   return (
     <section
-      className="bg-[#F6F9FC] py-24 lg:py-32 font-sans border-b border-rule"
+      className="bg-[#F6F2FA] py-24 lg:py-32 font-sans border-b border-rule"
       aria-label="Governance Snapshot"
     >
       <div className="site-container max-w-5xl">
@@ -40,16 +40,16 @@ export default function GovernanceSnapshot() {
             className="w-full lg:w-1/3 shrink-0 text-center lg:text-left"
           >
             <div className="mb-6 flex items-center justify-center lg:justify-start gap-3">
-              <div className="w-8 h-px bg-[#0A2540]" />
-              <span className="text-[12px] font-bold uppercase tracking-[0.2em] text-[#0A2540]">
+              <div className="w-8 h-px bg-[#302044]" />
+              <span className="text-[12px] font-bold uppercase tracking-[0.2em] text-[#302044]">
                 Oversight
               </span>
             </div>
 
-            <h2 className="text-[28px] sm:text-[32px] font-medium text-[#0A2540] tracking-tight mb-4">
+            <h2 className="text-[28px] sm:text-[32px] font-medium text-[#302044] tracking-tight mb-4">
               Uncompromising Governance.
             </h2>
-            <p className="text-[16px] text-[#425466] mb-8">
+            <p className="text-[16px] text-[#544A61] mb-8">
               Our board structure is designed to provide independent, rigorous
               oversight of management, ensuring absolute alignment with
               long-term shareholder interests.
@@ -57,7 +57,7 @@ export default function GovernanceSnapshot() {
 
             <Link
               to="/leadership"
-              className="group inline-flex items-center gap-2 text-[14px] font-bold text-[#0A2540] uppercase tracking-widest hover:text-accent transition-colors"
+              className="group inline-flex items-center gap-2 text-[14px] font-bold text-[#302044] uppercase tracking-widest hover:text-accent transition-colors"
             >
               View Board of Directors
               <RiArrowRightLine className="w-4 h-4 transition-transform duration-300 group-hover:translate-x-1" />
@@ -78,14 +78,14 @@ export default function GovernanceSnapshot() {
                 variants={fadeUp}
                 className="bg-white p-6 rounded-xl border border-rule flex flex-col items-center lg:items-start text-center lg:text-left shadow-sm hover:shadow-md hover:-translate-y-1 transition-all duration-300"
               >
-                <div className="w-10 h-10 rounded-full bg-[#F6F9FC] border border-rule flex items-center justify-center mb-6">
-                  <RiBankLine className="w-5 h-5 text-[#0A2540]" />
+                <div className="w-10 h-10 rounded-full bg-[#F6F2FA] border border-rule flex items-center justify-center mb-6">
+                  <RiBankLine className="w-5 h-5 text-[#302044]" />
                 </div>
 
-                <div className="text-[40px] font-medium text-[#0A2540] leading-none tracking-tight mb-3">
+                <div className="text-[40px] font-medium text-[#302044] leading-none tracking-tight mb-3">
                   {item.value}
                 </div>
-                <div className="text-[14px] font-bold text-[#0A2540] mb-2">
+                <div className="text-[14px] font-bold text-[#302044] mb-2">
                   {item.label}
                 </div>
                 <div className="text-[12px] text-subtle font-medium leading-[1.5]">

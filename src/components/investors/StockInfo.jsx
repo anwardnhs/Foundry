@@ -37,11 +37,11 @@ export default function StockInfo() {
             animate={inView ? "show" : "hidden"}
             variants={fadeUp}
           >
-            <h2 className="text-[28px] sm:text-[32px] font-medium text-[#0A2540] tracking-tight mb-4">
+            <h2 className="text-[28px] sm:text-[32px] font-medium text-[#302044] tracking-tight mb-4">
               Equities & Listings
             </h2>
-            <p className="text-[16px] text-[#425466]">
-              Foundry Plc is dual-listed, maintaining its primary listing on
+            <p className="text-[16px] text-[#544A61]">
+              Commons Plc is dual-listed, maintaining its primary listing on
               the Nigerian Exchange Group (NGX) and a standard listing on the
               London Stock Exchange (LSE).
             </p>
@@ -60,7 +60,7 @@ export default function StockInfo() {
             <motion.div key={listing.id} variants={fadeUp}>
               <Card className="shadow-none border-rule hover:border-accent/30 transition-colors duration-300">
                 {/* Card Header */}
-                <CardHeader className="bg-[#F6F9FC] border-b border-rule pb-6 rounded-t-xl">
+                <CardHeader className="bg-[#F6F2FA] border-b border-rule pb-6 rounded-t-xl">
                   <div className="flex justify-between items-start mb-4">
                     <span className="text-[24px]" aria-hidden="true">
                       {listing.flag}
@@ -69,12 +69,12 @@ export default function StockInfo() {
                       <span className="text-[11px] font-bold text-subtle uppercase tracking-widest">
                         {listing.prefix}
                       </span>
-                      <span className="font-mono text-[13px] font-bold text-[#0A2540] tracking-wide">
+                      <span className="font-mono text-[13px] font-bold text-[#302044] tracking-wide">
                         {listing.ticker}
                       </span>
                     </div>
                   </div>
-                  <CardTitle className="text-[20px] font-medium text-[#0A2540] tracking-tight">
+                  <CardTitle className="text-[20px] font-medium text-[#302044] tracking-tight">
                     {listing.exchange}
                   </CardTitle>
                   <p className="text-[12px] text-subtle font-medium mt-2">
@@ -87,11 +87,11 @@ export default function StockInfo() {
                   <ul className="flex flex-col divide-y divide-rule">
                     {/* Share Price */}
                     <li className="flex items-center justify-between px-6 py-4">
-                      <span className="text-[14px] text-[#425466] font-medium">
+                      <span className="text-[14px] text-[#544A61] font-medium">
                         Closing Price
                       </span>
                       <div className="text-right">
-                        <div className="font-mono text-[15px] font-bold text-[#0A2540]">
+                        <div className="font-mono text-[15px] font-bold text-[#302044]">
                           {listing.closingPrice}
                         </div>
                         {listing.closingPriceUSD !== "—" && (
@@ -104,30 +104,30 @@ export default function StockInfo() {
 
                     {/* Shares in Issue */}
                     <li className="flex items-center justify-between px-6 py-4">
-                      <span className="text-[14px] text-[#425466] font-medium">
+                      <span className="text-[14px] text-[#544A61] font-medium">
                         Shares in Issue
                       </span>
-                      <span className="font-mono text-[14px] font-medium text-[#0A2540]">
+                      <span className="font-mono text-[14px] font-medium text-[#302044]">
                         {listing.sharesInIssue}
                       </span>
                     </li>
 
                     {/* Dividend Yield */}
                     <li className="flex items-center justify-between px-6 py-4">
-                      <span className="text-[14px] text-[#425466] font-medium">
+                      <span className="text-[14px] text-[#544A61] font-medium">
                         Dividend Yield
                       </span>
-                      <span className="font-mono text-[14px] font-medium text-[#0A2540]">
+                      <span className="font-mono text-[14px] font-medium text-[#302044]">
                         {listing.dividendYield}
                       </span>
                     </li>
 
                     {/* Par Value */}
                     <li className="flex items-center justify-between px-6 py-4">
-                      <span className="text-[14px] text-[#425466] font-medium">
+                      <span className="text-[14px] text-[#544A61] font-medium">
                         Par Value
                       </span>
-                      <span className="font-mono text-[14px] font-medium text-[#0A2540]">
+                      <span className="font-mono text-[14px] font-medium text-[#302044]">
                         {listing.parValue}
                       </span>
                     </li>

@@ -3,7 +3,7 @@ import { motion, useInView } from "framer-motion";
 import PersonCard from "@/components/shared/PersonCard";
 
 // ─── Asset Imports (Kept exactly as requested) ───────────────────────────────
-import murigiImg from "@/assets/images/murigi.webp";
+import murigiImg from "@/assets/images/murigi-kiprop.jpeg";
 import tundeImg from "@/assets/images/tunde.webp";
 import ovieImg from "@/assets/images/ovie.webp";
 import kabiruImg from "@/assets/images/kabiru.png";

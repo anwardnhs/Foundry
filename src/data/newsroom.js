@@ -1,6 +1,6 @@
 // ─── Categories ─────────────────────────────
 // ──────────────────────────────────
-import murigiImg from "@/assets/images/murigi.webp";
+import murigiImg from "@/assets/images/murigi-kiprop.jpeg";
 import ovieImg from "@/assets/images/ovie.webp";
 import meetimg from '@/assets/images/meeting.webp'
 export const categories = [

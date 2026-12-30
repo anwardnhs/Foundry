@@ -7,7 +7,7 @@ export const board = [
     title: "Non-Executive Chairman",
     nationality: "Kenyan",
     appointed: 2025,
-    image: "/src/assets/images/leadership/murigi.webp",
+    image: "/src/assets/images/murigi-kiprop.jpeg",
     bio: "Former Managing Director of Accenture East Africa. Holds an MBA from INSEAD. Chairs the Governance & Nominations Committee.",
     isChairman: true,
   },

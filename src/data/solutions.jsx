@@ -662,7 +662,7 @@ export const solutions = {
       eyebrow: "Commons for AI Automation",
       headline: "Intelligent automation for strict regulatory environments.",
       subtext:
-        "Deploy enterprise artificial intelligence that respects your operational boundaries. BridgeIntelligence handles repetitive workflows while maintaining complete transparency and human oversight.",
+        "Deploy enterprise artificial intelligence that respects your operational boundaries. Commons Intelligence handles repetitive workflows while maintaining complete transparency and human oversight.",
       backgroundImage:
         "https://images.unsplash.com/photo-1677442136019-21780ecad995?q=80&w=2070&auto=format&fit=crop",
       heroImage:
@@ -692,7 +692,7 @@ export const solutions = {
           icon: "RiBrainLine",
           title: "Policy-constrained processing",
           description:
-            "Configure explicit operational boundaries. BridgeIntelligence rigorously follows your defined approval hierarchies and processing limits.",
+            "Configure explicit operational boundaries. Commons Intelligence rigorously follows your defined approval hierarchies and processing limits.",
         },
         {
           icon: "RiFlowChart",
@@ -710,16 +710,16 @@ export const solutions = {
     },
 
     spotlight: {
-      divisionId: "bridge-intelligence",
-      divisionName: "BridgeIntelligence",
+      divisionId: "commons-intelligence",
+      divisionName: "Commons Intelligence",
       eyebrow: "Featured product",
       title: "Algorithmic power with enterprise accountability.",
       description:
-        "BridgeIntelligence processes complex tasks using models grounded entirely in your secure, proprietary data. Every action, extraction, and recommendation is fully transparent and mathematically traceable.",
-      cta: { label: "Explore BridgeIntelligence", href: "/bridge-intelligence" },
+        "Commons Intelligence processes complex tasks using models grounded entirely in your secure, proprietary data. Every action, extraction, and recommendation is fully transparent and mathematically traceable.",
+      cta: { label: "Explore Commons Intelligence", href: "/commons-intelligence" },
       backgroundImage:
         "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?q=80&w=2070&auto=format&fit=crop",
-      visualLabel: "BridgeIntelligence — AI automation",
+      visualLabel: "Commons Intelligence: AI automation",
     },
 
     useCases: [
@@ -750,7 +750,7 @@ export const solutions = {
     ],
 
     stats: [
-      { value: "Q3 2026", label: "General availability of BridgeIntelligence" },
+      { value: "Q3 2026", label: "General availability of Commons Intelligence" },
       { value: "14", label: "African markets in the rollout" },
       { value: "100%", label: "Deployed on your infrastructure" },
     ],

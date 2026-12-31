@@ -10,7 +10,7 @@ const footerLinks = [
       { label: "Cloud", href: "/products/cloud" },
       { label: "Data & Analytics", href: "/products/data" },
       { label: "Enterprise", href: "/products/enterprise" },
-      { label: "BridgeIntelligence AI", href: "/bridge-intelligence" },
+      { label: "Commons Intelligence AI", href: "/commons-intelligence" },
     ],
   },
   {

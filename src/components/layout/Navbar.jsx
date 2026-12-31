@@ -6,7 +6,7 @@ import brandMark from "@/assets/images/logo2.svg";
 const products = [
   ["Cloud infrastructure", "/products/cloud"], ["Data & analytics", "/products/data"],
   ["Enterprise software", "/products/enterprise"], ["Security", "/products/security"],
-  ["BridgeIntelligence AI", "/bridge-intelligence"]
+  ["Commons Intelligence AI", "/commons-intelligence"]
 ];
 const company = [["About Commons", "/about"], ["Leadership", "/leadership"], ["Newsroom", "/newsroom"],
   ["Investor relations", "/investors"], ["Careers", "/careers"]];

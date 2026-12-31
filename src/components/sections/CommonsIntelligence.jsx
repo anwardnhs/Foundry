@@ -12,7 +12,7 @@ import { cn } from "@/lib/utils";
 
 // Assets
 import BIbg from "@/assets/images/BIbg.svg";
-import brigdeintel from "@/assets/images/brigdeintel.svg";
+import commonsIntelligenceImg from "@/assets/images/commons-intelligence.svg";
 import person from "@/assets/images/person.svg";
 import person2 from "@/assets/images/person2.svg";
 
@@ -31,7 +31,7 @@ const fadeUp = {
   },
 };
 
-export default function BridgeIntelligence() {
+export default function CommonsIntelligence() {
   const ref = useRef(null);
   const inView = useInView(ref, { once: true, margin: "-100px" });
 
@@ -79,7 +79,7 @@ export default function BridgeIntelligence() {
   return (
     <section
       className="bg-white py-24 lg:py-32 font-sans"
-      aria-label="Bridge Intelligence"
+      aria-label="Commons Intelligence"
     >
       <div className="site-container relative z-10">
         <motion.div
@@ -93,7 +93,7 @@ export default function BridgeIntelligence() {
           <div className="flex flex-col items-center text-center max-w-4xl mx-auto pt-8">
             <motion.div variants={fadeUp} className="mb-6">
               <span className="text-[12px] font-bold uppercase tracking-[0.2em] text-accent">
-                BridgeIntelligence
+                Commons Intelligence
               </span>
             </motion.div>
 
@@ -109,7 +109,7 @@ export default function BridgeIntelligence() {
               variants={fadeUp}
               className="text-[18px] sm:text-[20px] text-[#485765] leading-relaxed max-w-3xl mx-auto mb-10"
             >
-              BridgeIntelligence helps regulated teams use AI with confidence by
+              Commons Intelligence helps regulated teams use AI with confidence by
               making every answer policy-safe, traceable, and operationally
               meaningful.
             </motion.p>
@@ -139,8 +139,8 @@ export default function BridgeIntelligence() {
             <div className="rounded-[2rem] bg-[#EFF4F8] border border-rule p-6 sm:p-10 shadow-[0_40px_80px_rgba(10,37,64,0.08)]">
               <div className="w-full rounded-[1.75rem] bg-white p-6 flex items-center justify-center shadow-2xl shadow-black/20">
                 <img
-                  src={brigdeintel}
-                  alt="BridgeIntelligence Interface"
+                  src={commonsIntelligenceImg}
+                  alt="Commons Intelligence Interface"
                   className="w-full h-[420px] sm:h-[520px] lg:h-[620px] object-contain"
                 />
               </div>
@@ -157,7 +157,7 @@ export default function BridgeIntelligence() {
                 Built around your internal systems.
               </h2>
               <p className="text-[18px] text-[#485765] leading-[1.6]">
-                BridgeIntelligence brings your policy graph, workflows, and data
+                Commons Intelligence brings your policy graph, workflows, and data
                 flows into one visible system so teams can move faster without
                 losing governance.
               </p>
@@ -232,7 +232,7 @@ export default function BridgeIntelligence() {
                   auditability.
                 </h2>
                 <p className="text-[18px] text-[#485765] leading-[1.6]">
-                  BridgeIntelligence brings your policy graph, workflows, and
+                  Commons Intelligence brings your policy graph, workflows, and
                   data flows into one visible system so teams can move faster
                   without losing governance.
                 </p>
@@ -240,7 +240,7 @@ export default function BridgeIntelligence() {
               <div className="order-1 lg:order-2 rounded-[2rem] bg-[#EFF4F8] border border-rule p-8 flex items-center justify-center">
                 <img
                   src={BIbg}
-                  alt="Bridge Intelligence Architecture"
+                  alt="Commons Intelligence Architecture"
                   className="w-full h-auto"
                 />
               </div>
@@ -316,7 +316,7 @@ export default function BridgeIntelligence() {
                 Ready for customers who need certainty
               </span>
               <h2 className="text-[36px] sm:text-[48px] font-medium text-white tracking-tight leading-[1.1] mb-10 max-w-2xl mx-auto">
-                BridgeIntelligence is the only AI platform that guarantees
+                Commons Intelligence is the only AI platform that guarantees
                 policy-safe answers for regulated teams.
               </h2>
               <div className="flex flex-wrap items-center justify-center gap-4">

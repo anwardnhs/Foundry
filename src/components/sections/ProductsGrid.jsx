@@ -24,9 +24,9 @@ const products = [
   },
   {
     id: "ai",
-    title: "BridgeIntelligence",
+    title: "Commons Intelligence",
     desc: "Harness the power of artificial intelligence with our cutting-edge AI solutions, enabling businesses to automate processes, gain predictive insights, and drive innovation.  ",
-    link: "/bridge-intelligence",
+    link: "/commons-intelligence",
     btnLabel: "Explore AI",
     image:
       "https://media.istockphoto.com/id/2050780380/photo/hispanic-programmers-collaborating-on-software-development-in-a-modern-office-setting.webp?s=612x612&w=0&k=20&c=NjcxyCS1vjVqqLl6yv6GyPveBGTTUMR5MRN799x7kVs=",

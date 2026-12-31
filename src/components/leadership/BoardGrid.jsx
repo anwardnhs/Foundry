@@ -1,5 +1,5 @@
 import { useRef } from "react";
-import { motion, useInView } from "framer-motion";
+import { motion, useInView, useReducedMotion } from "framer-motion";
 import PersonCard from "@/components/shared/PersonCard";
 
 // ─── Asset Imports (Kept exactly as requested) ───────────────────────────────
@@ -46,7 +46,7 @@ const boardMembers = [
     fullName: "Mr. Kabiru Mohammed",
     title: "Non-Executive Director",
     image: kabiruImg,
-    bio: "Danhassan & Co. Group Chief Investment Officer. He represents the group’s strategic investment on the Commons board and brings experience in infrastructure investment and capital allocation.",
+    bio: "Chief Investment Officer of Danhassan & Co. He represents Danhassan & Co., a strategic shareholder in Commons, on the Commons board and brings experience in infrastructure investment and capital allocation.",
     colorTheme: "bg-[#B45309]",
   },
   {
@@ -107,74 +107,58 @@ const boardMembers = [
   },
 ];
 
-// ─── Animation Variants ───────────────────────────────────────────────────────
-const container = {
-  hidden: {},
-  show: { transition: { staggerChildren: 0.1, delayChildren: 0.2 } },
-};
-
-const fadeUp = {
-  hidden: { opacity: 0, y: 30 },
-  show: {
-    opacity: 1,
-    y: 0,
-    transition: { duration: 0.8, ease: [0.16, 1, 0.3, 1] },
-  },
-};
-
 export default function BoardGrid() {
   const ref = useRef(null);
-  const inView = useInView(ref, { once: true, margin: "-100px" });
+  const inView = useInView(ref, { once: true, margin: "-80px" });
+  const reduceMotion = useReducedMotion();
+
+  const container = {
+    hidden: {},
+    show: {
+      transition: { staggerChildren: reduceMotion ? 0 : 0.05 },
+    },
+  };
+
+  const fadeUp = {
+    hidden: { opacity: 0, y: reduceMotion ? 0 : 16 },
+    show: {
+      opacity: 1,
+      y: 0,
+      transition: { duration: reduceMotion ? 0 : 0.45, ease: [0.16, 1, 0.3, 1] },
+    },
+  };
 
   return (
     <section
-      className="bg-[#EFF4F8] py-24 lg:py-32 font-sans border-b border-rule overflow-hidden"
+      className="bg-[#EFF4F8] py-16 lg:py-20 font-sans border-b border-rule"
       aria-label="Board of Directors"
     >
       <div className="site-container">
-        <div className="flex flex-col lg:flex-row gap-16 items-start">
-          {/* ── LEFT: Sticky Editorial Section (Figma Style) ── */}
-          <div className="w-full lg:w-1/3 lg:sticky lg:top-40 shrink-0">
-            <motion.div
-              initial="hidden"
-              animate={inView ? "show" : "hidden"}
-              variants={fadeUp}
-            >
-              <h2 className="text-[40px] sm:text-[48px] font-medium text-[#273442] leading-[1.1] tracking-tight mb-6">
-                Board of <br /> Directors
-              </h2>
-              <p className="text-[17px] text-[#485765] leading-[1.6]">
-                Our board combines decades of public sector governance with deep
-                technical expertise. They provide the oversight required to
-                scale Commons's infrastructure securely across highly
-                regulated continental markets.
-              </p>
-            </motion.div>
-          </div>
-
-          {/* ── RIGHT: Dynamic Color Grid ── */}
-          <div className="w-full lg:w-2/3">
-            <motion.div
-              ref={ref}
-              initial="hidden"
-              animate={inView ? "show" : "hidden"}
-              variants={container}
-              // Using a masonry-style staggered layout
-              className="grid grid-cols-1 sm:grid-cols-2 gap-6 lg:gap-8"
-            >
-              {boardMembers.map((person, index) => (
-                <motion.div
-                  key={person.id}
-                  variants={fadeUp}
-                  // Pushing the even columns down slightly to create an asymmetrical masonry look
-                  className={index % 2 !== 0 ? "sm:mt-12" : ""}
-                >
-                  <PersonCard person={person} colorTheme={person.colorTheme} />
-                </motion.div>
-              ))}
-            </motion.div>
-          </div>
+        <div className="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-6 mb-10 lg:mb-12">
+          <h2 className="text-[36px] sm:text-[44px] font-medium text-[#273442] leading-[1.1] tracking-tight">
+            Board of Directors
+          </h2>
+          <p className="text-[16px] text-[#485765] leading-[1.6] max-w-xl">
+            Our board combines decades of public sector governance with deep
+            technical expertise. They provide the oversight required to scale
+            Commons's infrastructure securely across highly regulated
+            continental markets.
+          </p>
         </div>
+
+        <motion.div
+          ref={ref}
+          initial="hidden"
+          animate={inView ? "show" : "hidden"}
+          variants={container}
+          className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-5 items-stretch"
+        >
+          {boardMembers.map((person) => (
+            <motion.div key={person.id} variants={fadeUp} className="h-full">
+              <PersonCard person={person} />
+            </motion.div>
+          ))}
+        </motion.div>
       </div>
     </section>
   );

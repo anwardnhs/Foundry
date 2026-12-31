@@ -1,5 +1,5 @@
 import { useEffect } from "react";
-import { BrowserRouter, Routes, Route, Outlet, useLocation } from "react-router-dom";
+import { BrowserRouter, Routes, Route, Outlet, useLocation, Navigate } from "react-router-dom";
 import Navbar from "./components/layout/Navbar";
 import Footer from "./components/layout/Footer";
 import CookieBanner from "./components/layout/CookieBanner";
@@ -19,7 +19,12 @@ import Login from "./pages/Login";
 import Contact from "./pages/Contact";
 import Privacy from "./pages/Privacy";
 import Terms from "./pages/Terms";
-import BridgeIntelligence from "./components/sections/BridgeIntelligence";
+import CommonsIntelligence from "./components/sections/CommonsIntelligence";
+import NotFound from "./pages/NotFound";
+import NewsroomArticle from "./pages/NewsroomArticle";
+import CareersApply from "./pages/CareersApply";
+import Partners from "./pages/Partners";
+import Success from "./pages/Success";
 import FinancialReports from "./components/investors/FinancialReports";
 import StockInfo from "./components/investors/StockInfo";
 import GovernanceSnapshot from "./components/investors/GovernanceSnapshot";
@@ -79,7 +84,11 @@ export default function App() {
           />
           <Route path="/leadership" element={<Leadership />} />
           <Route path="/newsroom" element={<Newsroom />} />
+          <Route path="/newsroom/:slug" element={<NewsroomArticle />} />
           <Route path="/careers" element={<Careers />} />
+          <Route path="/careers/apply" element={<CareersApply />} />
+          <Route path="/partners" element={<Partners />} />
+          <Route path="/success" element={<Success />} />
           <Route path="/pricing" element={<Pricing />} />
           <Route path="/contact" element={<Contact />} />
           <Route path="/privacy" element={<Privacy />} />
@@ -102,7 +111,9 @@ export default function App() {
             path="/products/security"
             element={<PlaceholderPage title="Security & Compliance" />}
           />
-          <Route path="/bridge-intelligence" element={<BridgeIntelligence />} />
+          <Route path="/commons-intelligence" element={<CommonsIntelligence />} />
+          <Route path="/bridge-intelligence" element={<Navigate to="/commons-intelligence" replace />} />
+          <Route path="/bridgeintelligence" element={<Navigate to="/commons-intelligence" replace />} />
           <Route
             path="/solutions/migration"
             element={<PlaceholderPage title="Zero-Downtime Migration" />}
@@ -115,6 +126,7 @@ export default function App() {
             path="/solutions/automation"
             element={<PlaceholderPage title="AI Process Automation" />}
           />
+          <Route path="*" element={<NotFound />} />
         </Route>
       </Routes>
     </BrowserRouter>

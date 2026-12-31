@@ -1,5 +1,5 @@
 import { useRef } from "react";
-import { motion, useInView } from "framer-motion";
+import { motion, useInView, useReducedMotion } from "framer-motion";
 import PersonCard from "@/components/shared/PersonCard";
 
 // ─── Asset Imports ────────────────────────────────────────────────────────────
@@ -98,82 +98,65 @@ const cabinet = [
   },
 ];
 
-// ─── Animation Variants ───────────────────────────────────────────────────────
-const container = {
-  hidden: {},
-  show: { transition: { staggerChildren: 0.1, delayChildren: 0.1 } },
-};
-
-const fadeUp = {
-  hidden: { opacity: 0, y: 30 },
-  show: {
-    opacity: 1,
-    y: 0,
-    transition: { duration: 0.8, ease: [0.16, 1, 0.3, 1] },
-  },
-};
-
 export default function CabinetGrid() {
   const ref = useRef(null);
-  const inView = useInView(ref, { once: true, margin: "-100px" });
+  const inView = useInView(ref, { once: true, margin: "-80px" });
+  const reduceMotion = useReducedMotion();
+
+  const container = {
+    hidden: {},
+    show: {
+      transition: { staggerChildren: reduceMotion ? 0 : 0.05 },
+    },
+  };
+
+  const fadeUp = {
+    hidden: { opacity: 0, y: reduceMotion ? 0 : 16 },
+    show: {
+      opacity: 1,
+      y: 0,
+      transition: { duration: reduceMotion ? 0 : 0.45, ease: [0.16, 1, 0.3, 1] },
+    },
+  };
 
   return (
     <section
-      className="bg-white py-24 lg:py-32 border-b border-rule font-sans overflow-hidden"
+      className="bg-white py-16 lg:py-20 border-b border-rule font-sans"
       aria-label="Executive Management"
     >
       <div className="site-container">
-        {/* ── Section Header ── */}
-        <div className="max-w-2xl mb-16 lg:mb-24 relative z-10">
-          <motion.div
-            initial="hidden"
-            animate={inView ? "show" : "hidden"}
-            variants={fadeUp}
-          >
-            <div className="mb-6 flex items-center gap-3">
+        <div className="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-6 mb-10 lg:mb-12">
+          <div>
+            <div className="mb-4 flex items-center gap-3">
               <div className="w-8 h-px bg-accent" />
               <span className="text-[12px] font-bold uppercase tracking-[0.2em] text-accent">
                 Executive Management
               </span>
             </div>
-
-            <h2 className="text-[40px] sm:text-[48px] font-medium text-[#273442] leading-[1.1] tracking-tight mb-6">
-              Powering the Bridge: The Executive Team
+            <h2 className="text-[36px] sm:text-[44px] font-medium text-[#273442] leading-[1.1] tracking-tight">
+              Powering Commons: The Executive Team
             </h2>
-            <p className="text-[18px] text-[#485765] leading-[1.6]">
-              The core executive team responsible for executing our continental
-              mandate. Each leader brings a unique expertise, but together they
-              form the strategic brain trust driving Commons's growth and
-              innovation across Africa.
-            </p>
-          </motion.div>
+          </div>
+          <p className="text-[16px] text-[#485765] leading-[1.6] max-w-xl">
+            The core executive team responsible for executing our continental
+            mandate. Each leader brings a unique expertise, but together they
+            form the strategic brain trust driving Commons's growth and
+            innovation across Africa.
+          </p>
         </div>
 
-        {/* ── 9-Card Dynamic Geometric Grid ── */}
         <motion.div
           ref={ref}
           initial="hidden"
           animate={inView ? "show" : "hidden"}
           variants={container}
-          // Utilizing a dynamic 3-column stagger to match the Figma energy
-          className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8"
+          className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-5 items-stretch"
         >
-          {cabinet.map((person, index) => {
-            // Create a visually stunning cascading masonry effect for the 3 columns
-            let staggerClass = "";
-            if (index % 3 === 1) staggerClass = "lg:mt-12";
-            if (index % 3 === 2) staggerClass = "lg:mt-24";
-
-            return (
-              <motion.div
-                key={person.id}
-                variants={fadeUp}
-                className={staggerClass}
-              >
-                <PersonCard person={person} colorTheme={person.colorTheme} />
-              </motion.div>
-            );
-          })}
+          {cabinet.map((person) => (
+            <motion.div key={person.id} variants={fadeUp} className="h-full">
+              <PersonCard person={person} />
+            </motion.div>
+          ))}
         </motion.div>
       </div>
     </section>

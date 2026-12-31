@@ -36,8 +36,8 @@ const timeline = [
   },
   {
     year: "2025",
-    title: "BridgeIntelligence",
-    desc: "Commons unveils BridgeIntelligence, an AI-driven analytics platform that empowers organizations to make data-driven decisions. This marks a new era of innovation and positions Commons at the forefront of intelligent enterprise solutions.",
+    title: "Commons Intelligence",
+    desc: "Commons unveils Commons Intelligence, an AI-driven analytics platform that empowers organizations to make data-driven decisions. This marks a new era of innovation and positions Commons at the forefront of intelligent enterprise solutions.",
   },
 ];
 
@@ -98,7 +98,7 @@ export default function OriginStory() {
                   Our journey has been marked by innovation, integrity, and a
                   commitment to excellence. From securing our first major
                   government contract in 2001 to launching our AI-driven
-                  analytics platform, BridgeIntelligence, in 2025, we have
+                  analytics platform, Commons Intelligence, in 2025, we have
                   consistently pushed the boundaries of technology to empower
                   organizations worldwide.
                 </p>

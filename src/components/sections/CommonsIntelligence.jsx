@@ -11,7 +11,7 @@ import {
 import { cn } from "@/lib/utils";
 
 // Assets
-import BIbg from "@/assets/images/BIbg.svg";
+import commonsIntelligenceBg from "@/assets/images/commons-intelligence-bg.svg";
 import commonsIntelligenceImg from "@/assets/images/commons-intelligence.svg";
 import person from "@/assets/images/person.svg";
 import person2 from "@/assets/images/person2.svg";
@@ -205,7 +205,7 @@ export default function CommonsIntelligence() {
             ))}
           </motion.div>
 
-          {/* ── 5. ARCHITECTURE SECTION (BIbg) ── */}
+          {/* ── 5. ARCHITECTURE SECTION (commons-intelligence-bg) ── */}
           <div className="pt-16 pb-8">
             <motion.div
               variants={fadeUp}
@@ -239,7 +239,7 @@ export default function CommonsIntelligence() {
               </div>
               <div className="order-1 lg:order-2 rounded-[2rem] bg-[#EFF4F8] border border-rule p-8 flex items-center justify-center">
                 <img
-                  src={BIbg}
+                  src={commonsIntelligenceBg}
                   alt="Commons Intelligence Architecture"
                   className="w-full h-auto"
                 />
